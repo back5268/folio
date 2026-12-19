@@ -1,7 +1,7 @@
 import { resumeSession } from './stores/session'
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
-import { BrowserRouter } from 'react-router-dom'
+import { HashRouter } from 'react-router-dom'
 import '@fontsource-variable/inter'
 import '@fontsource-variable/lora'
 import './styles/globals.css'
@@ -21,11 +21,11 @@ bootstrap()
   .then(() =>
     root.render(
       <StrictMode>
-        <BrowserRouter>
+        <HashRouter>
           <CatalogProvider>
             <App />
           </CatalogProvider>
-        </BrowserRouter>
+        </HashRouter>
       </StrictMode>,
     ),
   )

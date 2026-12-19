@@ -17,7 +17,7 @@ test('Đóng trình duyệt, mở lại cùng hồ sơ và học tiếp đúng t
     try {
       const page = context.pages()[0] || (await context.newPage())
       page.on('pageerror', (e) => issues.push(e.message))
-      await page.goto('/')
+      await page.goto('#/')
       await run(page)
     } finally {
       await context.close()
@@ -37,7 +37,7 @@ test('Đóng trình duyệt, mở lại cùng hồ sơ và học tiếp đúng t
       await p.getByRole('button', { name: 'Kết thúc', exact: true }).click()
       await p.getByRole('button', { name: 'Xác nhận kết thúc' }).click()
       await expect(p.getByText(/1 từ mới · 0 từ đã ôn/)).toBeVisible()
-      await p.goto('/tu-vung/first-steps')
+      await p.goto('#/tu-vung/first-steps')
       await p.locator('.word-row button').first().click()
       await expect(p.getByText(/Lần tiếp theo/)).toBeVisible()
     })

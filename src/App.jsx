@@ -1,6 +1,6 @@
 import { useSession } from './stores/session'
 import { SessionBar, Summary } from './features/today/Session'
-import { lazy, Suspense, useLayoutEffect, useState } from 'react'
+import { lazy, Suspense, useLayoutEffect, useRef, useState } from 'react'
 import { Link, Routes, Route, useLocation } from 'react-router-dom'
 import { LazyMotion, domAnimation, m } from 'motion/react'
 import { Header, sections } from './components/Header'
@@ -34,6 +34,7 @@ function PageTransition({ children }) {
   )
 }
 function App() {
+  const content = useRef(null)
   useLayoutEffect(() => {
     const arm = (e) => armFeedback(e, useFolio.getState().preferences)
     window.addEventListener('pointerdown', arm, true)
@@ -64,11 +65,18 @@ function App() {
   }, [pathname])
   return (
     <LazyMotion features={domAnimation}>
-      <a className="skip-link" href="#content">
+      <button
+        type="button"
+        className="skip-link"
+        onClick={() => {
+          content.current.focus({ preventScroll: true })
+          content.current.scrollIntoView()
+        }}
+      >
         Đến nội dung học
-      </a>
+      </button>
       <Header />
-      <main id="content" className="container-folio" tabIndex={-1}>
+      <main ref={content} id="content" className="container-folio" tabIndex={-1}>
         <SessionBar />
         <Suspense fallback={<p role="status">Đang mở bài học…</p>}>
           <PageTransition key={pathname}>

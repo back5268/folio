@@ -58,7 +58,21 @@ Chọn mức nhớ sau khi lật mới đưa thẻ vào lịch. Các câu đố,
 | `npm run test:e2e` | Chạy Playwright trên bản build ở cổng 4188 |
 | `npm run preview` | Mở riêng bản build để xem thử |
 
-Tạo bản build trước khi chạy Playwright. Cài Chromium bằng `npx playwright install --with-deps chromium` nếu máy chưa có. Có thể chỉ định đường dẫn Chromium bằng biến `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH`. Mỗi bài kiểm tra trình duyệt mở một hồ sơ tách biệt. Khi chạy trên máy chủ tĩnh, chuyển yêu cầu URL của React Router về `index.html` để tải lại được trang chi tiết.
+Tạo bản build trước khi chạy Playwright. Cài Chromium bằng `npx playwright install --with-deps chromium` nếu máy chưa có. Có thể chỉ định đường dẫn Chromium bằng biến `PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH`. Mỗi bài kiểm tra trình duyệt mở một hồ sơ tách biệt.
+
+## GitHub Pages
+
+[Folio](https://back5268.github.io/folio/) dùng `HashRouter`. Khi chia sẻ liên kết, giữ cả dấu `#`, ví dụ [thẻ từ vựng](https://back5268.github.io/folio/#/tu-vung/office/the). Trình duyệt yêu cầu `/folio/` khi tải lại và React Router đọc phần sau `#`. Địa chỉ cũ dạng `/folio/tu-vung` không trỏ tới tệp trên GitHub Pages.
+
+Vite dùng `/` khi chạy `npm run dev` và `/folio/` cho bản production. Workflow [GitHub Pages](.github/workflows/pages.yml) chạy khi đẩy lên `main` hoặc khởi chạy thủ công. Sau khi lint, Vitest, build và kiểm tra điều hướng bằng Playwright thành công, workflow xuất bản nội dung `dist/`.
+
+Chạy riêng các kiểm tra điều hướng trên bản build, máy chủ phát triển hoặc trang đã triển khai bằng các lệnh sau.
+
+```sh
+npm run build && npm run test:e2e -- routing.e2e.js
+FOLIO_DEV=1 npm run test:e2e -- routing.e2e.js
+FOLIO_BASE_URL=https://back5268.github.io/folio/ npm run test:e2e -- routing.e2e.js
+```
 
 ## Tài liệu
 

@@ -12,6 +12,8 @@
 
 ## Tính năng và đường dẫn
 
+Các đường dẫn dưới đây là đường dẫn nội bộ của React Router. `HashRouter` đặt chúng sau dấu `#`, ví dụ `/folio/#/lo-trinh?bac=A2` trên GitHub Pages. Giữ nguyên đường dẫn nội bộ khi tạo liên kết, lưu dấu trang và so khớp bước học. Vite quản lý tiền tố tài nguyên tĩnh qua `base`.
+
 | Đường dẫn | Mã phụ trách |
 | --- | --- |
 | `/` | `features/today`, kế hoạch, thẻ trong ngày, thời lượng, điều khiển buổi học |
@@ -21,6 +23,7 @@
 | `/ngu-phap/:lessonId?/:step?` | `features/grammar`, lộ trình, trình soạn, phân tích và từng bước |
 | `/on-tap` | `features/review`, thẻ đến hạn, lỗi, ôn bài, lịch sử, thống kê |
 | `/on-tap/toeic` | `features/practice`, chọn đề, bài kiểm tra, đồng hồ, lời giải |
+| `/on-tap/tong-ket?id=…` | `features/today/Session.jsx`, tổng kết buổi học theo ID |
 | `/du-lieu` | `features/exchange`, nhập, xem trước, xuất, sao lưu và khôi phục |
 
 `features/settings` dùng chung trong hộp thoại cài đặt và tùy chọn thẻ. `Quiz` xử lý bài luyện thường và sổ lỗi. `Exam` dùng chung cho kiểm tra từ vựng và luyện TOEIC.

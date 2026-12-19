@@ -29,7 +29,16 @@ jobs:
 
       - run: npm ci
 
+      - run: npm run lint
+
+      - run: npm test
+
       - run: npm run build
+
+      - run: npx playwright install --with-deps --only-shell chromium
+
+      - name: Check Pages routing against dist
+        run: npm run test:e2e -- routing.e2e.js
 
       - uses: actions/upload-pages-artifact@v4
         with:

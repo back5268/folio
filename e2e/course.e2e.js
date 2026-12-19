@@ -37,7 +37,7 @@ const read = (p, name) =>
     name,
   )
 async function bookmark(p) {
-  const path = new URL(p.url()).pathname
+  const path = new URL(p.url()).hash.slice(1).split('?')[0]
   let value
   await expect
     .poll(async () => {
@@ -86,7 +86,7 @@ test('A1 · buổi đầu, tự đánh giá đủ, viết, ngữ pháp, đặt c
 }) => {
   test.setTimeout(90000)
   await audioProbe(p)
-  await p.goto('/')
+  await p.goto('#/')
   await expect(p.locator('.target-panel')).toContainText('0 / 30')
   expect(await notes(p)).toEqual([])
   await click(p, 'Cài đặt')
@@ -150,7 +150,7 @@ test('A1 · buổi đầu, tự đánh giá đủ, viết, ngữ pháp, đặt c
   await link(p, 'Về Hôm nay')
   await expect(p.locator('.hero')).toContainText('Unit 02')
   await expect(p.locator('.target-panel')).toContainText('10 / 10')
-  await p.goto('/du-lieu')
+  await p.goto('#/du-lieu')
   const downloaded = p.waitForEvent('download')
   await click(p, 'Sao lưu toàn bộ')
   const payload = JSON.parse(await readFile(await (await downloaded).path(), 'utf8'))
@@ -160,7 +160,7 @@ test('360 px · điểm bắt đầu, bài ngắn, kiểm tra nhanh và chuyển
   page: p,
 }) => {
   await p.setViewportSize({ width: 360, height: 800 })
-  await p.goto('/')
+  await p.goto('#/')
   await field(p, 'Bắt đầu từ').selectOption('A2')
   await field(p, 'Thời lượng buổi học').selectOption('10')
   await expect(p.locator('.hero')).toContainText('On the move')
@@ -196,11 +196,11 @@ test('360 px · điểm bắt đầu, bài ngắn, kiểm tra nhanh và chuyển
 })
 test('Ôn sau một phút · lịch đến hạn chỉ ghi một lần, luyện sớm giữ lịch', async ({ page: p }) => {
   await p.clock.install()
-  await p.goto('/lo-trinh/a1-01/the')
+  await p.goto('#/lo-trinh/a1-01/the')
   await rate(p, 0)
   await expect(p.locator('.pager b')).toHaveText('2')
   await p.clock.fastForward(120000)
-  await p.goto('/on-tap')
+  await p.goto('#/on-tap')
   await link(p, 'Ôn ngay')
   await expect(p.locator('.flash-face:not([inert]) h1')).toHaveText('name')
   await rate(p)
@@ -212,7 +212,7 @@ test('Ôn sau một phút · lịch đến hạn chỉ ghi một lần, luyện 
   expect((await read(p, 'cards'))[0].reps).toBe(2)
 })
 test('C1 · chặn đi tắt, đạt ba bài kiểm tra nhanh và nộp bài tổng hợp', async ({ page: p }) => {
-  await p.goto('/lo-trinh/C1/tong-hop')
+  await p.goto('#/lo-trinh/C1/tong-hop')
   await expect(p.getByText('Bài chưa mở')).toBeVisible()
   await link(p, 'Xem lộ trình')
   for (let i = 0; i < 3; i++) {
@@ -228,7 +228,7 @@ test('C1 · chặn đi tắt, đạt ba bài kiểm tra nhanh và nộp bài t�
 })
 test('Năm kỹ năng · lỗi chính tả, luyện lại, âm lượng và tắt âm', async ({ page: p }) => {
   await audioProbe(p)
-  await p.goto('/lo-trinh/student/tu')
+  await p.goto('#/lo-trinh/student/tu')
   await expect(p.locator('.quiz')).toBeVisible()
   const { items } = await bookmark(p)
   await answer(p, items[0], true)
@@ -267,7 +267,7 @@ test('Năm kỹ năng · lỗi chính tả, luyện lại, âm lượng và tắ
 test('Khôi phục bản v2 khi tạm dừng bài viết, tiếp tục và giữ đúng lịch cũ', async ({
   page: p,
 }) => {
-  await p.goto('/')
+  await p.goto('#/')
   await click(p, 'Bắt đầu học')
   await rate(p)
   await expect(p.locator('.pager b')).toHaveText('2')
@@ -275,7 +275,7 @@ test('Khôi phục bản v2 khi tạm dừng bài viết, tiếp tục và giữ
   await p.locator('.response').fill('bai lam do')
   await click(p, 'Tạm dừng')
   await expect(button(p, 'Tiếp tục học')).toBeVisible()
-  await p.goto('/du-lieu')
+  await p.goto('#/du-lieu')
   const downloaded = p.waitForEvent('download')
   await click(p, 'Sao lưu toàn bộ')
   const buffer = await readFile(await (await downloaded).path())
@@ -297,7 +297,7 @@ test('Khôi phục bản v2 khi tạm dừng bài viết, tiếp tục và giữ
 test('TOEIC · đề tổng hợp có 6 câu Part 5 và đủ bốn câu của một đoạn Part 6', async ({
   page: p,
 }) => {
-  await p.goto('/lo-trinh')
+  await p.goto('#/lo-trinh')
   await click(p, 'TOEIC')
   await click(p, 'Học từ TOEIC')
   for (let i = 0; i < 3; i++) {
@@ -318,12 +318,12 @@ test('TOEIC · đề tổng hợp có 6 câu Part 5 và đủ bốn câu của m
 })
 test('Ôn ngữ pháp trong kế hoạch, chuyển hoạt động sau khi tự đánh giá', async ({ page: p }) => {
   await p.clock.install()
-  await p.goto('/on-tap/ngu-phap?bai=to-be')
+  await p.goto('#/on-tap/ngu-phap?bai=to-be')
   await click(p, 'Xem đáp án')
   await p.locator('.grades button').first().click()
   await expect(p.getByText(/Đã cập nhật lịch ôn ngữ pháp/)).toBeVisible()
   await p.clock.fastForward(120000)
-  await p.goto('/')
+  await p.goto('#/')
   await expect(p.locator('.plan-row').first()).toContainText('Ôn nhanh ngữ pháp')
   await click(p, 'Bắt đầu học')
   await click(p, 'Xem đáp án')

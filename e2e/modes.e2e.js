@@ -16,7 +16,7 @@ test('Cả tám chế độ sử dụng thư viện và ghi kết quả', async 
     'ghep',
     'kiem-tra',
   ]) {
-    await p.goto('/tu-vung/office/' + mode)
+    await p.goto('#/tu-vung/office/' + mode)
     if (mode === 'the') {
       await p.locator('.flash-area').waitFor()
       await p.keyboard.press('Space')
@@ -47,7 +47,7 @@ test('Cả tám chế độ sử dụng thư viện và ghi kết quả', async 
         await expect(p.getByRole('timer')).toBeVisible()
         await field(p, 'Câu trả lời').fill('a test')
         await p.getByText('Tạm rời bài').click()
-        await p.goto('/tu-vung/office/kiem-tra')
+        await p.goto('#/tu-vung/office/kiem-tra')
         await expect(field(p, 'Câu trả lời')).toHaveValue('a test')
         await click(p, 'Nộp bài')
         await click(p, 'Xác nhận nộp')
@@ -69,7 +69,7 @@ test('Cả tám chế độ sử dụng thư viện và ghi kết quả', async 
 })
 test('Học Part 5 đúng số lượng, tra từ, lưu câu, thi tự nộp', async ({ page: p }) => {
   await p.clock.install()
-  await p.goto('/on-tap/toeic')
+  await p.goto('#/on-tap/toeic')
   await field(p, 'Số câu').fill('2')
   await click(p, 'Bắt đầu')
   await expect(p.getByText(/Câu 1\/2$/)).toBeVisible()
@@ -97,7 +97,7 @@ test('Học Part 5 đúng số lượng, tra từ, lưu câu, thi tự nộp', a
   await expect(p.getByText(/Bỏ trống 1/)).toBeVisible()
 })
 test('Anki, dữ liệu có lỗi, mã HTML và các mẫu JSON', async ({ page: p }) => {
-  await p.goto('/du-lieu')
+  await p.goto('#/du-lieu')
   await field(p, 'Hoặc dán dữ liệu').fill(
     '#separator:Tab\n#html:true\n#columns:Front\tBack\tTags\tDeck\nscarf\t/skar:f/<br>noun<br>khăn choàng<br><img src=x onerror="window.bad=true">\ta b\tWardrobe\nempty\t\t\tWardrobe',
   )
@@ -109,7 +109,7 @@ test('Anki, dữ liệu có lỗi, mã HTML và các mẫu JSON', async ({ page:
     await click(p, 'Xác nhận nhập')
     await expect(p.getByText(/Đã nhập [14] mục/)).toBeVisible()
   }
-  await p.goto('/tu-vung')
+  await p.goto('#/tu-vung')
   await p.getByRole('link', { name: /Wardrobe/ }).click()
   await p.getByText('scarf', { exact: true }).click()
   await expect(p.getByRole('dialog')).toContainText('onerror')
@@ -139,7 +139,7 @@ test('Web Speech mô phỏng, đọc lại và dừng', async ({ page: p }) => {
       },
     })
   })
-  await p.goto('/tu-vung/office/the')
+  await p.goto('#/tu-vung/office/the')
   await click(p, 'Cài đặt')
   await select(p, 'Giọng đọc', 'en-GB')
   await select(p, 'Tốc độ đọc', '1.2')
@@ -149,7 +149,7 @@ test('Web Speech mô phỏng, đọc lại và dừng', async ({ page: p }) => {
   expect(await p.evaluate(() => window.samples)).toEqual([['approve', 'en-GB', 1.2], 'stop'])
 })
 test('Tự đánh giá dịch và đưa ngữ pháp vào lịch FSRS', async ({ page: p }) => {
-  await p.goto('/ngu-phap/to-be/luyen-tap')
+  await p.goto('#/ngu-phap/to-be/luyen-tap')
   for (let i = 0; i < 4; i++) {
     await click(p, 'Xem đáp án')
     await click(p, 'Câu tiếp theo')
@@ -160,7 +160,7 @@ test('Tự đánh giá dịch và đưa ngữ pháp vào lịch FSRS', async ({ 
   await click(p, 'Đạt yêu cầu')
   await click(p, 'Xem kết quả')
   await expect(p.getByText('Đúng 1/5 câu')).toBeVisible()
-  await p.goto('/on-tap/ngu-phap')
+  await p.goto('#/on-tap/ngu-phap')
   await select(p, 'Bài học', 'to-be')
   await click(p, 'Xem đáp án')
   await p.locator('.grades button').nth(1).click()
