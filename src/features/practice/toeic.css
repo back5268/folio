@@ -1,0 +1,52 @@
+.exam {
+  max-width: 920px;
+  margin: auto;
+}
+.exam h2 {
+  font-size: clamp(1.2rem, 2vw, 1.46rem);
+  line-height: 1.55;
+}
+.passage {
+  white-space: pre-wrap;
+  font-size: 1rem;
+  line-height: 1.84;
+  margin-block: 5px;
+  overflow-wrap: anywhere;
+}
+.passage b {
+  padding-inline: 6px;
+}
+.passage .current {
+  background: var(--accent);
+  color: var(--on-accent);
+  border-radius: 5px;
+}
+.numbers {
+  display: flex;
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.numbers button {
+  display: flex;
+  gap: 3px;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  border-radius: 12px;
+  width: 44px;
+  height: 40px;
+  border: 1px solid var(--border);
+}
+.numbers .filled {
+  background: var(--tint);
+}
+.numbers [aria-current='true'] {
+  outline: 2px solid var(--brand);
+}
+.numbers svg {
+  color: var(--star);
+}
+.exam .answers button {
+  overflow-wrap: anywhere;
+  min-width: 0;
+}

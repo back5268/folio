@@ -1,0 +1,2690 @@
+[
+  {
+    "id": "first-steps",
+    "title": "First Conversations",
+    "subtitle": "Làm quen, gia đình, đồ dùng và thói quen",
+    "level": "A1",
+    "cover": "people",
+    "words": [
+      {
+        "id": "name",
+        "en": "name",
+        "meaning": "tên",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/neɪm/",
+          "uk": "/neɪm/"
+        },
+        "example": "My name is Mai.",
+        "translation": "Tên mình là Mai.",
+        "collocation": "first name",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "student",
+        "en": "student",
+        "meaning": "học sinh, sinh viên",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈstuːdənt/",
+          "uk": "/ˈstjuːdənt/"
+        },
+        "example": "I am a new student.",
+        "translation": "Mình là học sinh mới.",
+        "collocation": "a new student",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "teacher",
+        "en": "teacher",
+        "meaning": "giáo viên",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈtiːtʃɚ/",
+          "uk": "/ˈtiːtʃə/"
+        },
+        "example": "My teacher is from Huế.",
+        "translation": "Giáo viên của mình đến từ Huế.",
+        "collocation": "an English teacher",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "friend",
+        "en": "friend",
+        "meaning": "bạn bè",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/frend/",
+          "uk": "/frend/"
+        },
+        "example": "This is my friend Minh.",
+        "translation": "Đây là bạn mình, Minh.",
+        "collocation": "a good friend",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "country",
+        "en": "country",
+        "meaning": "đất nước",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈkʌntri/",
+          "uk": "/ˈkʌntri/"
+        },
+        "example": "What country are you from?",
+        "translation": "Bạn đến từ nước nào?",
+        "collocation": "home country",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "city",
+        "en": "city",
+        "meaning": "thành phố",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈsɪti/",
+          "uk": "/ˈsɪti/"
+        },
+        "example": "I am new to this city.",
+        "translation": "Mình mới đến thành phố này.",
+        "collocation": "a big city",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "new",
+        "en": "new",
+        "meaning": "mới",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/nuː/",
+          "uk": "/njuː/"
+        },
+        "example": "Are you new here?",
+        "translation": "Bạn mới đến đây à?",
+        "collocation": "a new class",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "hello",
+        "en": "hello",
+        "meaning": "xin chào",
+        "part": "Thán từ",
+        "ipa": {
+          "us": "/həˈloʊ/",
+          "uk": "/həˈləʊ/"
+        },
+        "example": "I say hello to Lan.",
+        "translation": "Mình chào Lan.",
+        "collocation": "say hello",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "meet",
+        "en": "meet",
+        "meaning": "gặp gỡ",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/miːt/",
+          "uk": "/miːt/"
+        },
+        "example": "It is nice to meet you.",
+        "translation": "Rất vui được gặp bạn.",
+        "collocation": "meet a friend",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "from",
+        "en": "from",
+        "meaning": "từ, đến từ",
+        "part": "Giới từ",
+        "ipa": {
+          "us": "/frʌm/",
+          "uk": "/frɒm/"
+        },
+        "example": "We are from Việt Nam.",
+        "translation": "Chúng mình đến từ Việt Nam.",
+        "collocation": "be from",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "family",
+        "en": "family",
+        "meaning": "gia đình",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈfæməli/",
+          "uk": "/ˈfæməli/"
+        },
+        "example": "My family is small.",
+        "translation": "Gia đình tôi có ít người.",
+        "collocation": "a small family",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "mother",
+        "en": "mother",
+        "meaning": "mẹ",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈmʌðɚ/",
+          "uk": "/ˈmʌðə/"
+        },
+        "example": "My mother is a teacher.",
+        "translation": "Mẹ tôi là giáo viên.",
+        "collocation": "my mother",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "father",
+        "en": "father",
+        "meaning": "bố",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈfɑːðɚ/",
+          "uk": "/ˈfɑːðə/"
+        },
+        "example": "His father is at home.",
+        "translation": "Bố của cậu ấy ở nhà.",
+        "collocation": "his father",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "brother",
+        "en": "brother",
+        "meaning": "anh hoặc em trai",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈbrʌðɚ/",
+          "uk": "/ˈbrʌðə/"
+        },
+        "example": "I have one brother.",
+        "translation": "Tôi có một anh trai.",
+        "collocation": "an older brother",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "sister",
+        "en": "sister",
+        "meaning": "chị hoặc em gái",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈsɪstɚ/",
+          "uk": "/ˈsɪstə/"
+        },
+        "example": "My sister is ten.",
+        "translation": "Em gái tôi mười tuổi.",
+        "collocation": "a younger sister",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "child",
+        "en": "child",
+        "meaning": "đứa trẻ, con",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/tʃaɪld/",
+          "uk": "/tʃaɪld/"
+        },
+        "example": "They have one child.",
+        "translation": "Họ có một người con.",
+        "collocation": "an only child",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "parent",
+        "en": "parent",
+        "meaning": "bố hoặc mẹ",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈperənt/",
+          "uk": "/ˈpeərənt/"
+        },
+        "example": "One parent is here.",
+        "translation": "Một phụ huynh đang ở đây.",
+        "collocation": "a single parent",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "baby",
+        "en": "baby",
+        "meaning": "em bé",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈbeɪbi/",
+          "uk": "/ˈbeɪbi/"
+        },
+        "example": "The baby is asleep.",
+        "translation": "Em bé đang ngủ.",
+        "collocation": "a baby girl",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "son",
+        "en": "son",
+        "meaning": "con trai",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/sʌn/",
+          "uk": "/sʌn/"
+        },
+        "example": "Our son is six.",
+        "translation": "Con trai chúng tôi sáu tuổi.",
+        "collocation": "their son",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "daughter",
+        "en": "daughter",
+        "meaning": "con gái",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈdɔːtɚ/",
+          "uk": "/ˈdɔːtə/"
+        },
+        "example": "Her daughter is a student.",
+        "translation": "Con gái cô ấy là sinh viên.",
+        "collocation": "our daughter",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "bag",
+        "en": "bag",
+        "meaning": "túi xách",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/bæɡ/",
+          "uk": "/bæɡ/"
+        },
+        "example": "This bag is mine.",
+        "translation": "Túi này là của tôi.",
+        "collocation": "a school bag",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "phone",
+        "en": "phone",
+        "meaning": "điện thoại",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/foʊn/",
+          "uk": "/fəʊn/"
+        },
+        "example": "Is this your phone?",
+        "translation": "Đây là điện thoại của bạn à?",
+        "collocation": "a mobile phone",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "pen",
+        "en": "pen",
+        "meaning": "bút mực",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/pen/",
+          "uk": "/pen/"
+        },
+        "example": "That blue pen is hers.",
+        "translation": "Chiếc bút mực xanh kia là của cô ấy.",
+        "collocation": "a blue pen",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "key",
+        "en": "key",
+        "meaning": "chìa khóa",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/kiː/",
+          "uk": "/kiː/"
+        },
+        "example": "I have your key.",
+        "translation": "Tôi đang giữ chìa khóa của bạn.",
+        "collocation": "a house key",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "bike",
+        "en": "bike",
+        "meaning": "xe đạp",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/baɪk/",
+          "uk": "/baɪk/"
+        },
+        "example": "My bike is red.",
+        "translation": "Xe đạp của tôi màu đỏ.",
+        "collocation": "ride a bike",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "watch",
+        "en": "watch",
+        "meaning": "đồng hồ đeo tay",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/wɑːtʃ/",
+          "uk": "/wɒtʃ/"
+        },
+        "example": "His watch is on the desk.",
+        "translation": "Đồng hồ đeo tay của anh ấy ở trên bàn.",
+        "collocation": "wear a watch",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "notebook",
+        "en": "notebook",
+        "meaning": "vở ghi",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈnoʊtbʊk/",
+          "uk": "/ˈnəʊtbʊk/"
+        },
+        "example": "My notebook is in my bag.",
+        "translation": "Vở của tôi ở trong túi.",
+        "collocation": "a small notebook",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "desk",
+        "en": "desk",
+        "meaning": "bàn học, bàn làm việc",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/desk/",
+          "uk": "/desk/"
+        },
+        "example": "This is her desk.",
+        "translation": "Đây là bàn học của cô ấy.",
+        "collocation": "at my desk",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "wake",
+        "en": "wake",
+        "meaning": "thức giấc",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/weɪk/",
+          "uk": "/weɪk/"
+        },
+        "example": "I wake up at six.",
+        "translation": "Tôi thức dậy lúc sáu giờ.",
+        "collocation": "wake up",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "walk",
+        "en": "walk",
+        "meaning": "đi bộ",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/wɔːk/",
+          "uk": "/wɔːk/"
+        },
+        "example": "We walk to school.",
+        "translation": "Chúng tôi đi bộ đến trường.",
+        "collocation": "walk home",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "work",
+        "en": "work",
+        "meaning": "làm việc",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/wɝːk/",
+          "uk": "/wɜːk/"
+        },
+        "example": "I work in the morning.",
+        "translation": "Tôi làm việc vào buổi sáng.",
+        "collocation": "work at home",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "sleep",
+        "en": "sleep",
+        "meaning": "ngủ",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/sliːp/",
+          "uk": "/sliːp/"
+        },
+        "example": "I sleep for eight hours.",
+        "translation": "Tôi ngủ tám tiếng.",
+        "collocation": "sleep well",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "read",
+        "en": "read",
+        "meaning": "đọc",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/riːd/",
+          "uk": "/riːd/"
+        },
+        "example": "We read every night.",
+        "translation": "Tối nào chúng tôi cũng đọc sách.",
+        "collocation": "read a story",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      },
+      {
+        "id": "eat",
+        "en": "eat",
+        "meaning": "ăn",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/iːt/",
+          "uk": "/iːt/"
+        },
+        "example": "I eat breakfast at home.",
+        "translation": "Tôi ăn sáng ở nhà.",
+        "collocation": "eat breakfast",
+        "topic": "Làm quen, gia đình, đồ dùng và thói quen",
+        "level": "A1"
+      }
+    ]
+  },
+  {
+    "id": "everyday-places",
+    "title": "Places & Pastimes",
+    "subtitle": "Ăn uống, nơi ở và sở thích",
+    "level": "A1",
+    "cover": "life",
+    "words": [
+      {
+        "id": "apple",
+        "en": "apple",
+        "meaning": "quả táo",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈæpəl/",
+          "uk": "/ˈæpəl/"
+        },
+        "example": "Can I have an apple?",
+        "translation": "Cho tôi một quả táo được không?",
+        "collocation": "a red apple",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "egg",
+        "en": "egg",
+        "meaning": "quả trứng",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/eɡ/",
+          "uk": "/eɡ/"
+        },
+        "example": "I have an egg for breakfast.",
+        "translation": "Tôi ăn một quả trứng vào bữa sáng.",
+        "collocation": "a boiled egg",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "sandwich",
+        "en": "sandwich",
+        "meaning": "bánh mì kẹp",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈsænwɪtʃ/",
+          "uk": "/ˈsænwɪtʃ/"
+        },
+        "example": "I would like a sandwich.",
+        "translation": "Tôi muốn một chiếc bánh mì kẹp.",
+        "collocation": "a cheese sandwich",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "orange",
+        "en": "orange",
+        "meaning": "quả cam",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈɔːrɪndʒ/",
+          "uk": "/ˈɒrɪndʒ/"
+        },
+        "example": "She has an orange.",
+        "translation": "Cô ấy có một quả cam.",
+        "collocation": "peel an orange",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "cake",
+        "en": "cake",
+        "meaning": "bánh ngọt",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/keɪk/",
+          "uk": "/keɪk/"
+        },
+        "example": "The cake is for Tom.",
+        "translation": "Chiếc bánh ngọt dành cho Tom.",
+        "collocation": "a slice of cake",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "coffee",
+        "en": "coffee",
+        "meaning": "cà phê",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈkɑːfi/",
+          "uk": "/ˈkɒfi/"
+        },
+        "example": "The coffee is hot.",
+        "translation": "Cà phê đang nóng.",
+        "collocation": "a cup of coffee",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "tea",
+        "en": "tea",
+        "meaning": "trà",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/tiː/",
+          "uk": "/tiː/"
+        },
+        "example": "Can I have some tea?",
+        "translation": "Cho tôi chút trà nhé?",
+        "collocation": "green tea",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "milk",
+        "en": "milk",
+        "meaning": "sữa",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/mɪlk/",
+          "uk": "/mɪlk/"
+        },
+        "example": "I like milk in my tea.",
+        "translation": "Tôi thích thêm sữa vào trà.",
+        "collocation": "a glass of milk",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "park",
+        "en": "park",
+        "meaning": "công viên",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/pɑːrk/",
+          "uk": "/pɑːk/"
+        },
+        "example": "The park is quiet.",
+        "translation": "Công viên yên tĩnh.",
+        "collocation": "in the park",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "street",
+        "en": "street",
+        "meaning": "phố",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/striːt/",
+          "uk": "/striːt/"
+        },
+        "example": "This street is busy.",
+        "translation": "Con phố này nhộn nhịp.",
+        "collocation": "a busy street",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "school",
+        "en": "school",
+        "meaning": "trường học",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/skuːl/",
+          "uk": "/skuːl/"
+        },
+        "example": "My school is small.",
+        "translation": "Trường tôi nhỏ.",
+        "collocation": "go to school",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "shop",
+        "en": "shop",
+        "meaning": "cửa hiệu nhỏ",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ʃɑːp/",
+          "uk": "/ʃɒp/"
+        },
+        "example": "The little shop is open.",
+        "translation": "Cửa hiệu nhỏ đang mở cửa.",
+        "collocation": "a corner shop",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "library",
+        "en": "library",
+        "meaning": "thư viện",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈlaɪbreri/",
+          "uk": "/ˈlaɪbrəri/"
+        },
+        "example": "Our library is new.",
+        "translation": "Thư viện của chúng tôi còn mới.",
+        "collocation": "a public library",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "small",
+        "en": "small",
+        "meaning": "nhỏ",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/smɔːl/",
+          "uk": "/smɔːl/"
+        },
+        "example": "It is a small town.",
+        "translation": "Đó là một thị trấn nhỏ.",
+        "collocation": "a small town",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "big",
+        "en": "big",
+        "meaning": "to, lớn",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/bɪɡ/",
+          "uk": "/bɪɡ/"
+        },
+        "example": "They live in a big city.",
+        "translation": "Họ sống ở một thành phố lớn.",
+        "collocation": "a big city",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "quiet",
+        "en": "quiet",
+        "meaning": "yên tĩnh",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/ˈkwaɪət/",
+          "uk": "/ˈkwaɪət/"
+        },
+        "example": "The library is quiet today.",
+        "translation": "Hôm nay thư viện yên tĩnh.",
+        "collocation": "a quiet place",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "house",
+        "en": "house",
+        "meaning": "ngôi nhà",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/haʊs/",
+          "uk": "/haʊs/"
+        },
+        "example": "There is a house by the lake.",
+        "translation": "Có một ngôi nhà bên hồ.",
+        "collocation": "a family house",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "bed",
+        "en": "bed",
+        "meaning": "giường",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/bed/",
+          "uk": "/bed/"
+        },
+        "example": "There is a bed in my room.",
+        "translation": "Phòng tôi có một chiếc giường.",
+        "collocation": "make the bed",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "chair",
+        "en": "chair",
+        "meaning": "ghế tựa",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/tʃer/",
+          "uk": "/tʃeə/"
+        },
+        "example": "There is a chair by the window.",
+        "translation": "Có một chiếc ghế tựa cạnh cửa sổ.",
+        "collocation": "a wooden chair",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "door",
+        "en": "door",
+        "meaning": "cửa ra vào",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/dɔːr/",
+          "uk": "/dɔː/"
+        },
+        "example": "There is a key in the door.",
+        "translation": "Có một chiếc chìa khóa cắm ở cửa.",
+        "collocation": "open the door",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "window",
+        "en": "window",
+        "meaning": "cửa sổ",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈwɪndoʊ/",
+          "uk": "/ˈwɪndəʊ/"
+        },
+        "example": "Is there a window in the kitchen?",
+        "translation": "Nhà bếp có cửa sổ không?",
+        "collocation": "close the window",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "lamp",
+        "en": "lamp",
+        "meaning": "đèn bàn, đèn đứng",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/læmp/",
+          "uk": "/læmp/"
+        },
+        "example": "There is a lamp on the desk.",
+        "translation": "Có một chiếc đèn trên bàn.",
+        "collocation": "a desk lamp",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "swim",
+        "en": "swim",
+        "meaning": "bơi",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/swɪm/",
+          "uk": "/swɪm/"
+        },
+        "example": "Can you swim?",
+        "translation": "Bạn biết bơi không?",
+        "collocation": "swim in the sea",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "dance",
+        "en": "dance",
+        "meaning": "nhảy múa",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/dæns/",
+          "uk": "/dɑːns/"
+        },
+        "example": "My sister can dance.",
+        "translation": "Em gái tôi biết nhảy.",
+        "collocation": "dance to music",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "sing",
+        "en": "sing",
+        "meaning": "hát",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/sɪŋ/",
+          "uk": "/sɪŋ/"
+        },
+        "example": "We can sing together.",
+        "translation": "Chúng ta có thể hát cùng nhau.",
+        "collocation": "sing a song",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "play",
+        "en": "play",
+        "meaning": "chơi",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/pleɪ/",
+          "uk": "/pleɪ/"
+        },
+        "example": "Can you play tennis?",
+        "translation": "Bạn biết chơi quần vợt không?",
+        "collocation": "play tennis",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "draw",
+        "en": "draw",
+        "meaning": "vẽ",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/drɔː/",
+          "uk": "/drɔː/"
+        },
+        "example": "I can draw a cat.",
+        "translation": "Tôi có thể vẽ một con mèo.",
+        "collocation": "draw a picture",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "run",
+        "en": "run",
+        "meaning": "chạy bộ",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/rʌn/",
+          "uk": "/rʌn/"
+        },
+        "example": "They can run very fast.",
+        "translation": "Họ có thể chạy rất nhanh.",
+        "collocation": "run fast",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "music",
+        "en": "music",
+        "meaning": "âm nhạc",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈmjuːzɪk/",
+          "uk": "/ˈmjuːzɪk/"
+        },
+        "example": "I listen to music after school.",
+        "translation": "Tôi nghe nhạc sau giờ học.",
+        "collocation": "listen to music",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      },
+      {
+        "id": "game",
+        "en": "game",
+        "meaning": "trò chơi",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ɡeɪm/",
+          "uk": "/ɡeɪm/"
+        },
+        "example": "Can we play a game?",
+        "translation": "Chúng mình chơi một trò nhé?",
+        "collocation": "play a game",
+        "topic": "Ăn uống, nơi ở và sở thích",
+        "level": "A1"
+      }
+    ]
+  },
+  {
+    "id": "out-and-about",
+    "title": "Out & About",
+    "subtitle": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+    "level": "A2",
+    "cover": "travel",
+    "words": [
+      {
+        "id": "wait",
+        "en": "wait",
+        "meaning": "chờ đợi",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/weɪt/",
+          "uk": "/weɪt/"
+        },
+        "example": "Please wait for me at the station.",
+        "translation": "Hãy chờ tôi ở nhà ga.",
+        "collocation": "wait for a bus",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "drive",
+        "en": "drive",
+        "meaning": "lái ô tô",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/draɪv/",
+          "uk": "/draɪv/"
+        },
+        "example": "Do you usually drive to work?",
+        "translation": "Bạn thường lái ô tô đi làm à?",
+        "collocation": "drive to work",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "ride",
+        "en": "ride",
+        "meaning": "đi, cưỡi xe hai bánh",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/raɪd/",
+          "uk": "/raɪd/"
+        },
+        "example": "I ride my bike to the station.",
+        "translation": "Tôi đạp xe đến ga.",
+        "collocation": "ride a bike",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "train",
+        "en": "train",
+        "meaning": "tàu hỏa",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/treɪn/",
+          "uk": "/treɪn/"
+        },
+        "example": "Our train is leaving now.",
+        "translation": "Tàu của chúng tôi đang rời ga.",
+        "collocation": "catch a train",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "bus",
+        "en": "bus",
+        "meaning": "xe buýt",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/bʌs/",
+          "uk": "/bʌs/"
+        },
+        "example": "The bus is coming.",
+        "translation": "Xe buýt đang đến.",
+        "collocation": "a bus stop",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "visit",
+        "en": "visit",
+        "meaning": "đến thăm",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/ˈvɪzɪt/",
+          "uk": "/ˈvɪzɪt/"
+        },
+        "example": "Did you visit the museum?",
+        "translation": "Bạn đã đến thăm bảo tàng chưa?",
+        "collocation": "visit a museum",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "travel-verb",
+        "en": "travel",
+        "meaning": "đi du lịch",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/ˈtrævəl/",
+          "uk": "/ˈtrævəl/"
+        },
+        "example": "Did they travel by train?",
+        "translation": "Họ đi du lịch bằng tàu hỏa à?",
+        "collocation": "travel by train",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "miss",
+        "en": "miss",
+        "meaning": "lỡ chuyến",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/mɪs/",
+          "uk": "/mɪs/"
+        },
+        "example": "Did you miss the last bus?",
+        "translation": "Bạn đã lỡ chuyến xe buýt cuối à?",
+        "collocation": "miss a flight",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "enjoy",
+        "en": "enjoy",
+        "meaning": "thích, tận hưởng",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/ɪnˈdʒɔɪ/",
+          "uk": "/ɪnˈdʒɔɪ/"
+        },
+        "example": "Did you enjoy the journey?",
+        "translation": "Bạn có thích chuyến đi không?",
+        "collocation": "enjoy a trip",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "yesterday",
+        "en": "yesterday",
+        "meaning": "hôm qua",
+        "part": "Trạng từ",
+        "ipa": {
+          "us": "/ˈjestɚdeɪ/",
+          "uk": "/ˈjestədeɪ/"
+        },
+        "example": "We arrived yesterday.",
+        "translation": "Chúng tôi đến hôm qua.",
+        "collocation": "yesterday morning",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "beach",
+        "en": "beach",
+        "meaning": "bãi biển",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/biːtʃ/",
+          "uk": "/biːtʃ/"
+        },
+        "example": "We walked along the beach.",
+        "translation": "Chúng tôi đi bộ dọc bãi biển.",
+        "collocation": "a sandy beach",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "rice",
+        "en": "rice",
+        "meaning": "gạo, cơm",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/raɪs/",
+          "uk": "/raɪs/"
+        },
+        "example": "How much rice do we need?",
+        "translation": "Ta cần bao nhiêu gạo?",
+        "collocation": "a bowl of rice",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "water",
+        "en": "water",
+        "meaning": "nước uống",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈwɔːtɚ/",
+          "uk": "/ˈwɔːtə/"
+        },
+        "example": "We need some water.",
+        "translation": "Chúng ta cần một ít nước.",
+        "collocation": "a bottle of water",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "bread",
+        "en": "bread",
+        "meaning": "bánh mì",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/bred/",
+          "uk": "/bred/"
+        },
+        "example": "How much bread is left?",
+        "translation": "Còn lại bao nhiêu bánh mì?",
+        "collocation": "a loaf of bread",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "tomato",
+        "en": "tomato",
+        "meaning": "quả cà chua",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/təˈmeɪtoʊ/",
+          "uk": "/təˈmɑːtəʊ/"
+        },
+        "example": "We need one tomato for the soup.",
+        "translation": "Ta cần một quả cà chua để nấu súp.",
+        "collocation": "a ripe tomato",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "bottle",
+        "en": "bottle",
+        "meaning": "chai",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈbɑːtəl/",
+          "uk": "/ˈbɒtəl/"
+        },
+        "example": "I bought a bottle of milk.",
+        "translation": "Tôi mua một chai sữa.",
+        "collocation": "a glass bottle",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "kilo",
+        "en": "kilo",
+        "meaning": "ki-lô-gam",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈkiːloʊ/",
+          "uk": "/ˈkiːləʊ/"
+        },
+        "example": "I need a kilo of rice.",
+        "translation": "Tôi cần một cân gạo.",
+        "collocation": "half a kilo",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "banana",
+        "en": "banana",
+        "meaning": "quả chuối",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/bəˈnænə/",
+          "uk": "/bəˈnɑːnə/"
+        },
+        "example": "There is one banana left.",
+        "translation": "Còn lại một quả chuối.",
+        "collocation": "a ripe banana",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "fruit",
+        "en": "fruit",
+        "meaning": "trái cây",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/fruːt/",
+          "uk": "/fruːt/"
+        },
+        "example": "How much fruit do you eat?",
+        "translation": "Bạn ăn bao nhiêu trái cây?",
+        "collocation": "fresh fruit",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "noon",
+        "en": "noon",
+        "meaning": "giữa trưa",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/nuːn/",
+          "uk": "/nuːn/"
+        },
+        "example": "Meet me at noon.",
+        "translation": "Gặp tôi lúc mười hai giờ trưa nhé.",
+        "collocation": "at noon",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "tonight",
+        "en": "tonight",
+        "meaning": "tối nay",
+        "part": "Trạng từ",
+        "ipa": {
+          "us": "/təˈnaɪt/",
+          "uk": "/təˈnaɪt/"
+        },
+        "example": "Are you free tonight?",
+        "translation": "Tối nay bạn có rảnh không?",
+        "collocation": "later tonight",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "tomorrow",
+        "en": "tomorrow",
+        "meaning": "ngày mai",
+        "part": "Trạng từ",
+        "ipa": {
+          "us": "/təˈmɑːroʊ/",
+          "uk": "/təˈmɒrəʊ/"
+        },
+        "example": "I can meet you tomorrow.",
+        "translation": "Ngày mai tôi có thể gặp bạn.",
+        "collocation": "tomorrow morning",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "Monday",
+        "en": "Monday",
+        "meaning": "thứ Hai",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈmʌndeɪ/",
+          "uk": "/ˈmʌndeɪ/"
+        },
+        "example": "Our class starts on Monday.",
+        "translation": "Lớp chúng tôi bắt đầu vào thứ Hai.",
+        "collocation": "on Monday",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "entrance",
+        "en": "entrance",
+        "meaning": "lối vào",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈentrəns/",
+          "uk": "/ˈentrəns/"
+        },
+        "example": "Wait at the main entrance.",
+        "translation": "Chờ ở lối vào chính nhé.",
+        "collocation": "the main entrance",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      },
+      {
+        "id": "corner",
+        "en": "corner",
+        "meaning": "góc đường",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈkɔːrnɚ/",
+          "uk": "/ˈkɔːnə/"
+        },
+        "example": "The café is on the corner.",
+        "translation": "Quán cà phê ở góc đường.",
+        "collocation": "on the corner",
+        "topic": "Di chuyển, du lịch, đi chợ và cuộc hẹn",
+        "level": "A2"
+      }
+    ]
+  },
+  {
+    "id": "choices",
+    "title": "Everyday Choices",
+    "subtitle": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+    "level": "A2",
+    "cover": "shopping",
+    "words": [
+      {
+        "id": "cheap",
+        "en": "cheap",
+        "meaning": "rẻ",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/tʃiːp/",
+          "uk": "/tʃiːp/"
+        },
+        "example": "These pens are cheap.",
+        "translation": "Mấy chiếc bút này rẻ.",
+        "collocation": "a cheap gift",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "expensive",
+        "en": "expensive",
+        "meaning": "đắt",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/ɪkˈspensɪv/",
+          "uk": "/ɪkˈspensɪv/"
+        },
+        "example": "This watch is more expensive than mine.",
+        "translation": "Đồng hồ này đắt hơn đồng hồ của tôi.",
+        "collocation": "an expensive watch",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "light",
+        "en": "light",
+        "meaning": "nhẹ",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/laɪt/",
+          "uk": "/laɪt/"
+        },
+        "example": "This bag is light enough for a child.",
+        "translation": "Túi này đủ nhẹ cho một đứa trẻ mang.",
+        "collocation": "a light bag",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "heavy",
+        "en": "heavy",
+        "meaning": "nặng",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/ˈhevi/",
+          "uk": "/ˈhevi/"
+        },
+        "example": "These boxes are too heavy.",
+        "translation": "Những chiếc hộp này nặng quá.",
+        "collocation": "a heavy box",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "gift",
+        "en": "gift",
+        "meaning": "món quà",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ɡɪft/",
+          "uk": "/ɡɪft/"
+        },
+        "example": "I chose a gift for my sister.",
+        "translation": "Tôi chọn quà cho em gái.",
+        "collocation": "a birthday gift",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "pack",
+        "en": "pack",
+        "meaning": "đóng gói, xếp đồ",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/pæk/",
+          "uk": "/pæk/"
+        },
+        "example": "I am going to pack my bag tonight.",
+        "translation": "Tối nay tôi định xếp đồ vào túi.",
+        "collocation": "pack a bag",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "leave",
+        "en": "leave",
+        "meaning": "rời đi",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/liːv/",
+          "uk": "/liːv/"
+        },
+        "example": "We are going to leave at seven.",
+        "translation": "Chúng tôi định rời đi lúc bảy giờ.",
+        "collocation": "leave early",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "rent",
+        "en": "rent",
+        "meaning": "thuê để sử dụng",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/rent/",
+          "uk": "/rent/"
+        },
+        "example": "Are you going to rent a car?",
+        "translation": "Bạn định thuê xe ô tô à?",
+        "collocation": "rent a car",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "hotel-noun",
+        "en": "hotel",
+        "meaning": "khách sạn",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/hoʊˈtel/",
+          "uk": "/həʊˈtel/"
+        },
+        "example": "We are going to stay at a small hotel.",
+        "translation": "Chúng tôi định ở một khách sạn nhỏ.",
+        "collocation": "book a hotel",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "map",
+        "en": "map",
+        "meaning": "bản đồ",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/mæp/",
+          "uk": "/mæp/"
+        },
+        "example": "I am going to buy a map.",
+        "translation": "Tôi định mua một tấm bản đồ.",
+        "collocation": "a city map",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "suitcase",
+        "en": "suitcase",
+        "meaning": "va li",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈsuːtkeɪs/",
+          "uk": "/ˈsuːtkeɪs/"
+        },
+        "example": "Is your suitcase ready?",
+        "translation": "Bạn đã chuẩn bị va li xong chưa?",
+        "collocation": "pack a suitcase",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "tired",
+        "en": "tired",
+        "meaning": "mệt",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/taɪɚd/",
+          "uk": "/taɪəd/"
+        },
+        "example": "You look tired.",
+        "translation": "Trông bạn có vẻ mệt.",
+        "collocation": "feel tired",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "sick",
+        "en": "sick",
+        "meaning": "bị ốm",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/sɪk/",
+          "uk": "/sɪk/"
+        },
+        "example": "I feel sick today.",
+        "translation": "Hôm nay tôi thấy không khỏe.",
+        "collocation": "feel sick",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "rest",
+        "en": "rest",
+        "meaning": "nghỉ ngơi",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/rest/",
+          "uk": "/rest/"
+        },
+        "example": "You should rest this afternoon.",
+        "translation": "Chiều nay bạn nên nghỉ ngơi.",
+        "collocation": "rest at home",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "headache",
+        "en": "headache",
+        "meaning": "cơn đau đầu",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈhedeɪk/",
+          "uk": "/ˈhedeɪk/"
+        },
+        "example": "I have a headache.",
+        "translation": "Tôi bị đau đầu.",
+        "collocation": "have a headache",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "doctor",
+        "en": "doctor",
+        "meaning": "bác sĩ",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈdɑːktɚ/",
+          "uk": "/ˈdɒktə/"
+        },
+        "example": "She has an appointment with her doctor.",
+        "translation": "Cô ấy có hẹn với bác sĩ.",
+        "collocation": "see a doctor",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "dentist",
+        "en": "dentist",
+        "meaning": "nha sĩ",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈdentɪst/",
+          "uk": "/ˈdentɪst/"
+        },
+        "example": "I am going to see the dentist.",
+        "translation": "Tôi sắp đi khám nha sĩ.",
+        "collocation": "visit the dentist",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "better",
+        "en": "better",
+        "meaning": "khỏe hơn",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/ˈbetɚ/",
+          "uk": "/ˈbetə/"
+        },
+        "example": "I feel much better today.",
+        "translation": "Hôm nay tôi thấy khỏe hơn nhiều.",
+        "collocation": "feel better",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "feel",
+        "en": "feel",
+        "meaning": "cảm thấy",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/fiːl/",
+          "uk": "/fiːl/"
+        },
+        "example": "How do you feel now?",
+        "translation": "Giờ bạn cảm thấy thế nào?",
+        "collocation": "feel well",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "hurt",
+        "en": "hurt",
+        "meaning": "đau nhức",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/hɝːt/",
+          "uk": "/hɜːt/"
+        },
+        "example": "My feet hurt after the walk.",
+        "translation": "Chân tôi đau sau khi đi bộ.",
+        "collocation": "my feet hurt",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "early",
+        "en": "early",
+        "meaning": "sớm",
+        "part": "Trạng từ",
+        "ipa": {
+          "us": "/ˈɝːli/",
+          "uk": "/ˈɜːli/"
+        },
+        "example": "You should go to bed early.",
+        "translation": "Bạn nên đi ngủ sớm.",
+        "collocation": "go to bed early",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "rain",
+        "en": "rain",
+        "meaning": "mưa",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/reɪn/",
+          "uk": "/reɪn/"
+        },
+        "example": "We stayed inside because of the rain.",
+        "translation": "Chúng tôi ở trong nhà vì trời mưa.",
+        "collocation": "heavy rain",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "late",
+        "en": "late",
+        "meaning": "muộn",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/leɪt/",
+          "uk": "/leɪt/"
+        },
+        "example": "I was late because I missed the bus.",
+        "translation": "Tôi đến muộn vì lỡ xe buýt.",
+        "collocation": "be late",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "change",
+        "en": "change",
+        "meaning": "thay đổi",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/tʃeɪndʒ/",
+          "uk": "/tʃeɪndʒ/"
+        },
+        "example": "Can we change the date?",
+        "translation": "Ta đổi ngày được không?",
+        "collocation": "change the date",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "forget",
+        "en": "forget",
+        "meaning": "quên",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/fɚˈɡet/",
+          "uk": "/fəˈɡet/"
+        },
+        "example": "Please do not forget the tickets.",
+        "translation": "Đừng quên vé nhé.",
+        "collocation": "forget a name",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      },
+      {
+        "id": "sorry",
+        "en": "sorry",
+        "meaning": "lấy làm tiếc, xin lỗi",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/ˈsɑːri/",
+          "uk": "/ˈsɒri/"
+        },
+        "example": "I am sorry I missed your call.",
+        "translation": "Tôi xin lỗi vì đã lỡ cuộc gọi của bạn.",
+        "collocation": "say sorry",
+        "topic": "Mua quà, chuẩn bị chuyến đi và chăm sóc bản thân",
+        "level": "A2"
+      }
+    ]
+  },
+  {
+    "id": "skills",
+    "title": "Skills & Experience",
+    "subtitle": "Trải nghiệm, kỹ năng và làm việc nhóm",
+    "level": "B1",
+    "cover": "technology",
+    "words": [
+      {
+        "id": "learn",
+        "en": "learn",
+        "meaning": "học kỹ năng",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/lɝːn/",
+          "uk": "/lɜːn/"
+        },
+        "example": "I want to learn a new skill.",
+        "translation": "Tôi muốn học một kỹ năng mới.",
+        "collocation": "learn to drive",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "abroad",
+        "en": "abroad",
+        "meaning": "ở nước ngoài",
+        "part": "Trạng từ",
+        "ipa": {
+          "us": "/əˈbrɔːd/",
+          "uk": "/əˈbrɔːd/"
+        },
+        "example": "Have you ever worked abroad?",
+        "translation": "Bạn đã từng làm việc ở nước ngoài chưa?",
+        "collocation": "study abroad",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "volunteer",
+        "en": "volunteer",
+        "meaning": "tình nguyện viên",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˌvɑːlənˈtɪr/",
+          "uk": "/ˌvɒlənˈtɪə/"
+        },
+        "example": "I have worked as a volunteer since May.",
+        "translation": "Tôi làm tình nguyện viên từ tháng Năm.",
+        "collocation": "a local volunteer",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "practice",
+        "en": "practice",
+        "meaning": "việc luyện tập",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈpræktɪs/",
+          "uk": "/ˈpræktɪs/"
+        },
+        "example": "I need more practice before the test.",
+        "translation": "Tôi cần luyện tập thêm trước bài kiểm tra.",
+        "collocation": "regular practice",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "improve",
+        "en": "improve",
+        "meaning": "cải thiện",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/ɪmˈpruːv/",
+          "uk": "/ɪmˈpruːv/"
+        },
+        "example": "I plan to improve my writing.",
+        "translation": "Tôi dự định cải thiện kỹ năng viết.",
+        "collocation": "improve a skill",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "avoid",
+        "en": "avoid",
+        "meaning": "tránh",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/əˈvɔɪd/",
+          "uk": "/əˈvɔɪd/"
+        },
+        "example": "I avoid checking my phone in class.",
+        "translation": "Tôi tránh xem điện thoại trong lớp.",
+        "collocation": "avoid making mistakes",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "decide",
+        "en": "decide",
+        "meaning": "quyết định",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/dɪˈsaɪd/",
+          "uk": "/dɪˈsaɪd/"
+        },
+        "example": "We need to decide which course to take.",
+        "translation": "Chúng tôi cần quyết định học khóa nào.",
+        "collocation": "decide to study",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "goal",
+        "en": "goal",
+        "meaning": "mục tiêu",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ɡoʊl/",
+          "uk": "/ɡəʊl/"
+        },
+        "example": "My goal is to read a novel in English.",
+        "translation": "Mục tiêu của tôi là đọc một cuốn tiểu thuyết bằng tiếng Anh.",
+        "collocation": "set a goal",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "habit",
+        "en": "habit",
+        "meaning": "thói quen",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈhæbɪt/",
+          "uk": "/ˈhæbɪt/"
+        },
+        "example": "Reading before bed is a useful habit.",
+        "translation": "Đọc sách trước khi ngủ là một thói quen hữu ích.",
+        "collocation": "form a habit",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "course",
+        "en": "course",
+        "meaning": "khóa học",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/kɔːrs/",
+          "uk": "/kɔːs/"
+        },
+        "example": "She decided to take a writing course.",
+        "translation": "Cô ấy quyết định học một khóa viết.",
+        "collocation": "take a course",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "skill",
+        "en": "skill",
+        "meaning": "kỹ năng",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/skɪl/",
+          "uk": "/skɪl/"
+        },
+        "example": "Listening is a skill you can develop.",
+        "translation": "Nghe là một kỹ năng có thể rèn luyện.",
+        "collocation": "develop a skill",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "team",
+        "en": "team",
+        "meaning": "nhóm cộng tác",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/tiːm/",
+          "uk": "/tiːm/"
+        },
+        "example": "Meet the team that designed the app.",
+        "translation": "Hãy gặp nhóm đã thiết kế ứng dụng.",
+        "collocation": "join a team",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "support",
+        "en": "support",
+        "meaning": "hỗ trợ",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/səˈpɔːrt/",
+          "uk": "/səˈpɔːt/"
+        },
+        "example": "We support people who work from home.",
+        "translation": "Chúng tôi hỗ trợ những người làm việc tại nhà.",
+        "collocation": "support a colleague",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "challenge",
+        "en": "challenge",
+        "meaning": "thử thách",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈtʃælɪndʒ/",
+          "uk": "/ˈtʃælɪndʒ/"
+        },
+        "example": "My first interview was a challenge.",
+        "translation": "Buổi phỏng vấn đầu tiên của tôi là một thử thách.",
+        "collocation": "face a challenge",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "opportunity",
+        "en": "opportunity",
+        "meaning": "cơ hội",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˌɑːpɚˈtuːnəti/",
+          "uk": "/ˌɒpəˈtjuːnəti/"
+        },
+        "example": "I had an opportunity to work abroad.",
+        "translation": "Tôi có cơ hội làm việc ở nước ngoài.",
+        "collocation": "a job opportunity",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "confident",
+        "en": "confident",
+        "meaning": "tự tin",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/ˈkɑːnfədənt/",
+          "uk": "/ˈkɒnfɪdənt/"
+        },
+        "example": "I feel more confident after training.",
+        "translation": "Sau khóa đào tạo tôi thấy tự tin hơn.",
+        "collocation": "feel confident",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "progress",
+        "en": "progress",
+        "meaning": "sự tiến bộ",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈprɑːɡres/",
+          "uk": "/ˈprəʊɡres/"
+        },
+        "example": "I have made progress this year.",
+        "translation": "Năm nay tôi đã tiến bộ.",
+        "collocation": "make progress",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "prepare",
+        "en": "prepare",
+        "meaning": "chuẩn bị",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/prɪˈper/",
+          "uk": "/prɪˈpeə/"
+        },
+        "example": "We prepare for interviews together.",
+        "translation": "Chúng tôi cùng chuẩn bị cho các buổi phỏng vấn.",
+        "collocation": "prepare for an exam",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "achieve",
+        "en": "achieve",
+        "meaning": "đạt được",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/əˈtʃiːv/",
+          "uk": "/əˈtʃiːv/"
+        },
+        "example": "She hopes to achieve her goal in June.",
+        "translation": "Cô ấy hy vọng đạt mục tiêu vào tháng Sáu.",
+        "collocation": "achieve a goal",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      },
+      {
+        "id": "advice",
+        "en": "advice",
+        "meaning": "lời khuyên",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ədˈvaɪs/",
+          "uk": "/ədˈvaɪs/"
+        },
+        "example": "He gave me some useful advice.",
+        "translation": "Anh ấy cho tôi vài lời khuyên hữu ích.",
+        "collocation": "give advice",
+        "topic": "Trải nghiệm, kỹ năng và làm việc nhóm",
+        "level": "B1"
+      }
+    ]
+  },
+  {
+    "id": "decisions",
+    "title": "Research & Decisions",
+    "subtitle": "Nghiên cứu, tài chính và quyết định",
+    "level": "B2",
+    "cover": "finance",
+    "words": [
+      {
+        "id": "invest",
+        "en": "invest",
+        "meaning": "đầu tư",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/ɪnˈvest/",
+          "uk": "/ɪnˈvest/"
+        },
+        "example": "We would invest more if costs fell.",
+        "translation": "Chúng tôi sẽ đầu tư nhiều hơn nếu chi phí giảm.",
+        "collocation": "invest in training",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "reduce",
+        "en": "reduce",
+        "meaning": "giảm bớt",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/rɪˈduːs/",
+          "uk": "/rɪˈdjuːs/"
+        },
+        "example": "A smaller office would reduce costs.",
+        "translation": "Văn phòng nhỏ hơn sẽ giúp giảm chi phí.",
+        "collocation": "reduce costs",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "alternative",
+        "en": "alternative",
+        "meaning": "phương án thay thế",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ɔːlˈtɝːnətɪv/",
+          "uk": "/ɔːlˈtɜːnətɪv/"
+        },
+        "example": "Is there an alternative to borrowing?",
+        "translation": "Có phương án nào thay cho việc đi vay không?",
+        "collocation": "a practical alternative",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "survey",
+        "en": "survey",
+        "meaning": "cuộc khảo sát",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈsɝːveɪ/",
+          "uk": "/ˈsɜːveɪ/"
+        },
+        "example": "The survey conducted in May covered six cities.",
+        "translation": "Cuộc khảo sát thực hiện vào tháng Năm bao quát sáu thành phố.",
+        "collocation": "conduct a survey",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "result",
+        "en": "result",
+        "meaning": "kết quả",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/rɪˈzʌlt/",
+          "uk": "/rɪˈzʌlt/"
+        },
+        "example": "The result reported yesterday surprised us.",
+        "translation": "Kết quả được báo cáo hôm qua làm chúng tôi ngạc nhiên.",
+        "collocation": "an unexpected result",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "method",
+        "en": "method",
+        "meaning": "phương pháp",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈmeθəd/",
+          "uk": "/ˈmeθəd/"
+        },
+        "example": "The method used here saves time.",
+        "translation": "Phương pháp sử dụng ở đây giúp tiết kiệm thời gian.",
+        "collocation": "a research method",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "evidence",
+        "en": "evidence",
+        "meaning": "bằng chứng",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈevɪdəns/",
+          "uk": "/ˈevɪdəns/"
+        },
+        "example": "The evidence collected so far is limited.",
+        "translation": "Bằng chứng thu thập được đến nay còn hạn chế.",
+        "collocation": "collect evidence",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "participant",
+        "en": "participant",
+        "meaning": "người tham gia",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/pɑːrˈtɪsəpənt/",
+          "uk": "/pɑːˈtɪsɪpənt/"
+        },
+        "example": "Each participant received a questionnaire.",
+        "translation": "Mỗi người tham gia nhận một bảng hỏi.",
+        "collocation": "a study participant",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "analysis",
+        "en": "analysis",
+        "meaning": "sự phân tích",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/əˈnæləsɪs/",
+          "uk": "/əˈnæləsɪs/"
+        },
+        "example": "The analysis revealed a seasonal pattern.",
+        "translation": "Kết quả phân tích cho thấy một quy luật theo mùa.",
+        "collocation": "detailed analysis",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "publish",
+        "en": "publish",
+        "meaning": "công bố",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/ˈpʌblɪʃ/",
+          "uk": "/ˈpʌblɪʃ/"
+        },
+        "example": "They plan to publish the results in May.",
+        "translation": "Họ dự định công bố kết quả vào tháng Năm.",
+        "collocation": "publish findings",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "claim",
+        "en": "claim",
+        "meaning": "khẳng định",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/kleɪm/",
+          "uk": "/kleɪm/"
+        },
+        "example": "They claim the policy has failed.",
+        "translation": "Họ khẳng định chính sách đã thất bại.",
+        "collocation": "claim that",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "reject",
+        "en": "reject",
+        "meaning": "bác bỏ",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/rɪˈdʒekt/",
+          "uk": "/rɪˈdʒekt/"
+        },
+        "example": "She said the board would reject the proposal.",
+        "translation": "Cô ấy nói hội đồng sẽ bác bỏ đề xuất.",
+        "collocation": "reject a proposal",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "estimate",
+        "en": "estimate",
+        "meaning": "ước tính",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/ˈestəmeɪt/",
+          "uk": "/ˈestɪmeɪt/"
+        },
+        "example": "We estimate the total cost at $500.",
+        "translation": "Chúng tôi ước tính tổng chi phí là 500 đô la.",
+        "collocation": "estimate the cost",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "outcome",
+        "en": "outcome",
+        "meaning": "kết quả cuối cùng",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈaʊtkʌm/",
+          "uk": "/ˈaʊtkʌm/"
+        },
+        "example": "The outcome depends on funding.",
+        "translation": "Kết quả cuối cùng phụ thuộc vào kinh phí.",
+        "collocation": "a likely outcome",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "funding",
+        "en": "funding",
+        "meaning": "kinh phí",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈfʌndɪŋ/",
+          "uk": "/ˈfʌndɪŋ/"
+        },
+        "example": "The project needs more funding.",
+        "translation": "Dự án cần thêm kinh phí.",
+        "collocation": "secure funding",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "trend",
+        "en": "trend",
+        "meaning": "xu hướng",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/trend/",
+          "uk": "/trend/"
+        },
+        "example": "The figures show a clear trend.",
+        "translation": "Số liệu cho thấy một xu hướng rõ rệt.",
+        "collocation": "a growing trend",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "evaluate",
+        "en": "evaluate",
+        "meaning": "đánh giá",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/ɪˈvæljueɪt/",
+          "uk": "/ɪˈvæljueɪt/"
+        },
+        "example": "We need to evaluate both options.",
+        "translation": "Chúng ta cần đánh giá cả hai lựa chọn.",
+        "collocation": "evaluate a proposal",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "recommend",
+        "en": "recommend",
+        "meaning": "đề xuất, khuyến nghị",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/ˌrekəˈmend/",
+          "uk": "/ˌrekəˈmend/"
+        },
+        "example": "I recommend a second survey.",
+        "translation": "Tôi đề xuất tiến hành khảo sát lần hai.",
+        "collocation": "recommend a change",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "impact",
+        "en": "impact",
+        "meaning": "tác động",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈɪmpækt/",
+          "uk": "/ˈɪmpækt/"
+        },
+        "example": "The study measured the impact of training.",
+        "translation": "Nghiên cứu đo lường tác động của đào tạo.",
+        "collocation": "a lasting impact",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      },
+      {
+        "id": "debate",
+        "en": "debate",
+        "meaning": "cuộc tranh luận",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/dɪˈbeɪt/",
+          "uk": "/dɪˈbeɪt/"
+        },
+        "example": "The decision led to a public debate.",
+        "translation": "Quyết định này dẫn tới một cuộc tranh luận công khai.",
+        "collocation": "a public debate",
+        "topic": "Nghiên cứu, tài chính và quyết định",
+        "level": "B2"
+      }
+    ]
+  },
+  {
+    "id": "arguments",
+    "title": "Argument & Nuance",
+    "subtitle": "Lập luận và sắc thái",
+    "level": "C1",
+    "cover": "cabin",
+    "words": [
+      {
+        "id": "assumption",
+        "en": "assumption",
+        "meaning": "giả định",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/əˈsʌmpʃən/",
+          "uk": "/əˈsʌmpʃən/"
+        },
+        "example": "Rarely has that assumption been questioned.",
+        "translation": "Giả định đó hiếm khi bị chất vấn.",
+        "collocation": "challenge an assumption",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "scrutiny",
+        "en": "scrutiny",
+        "meaning": "sự xem xét kỹ lưỡng",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈskruːtəni/",
+          "uk": "/ˈskruːtəni/"
+        },
+        "example": "The figures failed to withstand scrutiny.",
+        "translation": "Các số liệu không đứng vững khi được xem xét kỹ.",
+        "collocation": "close scrutiny",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "precedent",
+        "en": "precedent",
+        "meaning": "tiền lệ",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈpresɪdənt/",
+          "uk": "/ˈpresɪdənt/"
+        },
+        "example": "The ruling set a legal precedent.",
+        "translation": "Phán quyết tạo ra một tiền lệ pháp lý.",
+        "collocation": "set a precedent",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "bias",
+        "en": "bias",
+        "meaning": "thiên lệch",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈbaɪəs/",
+          "uk": "/ˈbaɪəs/"
+        },
+        "example": "Only later did we detect the bias.",
+        "translation": "Mãi sau chúng tôi mới phát hiện sự thiên lệch.",
+        "collocation": "selection bias",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "undermine",
+        "en": "undermine",
+        "meaning": "làm suy yếu",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/ˌʌndɚˈmaɪn/",
+          "uk": "/ˌʌndəˈmaɪn/"
+        },
+        "example": "These omissions may undermine public trust.",
+        "translation": "Những thiếu sót này có thể làm suy giảm lòng tin của công chúng.",
+        "collocation": "undermine trust",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "concede",
+        "en": "concede",
+        "meaning": "miễn cưỡng thừa nhận",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/kənˈsiːd/",
+          "uk": "/kənˈsiːd/"
+        },
+        "example": "I concede that the sample was small.",
+        "translation": "Tôi đành thừa nhận cỡ mẫu nhỏ.",
+        "collocation": "concede a point",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "nuance",
+        "en": "nuance",
+        "meaning": "sắc thái tinh tế",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈnuːɑːns/",
+          "uk": "/ˈnjuːɑːns/"
+        },
+        "example": "What the translation lacks is nuance.",
+        "translation": "Điều bản dịch còn thiếu là sắc thái tinh tế.",
+        "collocation": "a subtle nuance",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "rationale",
+        "en": "rationale",
+        "meaning": "cơ sở lý luận",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˌræʃəˈnæl/",
+          "uk": "/ˌræʃəˈnæl/"
+        },
+        "example": "It was the rationale that puzzled us.",
+        "translation": "Chính cơ sở lý luận khiến chúng tôi bối rối.",
+        "collocation": "the rationale behind a decision",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "consensus",
+        "en": "consensus",
+        "meaning": "sự đồng thuận",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/kənˈsensəs/",
+          "uk": "/kənˈsensəs/"
+        },
+        "example": "What we need now is consensus.",
+        "translation": "Điều chúng ta cần lúc này là sự đồng thuận.",
+        "collocation": "reach a consensus",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "incentive",
+        "en": "incentive",
+        "meaning": "động lực khuyến khích",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ɪnˈsentɪv/",
+          "uk": "/ɪnˈsentɪv/"
+        },
+        "example": "The bonus offered little incentive to stay.",
+        "translation": "Khoản thưởng tạo ra rất ít động lực để ở lại.",
+        "collocation": "a financial incentive",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "constraint",
+        "en": "constraint",
+        "meaning": "yếu tố hạn chế",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/kənˈstreɪnt/",
+          "uk": "/kənˈstreɪnt/"
+        },
+        "example": "It was time that proved the main constraint.",
+        "translation": "Chính thời gian hóa ra là rào cản lớn nhất.",
+        "collocation": "a budget constraint",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "discrepancy",
+        "en": "discrepancy",
+        "meaning": "sự chênh lệch bất thường",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/dɪˈskrepənsi/",
+          "uk": "/dɪˈskrepənsi/"
+        },
+        "example": "What concerns me is the discrepancy between the figures.",
+        "translation": "Điều khiến tôi lo là sự chênh lệch giữa các số liệu.",
+        "collocation": "explain a discrepancy",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "plausible",
+        "en": "plausible",
+        "meaning": "có vẻ hợp lý",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/ˈplɔːzəbəl/",
+          "uk": "/ˈplɔːzəbəl/"
+        },
+        "example": "That seems a plausible explanation.",
+        "translation": "Đó có vẻ là một cách giải thích hợp lý.",
+        "collocation": "a plausible explanation",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "tentative",
+        "en": "tentative",
+        "meaning": "mang tính tạm thời",
+        "part": "Tính từ",
+        "ipa": {
+          "us": "/ˈtentətɪv/",
+          "uk": "/ˈtentətɪv/"
+        },
+        "example": "Our conclusions remain tentative.",
+        "translation": "Kết luận của chúng tôi vẫn chỉ là tạm thời.",
+        "collocation": "a tentative conclusion",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "ambiguity",
+        "en": "ambiguity",
+        "meaning": "sự mơ hồ",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˌæmbɪˈɡjuːəti/",
+          "uk": "/ˌæmbɪˈɡjuːəti/"
+        },
+        "example": "The wording leaves room for ambiguity.",
+        "translation": "Cách diễn đạt vẫn có chỗ gây mơ hồ.",
+        "collocation": "remove ambiguity",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "implication",
+        "en": "implication",
+        "meaning": "hệ quả hàm ý",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˌɪmplɪˈkeɪʃən/",
+          "uk": "/ˌɪmplɪˈkeɪʃən/"
+        },
+        "example": "One possible implication is that demand may fall.",
+        "translation": "Một hệ quả có thể suy ra là nhu cầu có thể giảm.",
+        "collocation": "a possible implication",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "correlation",
+        "en": "correlation",
+        "meaning": "mối tương quan",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˌkɔːrəˈleɪʃən/",
+          "uk": "/ˌkɒrəˈleɪʃən/"
+        },
+        "example": "The correlation may be coincidental.",
+        "translation": "Mối tương quan có thể chỉ là trùng hợp.",
+        "collocation": "a weak correlation",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "inference",
+        "en": "inference",
+        "meaning": "suy luận",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/ˈɪnfərəns/",
+          "uk": "/ˈɪnfərəns/"
+        },
+        "example": "We cannot draw that inference from a single case.",
+        "translation": "Ta không thể rút ra suy luận đó từ một trường hợp.",
+        "collocation": "draw an inference",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "stance",
+        "en": "stance",
+        "meaning": "lập trường",
+        "part": "Danh từ",
+        "ipa": {
+          "us": "/stæns/",
+          "uk": "/stɑːns/"
+        },
+        "example": "The author adopts a cautious stance.",
+        "translation": "Tác giả chọn lập trường thận trọng.",
+        "collocation": "adopt a stance",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      },
+      {
+        "id": "qualify",
+        "en": "qualify",
+        "meaning": "giới hạn phạm vi phát biểu",
+        "part": "Động từ",
+        "ipa": {
+          "us": "/ˈkwɑːlɪfaɪ/",
+          "uk": "/ˈkwɒlɪfaɪ/"
+        },
+        "example": "I should qualify my earlier claim.",
+        "translation": "Tôi cần nói rõ giới hạn của nhận định trước.",
+        "collocation": "qualify a claim",
+        "topic": "Lập luận và sắc thái",
+        "level": "C1"
+      }
+    ]
+  }
+]

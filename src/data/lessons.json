@@ -1,0 +1,1781 @@
+[
+  {
+    "id": "to-be",
+    "title": "To Be",
+    "subtitle": "Động từ be",
+    "level": "A1",
+    "group": "Nền tảng",
+    "minutes": 8,
+    "prerequisite": "Basic Sentence Structure",
+    "goal": "Xác định đúng am, is, are khi giới thiệu người, mô tả hoặc chỉ vị trí.",
+    "theory": "Be nối chủ ngữ với thông tin về chính nó. Ở hiện tại, hình thức của be thay đổi theo chủ ngữ.",
+    "formula": "S + am / is / are + C",
+    "use": "Dùng am với I, is với he, she, it hoặc một danh từ số ít, are với you, we, they và danh từ số nhiều. Đưa be lên đầu để hỏi.",
+    "cue": "Tìm nghề nghiệp, đặc điểm hoặc vị trí đi sau chủ ngữ khi câu chưa có động từ.",
+    "comparison": "He is busy diễn tả trạng thái. He works diễn tả công việc và đã có động từ chính.",
+    "summary": "Chọn be theo chủ ngữ rồi thêm thông tin mô tả.",
+    "example": ["I am a receptionist.", "Tôi là nhân viên lễ tân."],
+    "parts": [
+      ["The rooms", "S", "Rooms là danh từ số nhiều.", "room", "các phòng"],
+      ["are", "V", "Are hòa hợp với rooms.", null, "thì"],
+      ["available.", "C", "Tính từ mô tả trạng thái của các phòng.", "available", "còn trống"]
+    ],
+    "translation": "Các phòng còn trống.",
+    "more": ["Are you free tonight?", "Tối nay bạn có rảnh không?"],
+    "mistake": ["My keys is here.", "My keys are here.", "Keys là số nhiều nên cần are."],
+    "questions": [
+      ["fill", "I ___ ready. (be)", "am", "I đi với am trong câu khẳng định."],
+      [
+        "choice",
+        "___ the office open today?",
+        "Is",
+        "Chủ ngữ the office là số ít và câu hỏi bắt đầu bằng be.",
+        "Are",
+        "Is",
+        "Am",
+        "Do"
+      ],
+      [
+        "choice",
+        "These seats ___ reserved.",
+        "are",
+        "These seats chỉ nhiều chỗ ngồi.",
+        "is",
+        "am",
+        "are",
+        "be"
+      ],
+      [
+        "error",
+        "My keys is here.",
+        "is",
+        "Keys là số nhiều nên cần are. Câu đúng là “My keys are here.”",
+        "My",
+        "keys",
+        "is",
+        "here"
+      ],
+      [
+        "translation",
+        "Tối nay bạn có rảnh không?",
+        "Are you free tonight?",
+        "Dùng am với I, is với he, she, it hoặc một danh từ số ít, are với you, we, they và danh từ số nhiều. Đưa be lên đầu để hỏi."
+      ]
+    ],
+    "final": [
+      [
+        "choice",
+        "Her sister ___ an engineer.",
+        "is",
+        "Sister là danh từ số ít. An engineer là bổ ngữ.",
+        "does",
+        "be",
+        "is",
+        "are"
+      ],
+      [
+        "transform",
+        "Đặt câu hỏi có hoặc không. You are a guest.",
+        "Are you a guest?",
+        "Đảo are ra trước chủ ngữ you."
+      ]
+    ],
+    "wordIds": ["available", "branch", "seat", "room", "evening", "engineer", "guest"]
+  },
+  {
+    "id": "nouns",
+    "title": "Nouns",
+    "subtitle": "Danh từ và số nhiều",
+    "level": "A1",
+    "group": "Nền tảng",
+    "minutes": 8,
+    "prerequisite": "To Be",
+    "goal": "Tìm danh từ chính và tạo dạng số nhiều thông dụng.",
+    "theory": "Danh từ gọi tên người, vật hoặc khái niệm. Danh từ đếm được thường thêm s khi có nhiều hơn một. Một số từ có dạng số nhiều riêng.",
+    "formula": "one + N / two + N-s, N-es",
+    "use": "Sau s, x, ch, sh thường thêm es. Sau phụ âm và y, đổi y thành ies. Ghi nhớ các dạng riêng như child → children.",
+    "cue": "Số đếm lớn hơn một và các từ these, those thường đi với danh từ số nhiều.",
+    "comparison": "A visitor chỉ một khách. Visitors chỉ nhiều khách. Tính từ đi trước giữ nguyên ở cả hai dạng.",
+    "summary": "Xem từ chỉ số lượng trước khi chọn đuôi danh từ.",
+    "example": ["Two buses stop here.", "Hai xe buýt dừng ở đây."],
+    "parts": [
+      ["We", "S", "Đại từ chỉ người nói cùng nhóm.", null, "chúng tôi"],
+      ["need", "V", "Động từ cần một đối tượng.", null, "cần"],
+      ["three", "Det", "Số đếm báo hiệu danh từ số nhiều.", null, "ba"],
+      [
+        "boxes.",
+        "N",
+        "Box tận cùng bằng x nên thêm es. Cả cụm three boxes là tân ngữ.",
+        "box",
+        "chiếc hộp"
+      ]
+    ],
+    "translation": "Chúng tôi cần ba chiếc hộp.",
+    "more": ["The children are asleep.", "Bọn trẻ đã ngủ."],
+    "mistake": ["I have two key.", "I have two keys.", "Key có nguyên âm trước y nên chỉ thêm s."],
+    "questions": [
+      ["fill", "Two ___ are hiring. (company)", "companies", "Đổi phụ âm + y thành ies."],
+      [
+        "choice",
+        "The cafe has six ___.",
+        "tables",
+        "Six đòi hỏi danh từ đếm được ở số nhiều.",
+        "table",
+        "tables",
+        "table's",
+        "a table"
+      ],
+      [
+        "choice",
+        "Danh từ chính trong “a new delivery truck” là gì?",
+        "truck",
+        "Delivery cho biết mục đích. Truck gọi tên vật đang được mô tả.",
+        "new",
+        "a",
+        "truck",
+        "delivery"
+      ],
+      [
+        "error",
+        "I have two key.",
+        "key",
+        "Key có nguyên âm trước y nên chỉ thêm s. Câu đúng là “I have two keys.”",
+        "I",
+        "have",
+        "two",
+        "key"
+      ],
+      [
+        "translation",
+        "Bọn trẻ đã ngủ.",
+        "The children are asleep.",
+        "Sau s, x, ch, sh thường thêm es. Sau phụ âm và y, đổi y thành ies. Ghi nhớ các dạng riêng như child → children."
+      ]
+    ],
+    "final": [
+      [
+        "fill",
+        "There are five ___ on the shelf. (dish)",
+        "dishes",
+        "Dish kết thúc bằng sh nên thêm es."
+      ],
+      [
+        "choice",
+        "Both ___ have tickets.",
+        "children",
+        "Children là dạng số nhiều bất quy tắc của child.",
+        "child",
+        "childs",
+        "childes",
+        "children"
+      ]
+    ],
+    "wordIds": ["hire", "table", "truck", "apartment", "neighbor", "dish", "ticket"]
+  },
+  {
+    "id": "pronouns",
+    "title": "Pronouns",
+    "subtitle": "Đại từ nhân xưng và sở hữu",
+    "level": "A1",
+    "group": "Nền tảng",
+    "minutes": 8,
+    "prerequisite": "Nouns",
+    "goal": "Thay cụm danh từ bằng đại từ đúng vai trò trong câu.",
+    "theory": "Dùng đại từ để tránh nhắc lại tên. Dạng chủ ngữ và dạng tân ngữ thường khác nhau. Từ chỉ sở hữu đứng trước danh từ cũng khác đại từ sở hữu đứng riêng.",
+    "formula": "She → her · They → them · We → us",
+    "use": "Đặt I, he, she, we, they vào vị trí chủ ngữ. Dùng me, him, her, us, them sau động từ hoặc giới từ.",
+    "cue": "Kiểm tra chỗ trống đứng trước động từ, sau giới từ hay ngay trước danh từ.",
+    "comparison": "This is my seat dùng my trước danh từ. This seat is mine dùng mine đứng riêng.",
+    "summary": "Đọc cả hai phía chỗ trống để xác định vai trò đại từ.",
+    "example": ["He works with us.", "Anh ấy làm việc cùng chúng tôi."],
+    "parts": [
+      ["The manager", "S", "Người thực hiện hành động.", "manager", "người quản lý"],
+      ["called", "V", "Động từ quá khứ chỉ hành động liên hệ.", null, "đã gọi"],
+      ["them.", "O", "Them thay một nhóm người ở vị trí tân ngữ.", null, "họ"]
+    ],
+    "translation": "Người quản lý đã gọi cho họ.",
+    "more": ["This umbrella is yours.", "Chiếc ô này là của bạn."],
+    "mistake": [
+      "Please email she.",
+      "Please email her.",
+      "Email là động từ ở đây. Cần tân ngữ her."
+    ],
+    "questions": [
+      [
+        "choice",
+        "Mai is away. ___ will return tomorrow.",
+        "She",
+        "Đại từ đứng trước will làm chủ ngữ và thay Mai.",
+        "Her",
+        "She",
+        "Hers",
+        "Herself"
+      ],
+      [
+        "choice",
+        "Please send the documents to ___.",
+        "me",
+        "Sau giới từ to dùng đại từ tân ngữ.",
+        "I",
+        "my",
+        "mine",
+        "me"
+      ],
+      [
+        "choice",
+        "We brought ___ own lunch.",
+        "our",
+        "Lunch có từ sở hữu our bổ nghĩa.",
+        "ours",
+        "us",
+        "our",
+        "we"
+      ],
+      [
+        "error",
+        "Please email she.",
+        "she",
+        "Email là động từ ở đây. Cần tân ngữ her. Câu đúng là “Please email her.”",
+        "Please",
+        "email",
+        "she"
+      ],
+      [
+        "translation",
+        "Chiếc ô này là của bạn.",
+        "This umbrella is yours.",
+        "Đặt I, he, she, we, they vào vị trí chủ ngữ. Dùng me, him, her, us, them sau động từ hoặc giới từ."
+      ]
+    ],
+    "final": [
+      [
+        "choice",
+        "Those keys belong to Tom. They are ___.",
+        "his",
+        "His đứng độc lập thay his keys.",
+        "him",
+        "he",
+        "his",
+        "himself"
+      ],
+      [
+        "fill",
+        "Replace “the guests” with a pronoun. We greeted ___.",
+        "them",
+        "Cần thay cụm số nhiều làm tân ngữ bằng them."
+      ]
+    ],
+    "wordIds": ["return", "document", "meal", "email", "umbrella", "manager", "guest"]
+  },
+  {
+    "id": "articles",
+    "title": "Articles",
+    "subtitle": "Mạo từ a, an và the",
+    "level": "A1",
+    "group": "Nền tảng",
+    "minutes": 8,
+    "prerequisite": "Nouns",
+    "goal": "Dùng âm đầu và ngữ cảnh để chọn mạo từ.",
+    "theory": "A và an giới thiệu một đối tượng đếm được số ít chưa xác định. The báo hiệu người nghe có thể nhận diện đối tượng.",
+    "formula": "a / an + N số ít · the + N xác định",
+    "use": "Chọn a trước âm phụ âm và an trước âm nguyên âm. Dùng the khi nhắc lại một đối tượng cụ thể đã giới thiệu.",
+    "cue": "Chú ý âm đầu của từ ngay sau mạo từ, kể cả khi đó là tính từ.",
+    "comparison": "An hour bắt đầu bằng âm nguyên âm vì h câm. A uniform bắt đầu bằng âm /j/.",
+    "summary": "Xét đối tượng đã xác định chưa rồi nghe âm đầu nếu cần a hoặc an.",
+    "example": ["We hired an assistant.", "Chúng tôi đã tuyển một trợ lý."],
+    "parts": [
+      ["I", "S", "Người đang kể lại sự việc.", null, "tôi"],
+      ["bought", "V", "Dạng quá khứ của buy.", null, "đã mua"],
+      ["a", "Det", "Ticket bắt đầu bằng âm /t/ và mới được nhắc đến.", null, "một"],
+      ["ticket.", "N", "Danh từ đếm được số ít đứng sau a.", "ticket", "vé"]
+    ],
+    "translation": "Tôi đã mua một chiếc vé.",
+    "more": ["The ticket cost ten dollars.", "Chiếc vé đó có giá mười đô la."],
+    "mistake": [
+      "She is a engineer.",
+      "She is an engineer.",
+      "Engineer bắt đầu bằng âm nguyên âm nên cần an."
+    ],
+    "questions": [
+      [
+        "choice",
+        "Hãy giới thiệu lần đầu một văn phòng. We need ___ office.",
+        "an",
+        "Office bắt đầu bằng âm nguyên âm.",
+        "a",
+        "an"
+      ],
+      [
+        "fill",
+        "I saw a dog. ___ dog had a red collar.",
+        "The",
+        "Đã xác định con chó qua câu trước."
+      ],
+      ["choice", "The trip takes ___ hour.", "an", "Hour có h câm nên dùng an.", "an", "a"],
+      [
+        "error",
+        "She is a engineer.",
+        "a",
+        "Engineer bắt đầu bằng âm nguyên âm nên cần an. Câu đúng là “She is an engineer.”",
+        "She",
+        "is",
+        "a",
+        "engineer"
+      ],
+      [
+        "translation",
+        "Chiếc vé đó có giá mười đô la.",
+        "The ticket cost ten dollars.",
+        "Chọn a trước âm phụ âm và an trước âm nguyên âm. Dùng the khi nhắc lại một đối tượng cụ thể đã giới thiệu."
+      ]
+    ],
+    "final": [
+      [
+        "choice",
+        "Our team needs ___ uniform for each player.",
+        "a",
+        "Uniform bắt đầu bằng âm /j/ như you.",
+        "an",
+        "a"
+      ],
+      [
+        "completion",
+        "I found a wallet. I took ___ wallet to reception.",
+        "the",
+        "Đó là chiếc ví vừa được nhắc đến.",
+        "a",
+        "the",
+        "an",
+        "many"
+      ]
+    ],
+    "wordIds": ["department", "neighbor", "journey", "engineer", "ticket", "employee", "lobby"]
+  },
+  {
+    "id": "countable",
+    "title": "Countable and Uncountable Nouns",
+    "subtitle": "Danh từ đếm được và không đếm được",
+    "level": "A2",
+    "group": "Nền tảng",
+    "minutes": 10,
+    "prerequisite": "Nouns",
+    "goal": "Diễn đạt số lượng với thông tin, thiết bị và đồ vật.",
+    "theory": "Danh từ đếm được có thể đi với số đếm. Danh từ không đếm được như information, equipment và advice thường chỉ cả khối và dùng động từ số ít.",
+    "formula": "many + N số nhiều / much + N không đếm được",
+    "use": "Muốn đếm từng đơn vị, thêm từ chỉ đơn vị như piece, bottle hoặc cup rồi đến of và danh từ.",
+    "cue": "How many hỏi số lượng từng đơn vị. How much hỏi lượng hoặc giá.",
+    "comparison": "Coffee chỉ thức uống nói chung. Two cups of coffee nhấn vào số cốc.",
+    "summary": "Xác định thứ đang được đếm và chọn từ chỉ lượng tương ứng.",
+    "example": ["How much luggage can I bring?", "Tôi được mang bao nhiêu hành lý?"],
+    "parts": [
+      ["The luggage", "S", "Luggage không đếm được dù có nhiều kiện.", "luggage", "hành lý"],
+      ["is", "V", "Dùng is với luggage.", null, "thì"],
+      ["heavy.", "C", "Tính từ mô tả hành lý.", null, "nặng"]
+    ],
+    "translation": "Hành lý nặng.",
+    "more": ["We need two pieces of equipment.", "Chúng ta cần hai thiết bị."],
+    "mistake": [
+      "This information are useful.",
+      "This information is useful.",
+      "Information là danh từ không đếm được và đi với is."
+    ],
+    "questions": [
+      [
+        "choice",
+        "How ___ chairs do we need?",
+        "many",
+        "Chairs là số nhiều đếm được.",
+        "much",
+        "many",
+        "little"
+      ],
+      [
+        "choice",
+        "She gave me ___ advice.",
+        "some",
+        "Advice đi với some khi nói về một lượng không xác định.",
+        "an",
+        "many",
+        "some",
+        "three"
+      ],
+      [
+        "fill",
+        "How ___ water is left? (much / many)",
+        "much",
+        "Water chỉ chất lỏng chưa chia theo đơn vị."
+      ],
+      [
+        "error",
+        "This information are useful.",
+        "are",
+        "Information là danh từ không đếm được và đi với is. Câu đúng là “This information is useful.”",
+        "This",
+        "information",
+        "are",
+        "useful"
+      ],
+      [
+        "translation",
+        "Chúng ta cần hai thiết bị.",
+        "We need two pieces of equipment.",
+        "Muốn đếm từng đơn vị, thêm từ chỉ đơn vị như piece, bottle hoặc cup rồi đến of và danh từ."
+      ]
+    ],
+    "final": [
+      [
+        "choice",
+        "The equipment ___ expensive.",
+        "is",
+        "Equipment không đếm được nên chia số ít.",
+        "are",
+        "were",
+        "is",
+        "have"
+      ],
+      [
+        "transform",
+        "Dùng piece để nói một lời khuyên. She gave me some advice.",
+        "She gave me a piece of advice.",
+        "Piece là đơn vị có thể đếm, theo sau là of advice."
+      ]
+    ],
+    "wordIds": ["table", "feedback", "kitchen", "data", "device", "device", "feedback"]
+  },
+  {
+    "id": "adjectives",
+    "title": "Adjectives",
+    "subtitle": "Tính từ",
+    "level": "A1",
+    "group": "Nền tảng",
+    "minutes": 8,
+    "prerequisite": "To Be · Nouns",
+    "goal": "Mô tả người và vật bằng tính từ ở hai vị trí thường gặp.",
+    "theory": "Tính từ nêu đặc điểm. Trong tiếng Anh, tính từ mô tả danh từ thường đứng trước danh từ đó hoặc sau động từ nối.",
+    "formula": "Adj + N / S + be, look, seem + Adj",
+    "use": "Giữ nguyên hình thức tính từ dù danh từ là số ít hay số nhiều. Sau look mang nghĩa trông có vẻ, dùng tính từ.",
+    "cue": "Tìm danh từ ở bên phải hoặc động từ nối ở bên trái.",
+    "comparison": "A careful driver mô tả người lái. Drives carefully mô tả cách lái.",
+    "summary": "Chọn tính từ khi cần mô tả người hay vật.",
+    "example": ["The soup smells good.", "Món súp có mùi thơm."],
+    "parts": [
+      ["They", "S", "Đại từ làm chủ ngữ.", null, "họ"],
+      ["sell", "V", "Động từ chỉ hoạt động kinh doanh.", null, "bán"],
+      ["fresh", "Adj", "Tính từ bổ nghĩa cho fruit.", "fresh", "tươi"],
+      ["fruit.", "N", "Danh từ chính của cụm tân ngữ fresh fruit.", null, "trái cây"]
+    ],
+    "translation": "Họ bán trái cây tươi.",
+    "more": ["Your idea sounds interesting.", "Ý tưởng của bạn nghe có vẻ thú vị."],
+    "mistake": [
+      "We have two news cars.",
+      "We have two new cars.",
+      "Tính từ new giữ nguyên khi cars ở số nhiều."
+    ],
+    "questions": [
+      [
+        "form",
+        "The instructions are ___.",
+        "clear",
+        "Clear miêu tả instructions sau be.",
+        "clear",
+        "clearly",
+        "clarity"
+      ],
+      [
+        "form",
+        "We need a ___ supplier.",
+        "reliable",
+        "Vị trí trước supplier cần tính từ.",
+        "rely",
+        "reliably",
+        "reliable"
+      ],
+      [
+        "choice",
+        "The coffee tastes ___.",
+        "bitter",
+        "Taste diễn tả hương vị của cà phê nên theo sau là tính từ.",
+        "bitterly",
+        "bitter",
+        "bitterness"
+      ],
+      [
+        "error",
+        "We have two news cars.",
+        "news",
+        "Tính từ new giữ nguyên khi cars ở số nhiều. Câu đúng là “We have two new cars.”",
+        "We",
+        "have",
+        "two",
+        "news",
+        "cars"
+      ],
+      [
+        "translation",
+        "Ý tưởng của bạn nghe có vẻ thú vị.",
+        "Your idea sounds interesting.",
+        "Giữ nguyên hình thức tính từ dù danh từ là số ít hay số nhiều. Sau look mang nghĩa trông có vẻ, dùng tính từ."
+      ]
+    ],
+    "final": [
+      [
+        "form",
+        "The passengers look ___.",
+        "tired",
+        "Look là động từ nối. Tired nêu cảm giác của hành khách.",
+        "tire",
+        "tired",
+        "tiredly"
+      ],
+      [
+        "order",
+        "bags / sturdy / They / make",
+        "They make sturdy bags.",
+        "Sturdy đứng trước bags trong cụm tân ngữ."
+      ]
+    ],
+    "wordIds": ["explain", "reliable", "fresh", "quality", "presentation", "passenger", "luggage"]
+  },
+  {
+    "id": "adverbs",
+    "title": "Adverbs",
+    "subtitle": "Trạng từ",
+    "level": "A2",
+    "group": "Nền tảng",
+    "minutes": 10,
+    "prerequisite": "Adjectives",
+    "goal": "Diễn tả cách thức và tần suất thực hiện hành động.",
+    "theory": "Trạng từ có thể bổ nghĩa cho động từ, tính từ hoặc trạng từ khác. Nhiều trạng từ chỉ cách thức được tạo bằng cách thêm ly vào tính từ.",
+    "formula": "S + V + O + Adv / S + often + V",
+    "use": "Đặt trạng từ cách thức sau tân ngữ. Trạng từ tần suất thường đứng trước động từ thường và sau be.",
+    "cue": "Hỏi hành động diễn ra như thế nào hoặc thường xuyên đến mức nào.",
+    "comparison": "Good là tính từ, well thường là trạng từ. Fast có thể dùng ở cả hai vai trò.",
+    "summary": "Xác định từ được bổ nghĩa rồi mới chọn dạng và vị trí.",
+    "example": ["We often walk home.", "Chúng tôi thường đi bộ về nhà."],
+    "parts": [
+      ["The speaker", "S", "Cụm danh từ chỉ người thuyết trình.", "speaker", "diễn giả"],
+      ["spoke", "V", "Dạng quá khứ của speak.", null, "đã nói"],
+      ["clearly.", "AdvWord", "Trạng từ chỉ cách người đó nói.", null, "rõ ràng"]
+    ],
+    "translation": "Diễn giả nói rõ ràng.",
+    "more": ["The train is usually on time.", "Tàu thường đúng giờ."],
+    "mistake": [
+      "She sings beautiful.",
+      "She sings beautifully.",
+      "Cần trạng từ beautifully bổ nghĩa cho sings."
+    ],
+    "questions": [
+      [
+        "form",
+        "Please drive ___.",
+        "carefully",
+        "Câu yêu cầu lái xe một cách cẩn thận.",
+        "care",
+        "careful",
+        "carefully"
+      ],
+      [
+        "choice",
+        "This machine runs very ___.",
+        "well",
+        "Well bổ nghĩa cho runs và được very nhấn mạnh.",
+        "good",
+        "well",
+        "goodness"
+      ],
+      [
+        "choice",
+        "Chọn trạng từ trong “He rarely travels.”",
+        "rarely",
+        "Rarely chỉ tần suất thấp.",
+        "travels",
+        "He",
+        "rarely"
+      ],
+      [
+        "error",
+        "She sings beautiful.",
+        "beautiful",
+        "Cần trạng từ beautifully bổ nghĩa cho sings. Câu đúng là “She sings beautifully.”",
+        "She",
+        "sings",
+        "beautiful"
+      ],
+      [
+        "translation",
+        "Tàu thường đúng giờ.",
+        "The train is usually on time.",
+        "Đặt trạng từ cách thức sau tân ngữ. Trạng từ tần suất thường đứng trước động từ thường và sau be."
+      ]
+    ],
+    "final": [
+      [
+        "order",
+        "always / is / She / polite",
+        "She is always polite.",
+        "Always thường đứng sau be và trước tính từ."
+      ],
+      [
+        "form",
+        "The store opened ___ at nine.",
+        "exactly",
+        "Exactly bổ nghĩa cho cụm chỉ giờ at nine.",
+        "exact",
+        "exactly",
+        "exactness"
+      ]
+    ],
+    "wordIds": ["driver", "repair", "journey", "speaker", "delay", "colleague", "store"]
+  },
+  {
+    "id": "determiners",
+    "title": "Determiners and Quantifiers",
+    "subtitle": "Từ hạn định và từ chỉ lượng",
+    "level": "A2",
+    "group": "Nền tảng",
+    "minutes": 10,
+    "prerequisite": "Countable and Uncountable Nouns",
+    "goal": "Phân biệt each, every, both và các từ chỉ lượng nhỏ.",
+    "theory": "Từ hạn định đứng đầu cụm danh từ. Each nhìn vào từng thành viên, every bao quát cả nhóm, both nói về cả hai.",
+    "formula": "each / every + N số ít · both + N số nhiều",
+    "use": "A few đi với danh từ đếm được số nhiều. A little đi với danh từ không đếm được. Hai cụm đều cho biết vẫn có một ít.",
+    "cue": "Kiểm tra danh từ ngay sau và chú ý câu đang nói về hai đối tượng hay cả một nhóm.",
+    "comparison": "Few nhấn mạnh quá ít. A few chỉ một vài đối tượng và thường có sắc thái tích cực hơn.",
+    "summary": "Đối chiếu số lượng, khả năng đếm và ý định nhấn mạnh.",
+    "example": ["Both stores are open.", "Cả hai cửa hàng đều mở cửa."],
+    "parts": [
+      ["Each", "Det", "Xét từng người riêng lẻ nên theo sau là danh từ số ít.", null, "mỗi"],
+      ["guest", "N", "Danh từ chính của chủ ngữ Each guest.", "guest", "khách"],
+      ["receives", "V", "Chia theo chủ ngữ số ít.", null, "nhận"],
+      ["a map.", "O", "Cụm danh từ chỉ vật được nhận.", null, "một bản đồ"]
+    ],
+    "translation": "Mỗi khách nhận một bản đồ.",
+    "more": ["We have a little time.", "Chúng ta còn một ít thời gian."],
+    "mistake": [
+      "Every seat have a number.",
+      "Every seat has a number.",
+      "Every seat là chủ ngữ số ít nên dùng has."
+    ],
+    "questions": [
+      [
+        "choice",
+        "___ answer is worth one point.",
+        "Each",
+        "Answer là danh từ đếm được số ít.",
+        "Both",
+        "Many",
+        "Each"
+      ],
+      [
+        "choice",
+        "We have ___ minutes before lunch.",
+        "a few",
+        "Minutes là danh từ số nhiều.",
+        "a little",
+        "a few",
+        "much"
+      ],
+      [
+        "choice",
+        "There is ___ milk left in the fridge.",
+        "a little",
+        "Milk là chất lỏng chưa chia đơn vị.",
+        "a few",
+        "many",
+        "a little"
+      ],
+      [
+        "error",
+        "Every seat have a number.",
+        "have",
+        "Every seat là chủ ngữ số ít nên dùng has. Câu đúng là “Every seat has a number.”",
+        "Every",
+        "seat",
+        "have",
+        "a",
+        "number"
+      ],
+      [
+        "translation",
+        "Chúng ta còn một ít thời gian.",
+        "We have a little time.",
+        "A few đi với danh từ đếm được số nhiều. A little đi với danh từ không đếm được. Hai cụm đều cho biết vẫn có một ít."
+      ]
+    ],
+    "final": [
+      [
+        "completion",
+        "___ employees received a badge, one each.",
+        "Both",
+        "Danh từ số nhiều phù hợp với both trong các lựa chọn.",
+        "Every",
+        "Each",
+        "Both",
+        "Much"
+      ],
+      [
+        "fill",
+        "We still have ___ time. (a little / a few)",
+        "a little",
+        "Time chỉ thời lượng nên dùng a little."
+      ]
+    ],
+    "wordIds": ["reply", "meal", "breakfast", "seat", "schedule", "employee", "deadline"]
+  },
+  {
+    "id": "present-continuous",
+    "title": "Present Continuous",
+    "subtitle": "Thì hiện tại tiếp diễn",
+    "level": "A2",
+    "group": "Các thì",
+    "minutes": 10,
+    "prerequisite": "Present Simple · To Be",
+    "goal": "Mô tả hành động đang diễn ra hoặc tình huống tạm thời.",
+    "theory": "Dùng hiện tại tiếp diễn khi nhìn vào quá trình ở hiện tại. Hình thức be thể hiện ngôi và số của chủ ngữ.",
+    "formula": "S + am / is / are + V-ing",
+    "use": "Với động từ như write, bỏ e câm rồi thêm ing. Với run, gấp đôi n. Đảo be lên đầu khi đặt câu hỏi.",
+    "cue": "Now, at the moment hoặc lời nhắc Look thường hướng chú ý vào một hành động đang diễn ra.",
+    "comparison": "We work here chỉ nơi làm việc thường xuyên. We are working here this week diễn tả tình huống tạm thời.",
+    "summary": "Đừng bỏ quên be trước động từ thêm ing.",
+    "example": ["I am writing an email.", "Tôi đang viết một email."],
+    "parts": [
+      ["The driver", "S", "Một người đang thực hiện công việc.", "driver", "tài xế"],
+      ["is loading", "V", "Is đi với the driver và loading chỉ quá trình.", "load", "đang chất"],
+      ["the truck.", "O", "Xe được chất hàng lên.", "truck", "xe tải"]
+    ],
+    "translation": "Tài xế đang chất hàng lên xe tải.",
+    "more": ["They are waiting outside.", "Họ đang đợi bên ngoài."],
+    "mistake": ["He is make tea.", "He is making tea.", "Bỏ e cuối make và thêm ing sau is."],
+    "questions": [
+      [
+        "verb",
+        "Look! The bus ___ around the corner. (come)",
+        "is coming",
+        "Bus số ít và lời nhắc Look gợi hành động đang diễn ra."
+      ],
+      [
+        "choice",
+        "I ___ the files right now.",
+        "am checking",
+        "I cần am và checking chỉ quá trình.",
+        "checks",
+        "am checking",
+        "is checking",
+        "checking"
+      ],
+      [
+        "choice",
+        "___ they waiting for the train?",
+        "Are",
+        "Đảo are trước they để tạo câu hỏi.",
+        "Do",
+        "Is",
+        "Are",
+        "Does"
+      ],
+      [
+        "error",
+        "He is make tea.",
+        "make",
+        "Bỏ e cuối make và thêm ing sau is. Câu đúng là “He is making tea.”",
+        "He",
+        "is",
+        "make",
+        "tea"
+      ],
+      [
+        "translation",
+        "Họ đang đợi bên ngoài.",
+        "They are waiting outside.",
+        "Với động từ như write, bỏ e câm rồi thêm ing. Với run, gấp đôi n. Đảo be lên đầu khi đặt câu hỏi."
+      ]
+    ],
+    "final": [
+      [
+        "verb",
+        "We ___ the printer at the moment. (repair)",
+        "are repairing",
+        "We đi với are và repair thêm ing."
+      ],
+      [
+        "transform",
+        "Viết câu hỏi có hoặc không. She is cooking dinner.",
+        "Is she cooking dinner?",
+        "Đảo is trước she và giữ nguyên cooking."
+      ]
+    ],
+    "wordIds": ["driver", "file", "platform", "kitchen", "passenger", "printer", "cook"]
+  },
+  {
+    "id": "past-simple",
+    "title": "Past Simple",
+    "subtitle": "Thì quá khứ đơn",
+    "level": "A2",
+    "group": "Các thì",
+    "minutes": 10,
+    "prerequisite": "Present Simple",
+    "goal": "Kể lại sự việc đã kết thúc ở thời điểm xác định trong quá khứ.",
+    "theory": "Động từ có quy tắc thường thêm ed. Với động từ bất quy tắc như go, send, buy, cần học dạng quá khứ riêng.",
+    "formula": "S + V2 / V-ed · S + did not + V",
+    "use": "Trong câu hỏi và phủ định với động từ thường, dùng did rồi đưa động từ chính về nguyên mẫu. Với be, dùng was hoặc were.",
+    "cue": "Yesterday, last Friday, two days ago đều chỉ khoảng thời gian đã kết thúc.",
+    "comparison": "I worked here in 2020 chỉ một thời điểm đã qua. I have worked here since 2020 nối quá khứ với hiện tại.",
+    "summary": "Mốc thời gian đã khép lại thường đi với quá khứ đơn.",
+    "example": ["We opened a branch last year.", "Năm ngoái chúng tôi mở một chi nhánh."],
+    "parts": [
+      ["Lan", "S", "Người gửi tài liệu.", null, "Lan"],
+      ["sent", "V", "Send có dạng quá khứ bất quy tắc là sent.", null, "đã gửi"],
+      ["the report", "O", "Vật được gửi đi.", "report", "báo cáo"],
+      ["yesterday.", "Adv", "Mốc quá khứ đã kết thúc.", null, "hôm qua"]
+    ],
+    "translation": "Hôm qua Lan đã gửi báo cáo.",
+    "more": ["Did you enjoy the trip?", "Bạn có thích chuyến đi không?"],
+    "mistake": [
+      "They did not went home.",
+      "They did not go home.",
+      "Did đã mang dấu hiệu quá khứ nên dùng go."
+    ],
+    "questions": [
+      [
+        "verb",
+        "The courier ___ at noon yesterday. (arrive)",
+        "arrived",
+        "Arrive có e cuối nên chỉ thêm d."
+      ],
+      [
+        "choice",
+        "___ you call the bank last night?",
+        "Did",
+        "Last night đã kết thúc. Dùng did trước you.",
+        "Do",
+        "Does",
+        "Did",
+        "Are"
+      ],
+      [
+        "verb",
+        "He ___ a new screen two days ago. (buy)",
+        "bought",
+        "Buy đổi thành bought ở quá khứ đơn."
+      ],
+      [
+        "error",
+        "They did not went home.",
+        "went",
+        "Did đã mang dấu hiệu quá khứ nên dùng go. Câu đúng là “They did not go home.”",
+        "They",
+        "did",
+        "not",
+        "went",
+        "home"
+      ],
+      [
+        "translation",
+        "Bạn có thích chuyến đi không?",
+        "Did you enjoy the trip?",
+        "Trong câu hỏi và phủ định với động từ thường, dùng did rồi đưa động từ chính về nguyên mẫu. Với be, dùng was hoặc were."
+      ]
+    ],
+    "final": [
+      [
+        "choice",
+        "The rooms ___ empty last night.",
+        "were",
+        "Rooms là số nhiều, be ở quá khứ là were.",
+        "is",
+        "was",
+        "were",
+        "are"
+      ],
+      ["fill", "We ___ a client last week. (meet)", "met", "Meet đổi thành met, đi với last week."]
+    ],
+    "wordIds": ["arrive", "call", "screen", "return", "journey", "room", "customer"]
+  },
+  {
+    "id": "present-perfect",
+    "title": "Present Perfect",
+    "subtitle": "Thì hiện tại hoàn thành",
+    "level": "B1",
+    "group": "Các thì",
+    "minutes": 12,
+    "prerequisite": "Past Simple",
+    "goal": "Nối một trải nghiệm, kết quả hoặc quá trình trong quá khứ với hiện tại.",
+    "theory": "Have hoặc has đi với quá khứ phân từ. Thì này có thể nói về trải nghiệm không nêu thời điểm, kết quả hiện còn hoặc tình trạng kéo dài tới nay.",
+    "formula": "S + have / has + V3",
+    "use": "Dùng since với mốc bắt đầu và for với khoảng thời gian. Dùng ever trong câu hỏi trải nghiệm và yet trong câu hỏi hoặc phủ định.",
+    "cue": "So far, already và since có thể gợi mối liên hệ với hiện tại. Kiểm tra cả ý nghĩa của câu.",
+    "comparison": "She left yesterday có thời điểm đã kết thúc. She has left tập trung vào việc hiện cô ấy không còn ở đây.",
+    "summary": "Chọn have hoặc has rồi kiểm tra dạng phân từ.",
+    "example": ["I have never visited Rome.", "Tôi chưa từng đến Rome."],
+    "parts": [
+      ["Our team", "S", "Team được xem như một đơn vị.", null, "nhóm chúng tôi"],
+      [
+        "has finished",
+        "V",
+        "Has kết hợp với phân từ finished để nêu kết quả hiện tại.",
+        null,
+        "đã hoàn tất"
+      ],
+      ["the project.", "O", "Dự án đã hoàn thành.", "project", "dự án"]
+    ],
+    "translation": "Nhóm chúng tôi đã hoàn tất dự án.",
+    "more": ["Have you seen my keys?", "Bạn có thấy chìa khóa của tôi không?"],
+    "mistake": [
+      "He has took the bus.",
+      "He has taken the bus.",
+      "Sau has dùng taken, phân từ của take."
+    ],
+    "questions": [
+      [
+        "choice",
+        "She has worked here ___ 2021.",
+        "since",
+        "2021 là mốc bắt đầu.",
+        "for",
+        "since",
+        "during",
+        "ago"
+      ],
+      [
+        "verb",
+        "We ___ five orders so far today. (receive)",
+        "have received",
+        "So far today liên hệ khoảng thời gian kéo đến hiện tại."
+      ],
+      [
+        "choice",
+        "Have you ever ___ to Singapore?",
+        "been",
+        "Have been to chỉ trải nghiệm từng đến nơi nào đó.",
+        "went",
+        "go",
+        "been",
+        "being"
+      ],
+      [
+        "error",
+        "He has took the bus.",
+        "took",
+        "Sau has dùng taken, phân từ của take. Câu đúng là “He has taken the bus.”",
+        "He",
+        "has",
+        "took",
+        "the",
+        "bus"
+      ],
+      [
+        "translation",
+        "Bạn có thấy chìa khóa của tôi không?",
+        "Have you seen my keys?",
+        "Dùng since với mốc bắt đầu và for với khoảng thời gian. Dùng ever trong câu hỏi trải nghiệm và yet trong câu hỏi hoặc phủ định."
+      ]
+    ],
+    "final": [
+      [
+        "verb",
+        "The price ___ twice since April. (rise)",
+        "has risen",
+        "Price số ít đi với has. Rise có phân từ risen."
+      ],
+      [
+        "completion",
+        "The office has been closed ___ three hours.",
+        "for",
+        "Three hours là khoảng thời gian.",
+        "since",
+        "for",
+        "ago",
+        "by"
+      ]
+    ],
+    "wordIds": ["experience", "order", "destination", "passenger", "apartment", "price", "branch"]
+  },
+  {
+    "id": "agreement",
+    "title": "Subject-Verb Agreement",
+    "subtitle": "Hòa hợp chủ ngữ và động từ",
+    "level": "A2",
+    "group": "Ngữ pháp trung cấp",
+    "minutes": 10,
+    "prerequisite": "Nouns · Present Simple",
+    "goal": "Chọn đúng động từ khi chủ ngữ dài hoặc có nhiều danh từ.",
+    "theory": "Động từ hòa hợp với danh từ chính của chủ ngữ. Cụm giới từ xen giữa chủ ngữ và động từ dễ khiến người đọc chọn nhầm số.",
+    "formula": "N chính + cụm bổ nghĩa + V theo N chính",
+    "use": "Tạm bỏ cụm bắt đầu bằng of, with hoặc in để tìm danh từ chính. Each và everyone thường cần động từ số ít.",
+    "cue": "Chú ý khi hai danh từ gần nhau có số khác nhau hoặc có cụm giới từ dài trước động từ.",
+    "comparison": "The list of names is long vì list là số ít. The names on the list are familiar vì names là số nhiều.",
+    "summary": "Xác định hạt nhân chủ ngữ trước khi nhìn đuôi động từ.",
+    "example": ["Each of the rooms has a desk.", "Mỗi phòng đều có một bàn làm việc."],
+    "parts": [
+      [
+        "The price of these tickets",
+        "S",
+        "Danh từ chính là price. Tickets nằm trong cụm of these tickets.",
+        "price",
+        "giá của những vé này"
+      ],
+      ["includes", "V", "Price số ít nên động từ thêm s.", "include", "bao gồm"],
+      ["tax.", "O", "Khoản đã tính trong giá.", "tax", "thuế"]
+    ],
+    "translation": "Giá những vé này đã bao gồm thuế.",
+    "more": ["The files on my desk are ready.", "Các hồ sơ trên bàn tôi đã sẵn sàng."],
+    "mistake": [
+      "The box of books are heavy.",
+      "The box of books is heavy.",
+      "Box là danh từ chính số ít."
+    ],
+    "questions": [
+      [
+        "choice",
+        "The keys to the cabinet ___ missing.",
+        "are",
+        "Keys là số nhiều dù cabinet là số ít.",
+        "is",
+        "are",
+        "was"
+      ],
+      [
+        "verb",
+        "Everyone ___ a badge here. (wear)",
+        "wears",
+        "Everyone đi với động từ số ít ở hiện tại đơn."
+      ],
+      [
+        "choice",
+        "A copy of the rules ___ on the wall.",
+        "is",
+        "Copy là danh từ chính số ít.",
+        "are",
+        "is",
+        "have"
+      ],
+      [
+        "error",
+        "The box of books are heavy.",
+        "are",
+        "Box là danh từ chính số ít. Câu đúng là “The box of books is heavy.”",
+        "The",
+        "box",
+        "of",
+        "books",
+        "are",
+        "heavy"
+      ],
+      [
+        "translation",
+        "Các hồ sơ trên bàn tôi đã sẵn sàng.",
+        "The files on my desk are ready.",
+        "Tạm bỏ cụm bắt đầu bằng of, with hoặc in để tìm danh từ chính. Each và everyone thường cần động từ số ít."
+      ]
+    ],
+    "final": [
+      [
+        "completion",
+        "The manager and her assistant ___ here every day.",
+        "work",
+        "Hai người nối bằng and tạo chủ ngữ số nhiều.",
+        "works",
+        "working",
+        "work",
+        "to work"
+      ],
+      [
+        "choice",
+        "One of the drivers ___ late every Monday.",
+        "arrives",
+        "One là chủ ngữ chính và chỉ một người.",
+        "arrive",
+        "arrives",
+        "arriving",
+        "to arrive"
+      ]
+    ],
+    "wordIds": ["file", "employee", "policy", "box", "file", "manager", "arrive"]
+  },
+  {
+    "id": "prepositions",
+    "title": "Prepositions",
+    "subtitle": "Giới từ thời gian và nơi chốn",
+    "level": "A2",
+    "group": "Ngữ pháp trung cấp",
+    "minutes": 10,
+    "prerequisite": "Basic Sentence Structure",
+    "goal": "Chọn at, on, in và by cho lịch hẹn và địa điểm.",
+    "theory": "Giới từ thường mở đầu cụm danh từ bổ sung thông tin thời gian hoặc nơi chốn. Cách chọn phụ thuộc cách nhìn mốc hoặc không gian.",
+    "formula": "at + giờ · on + ngày · in + tháng, năm",
+    "use": "Dùng at cho một điểm hẹn, on cho bề mặt, in cho không gian bên trong. By chỉ hạn chót để hoàn thành việc gì.",
+    "cue": "Tìm giờ chính xác, ngày cụ thể, tháng hoặc từ chỉ nơi chứa.",
+    "comparison": "Submit by Monday cho phép nộp sớm hơn. Stay until Monday mô tả thời gian kéo dài tới thứ Hai.",
+    "summary": "Phân biệt mốc, bề mặt và không gian trước khi chọn giới từ.",
+    "example": ["We open at nine.", "Chúng tôi mở cửa lúc chín giờ."],
+    "parts": [
+      ["The meeting", "S", "Sự kiện được nói đến.", "meeting", "cuộc họp"],
+      ["starts", "V", "Động từ hiện tại đơn chỉ lịch.", null, "bắt đầu"],
+      ["on", "Prep", "Dùng on trước một ngày trong tuần.", null, "vào"],
+      ["Friday.", "N", "Tên ngày là bổ ngữ của on.", null, "thứ Sáu"]
+    ],
+    "translation": "Cuộc họp bắt đầu vào thứ Sáu.",
+    "more": ["The keys are in the drawer.", "Chìa khóa ở trong ngăn kéo."],
+    "mistake": ["We met in Monday.", "We met on Monday.", "Monday là một ngày nên dùng on."],
+    "questions": [
+      ["choice", "The tour begins ___ 8 a.m.", "at", "8 a.m. là giờ cụ thể.", "in", "at", "on"],
+      [
+        "fill",
+        "Our office opens ___ June. (in / on / at)",
+        "in",
+        "Dùng in trước tháng khi không có ngày cụ thể."
+      ],
+      [
+        "choice",
+        "Please finish the report ___ noon at the latest.",
+        "by",
+        "At the latest nhấn vào hạn chót.",
+        "until",
+        "during",
+        "by",
+        "for"
+      ],
+      [
+        "error",
+        "We met in Monday.",
+        "in",
+        "Monday là một ngày nên dùng on. Câu đúng là “We met on Monday.”",
+        "We",
+        "met",
+        "in",
+        "Monday"
+      ],
+      [
+        "translation",
+        "Chìa khóa ở trong ngăn kéo.",
+        "The keys are in the drawer.",
+        "Dùng at cho một điểm hẹn, on cho bề mặt, in cho không gian bên trong. By chỉ hạn chót để hoàn thành việc gì."
+      ]
+    ],
+    "final": [
+      [
+        "choice",
+        "The timetable is printed ___ the back of your ticket.",
+        "on",
+        "Thông tin được in trên bề mặt sau của vé.",
+        "at",
+        "on",
+        "between",
+        "under"
+      ],
+      [
+        "completion",
+        "The branch opened ___ 2019.",
+        "in",
+        "In đi với năm.",
+        "at",
+        "on",
+        "from",
+        "in"
+      ]
+    ],
+    "wordIds": ["departure", "branch", "report", "meeting", "apartment", "ticket", "branch"]
+  },
+  {
+    "id": "conjunctions",
+    "title": "Conjunctions",
+    "subtitle": "Liên từ nối ý",
+    "level": "A2",
+    "group": "Ngữ pháp trung cấp",
+    "minutes": 10,
+    "prerequisite": "Basic Sentence Structure",
+    "goal": "Chọn liên từ thể hiện nguyên nhân, tương phản và kết quả.",
+    "theory": "Liên từ nối từ, cụm từ hoặc mệnh đề. Chọn theo quan hệ ý nghĩa giữa hai phần. Mệnh đề phụ cần đi cùng ý chính.",
+    "formula": "Although + S + V, S + V",
+    "use": "Dùng because cho lý do, so cho kết quả, but cho sự đối lập. Khi although mở đầu câu, đặt dấu phẩy trước mệnh đề chính.",
+    "cue": "Tách hai sự việc rồi hỏi sự việc sau là hệ quả, nguyên nhân hay điều trái dự đoán.",
+    "comparison": "Because đi trước mệnh đề có động từ. Because of đi trước cụm danh từ.",
+    "summary": "Đọc đủ hai ý và kiểm tra cấu trúc ngay sau chỗ nối.",
+    "example": ["We left early because it was snowing.", "Chúng tôi về sớm vì trời có tuyết."],
+    "parts": [
+      [
+        "Although it rained,",
+        "Clause",
+        "Mệnh đề phụ nêu trở ngại và được ngăn với ý chính bằng dấu phẩy.",
+        null,
+        "mặc dù trời mưa"
+      ],
+      ["the flight", "S", "Chủ ngữ của mệnh đề chính.", "flight", "chuyến bay"],
+      ["departed", "V", "Quá khứ đơn diễn tả sự việc đã xảy ra.", null, "đã khởi hành"],
+      ["on time.", "Adv", "Kết quả trái với dự đoán khi trời mưa.", null, "đúng giờ"]
+    ],
+    "translation": "Mặc dù trời mưa, chuyến bay vẫn khởi hành đúng giờ.",
+    "more": ["It was late, so we took a taxi.", "Đã muộn nên chúng tôi đi taxi."],
+    "mistake": [
+      "We stayed because of it was raining.",
+      "We stayed because it was raining.",
+      "Sau because là mệnh đề it was raining."
+    ],
+    "questions": [
+      [
+        "choice",
+        "The store was closed, ___ we went home.",
+        "so",
+        "Về nhà là kết quả của việc cửa hàng đã đóng cửa.",
+        "so",
+        "during",
+        "despite",
+        "because of"
+      ],
+      [
+        "choice",
+        "___ it was expensive, we bought it anyway.",
+        "Although",
+        "Anyway cho biết quyết định trái dự đoán.",
+        "Despite",
+        "Although",
+        "During",
+        "Because of"
+      ],
+      [
+        "choice",
+        "I cannot attend ___ I am away that day.",
+        "because",
+        "Mệnh đề theo sau giải thích lý do vắng mặt.",
+        "due to",
+        "because of",
+        "because",
+        "despite"
+      ],
+      [
+        "error",
+        "We stayed because of it was raining.",
+        "because of",
+        "Sau because là mệnh đề it was raining. Câu đúng là “We stayed because it was raining.”",
+        "We",
+        "stayed",
+        "because of",
+        "it",
+        "was",
+        "raining"
+      ],
+      [
+        "translation",
+        "Đã muộn nên chúng tôi đi taxi.",
+        "It was late, so we took a taxi.",
+        "Dùng because cho lý do, so cho kết quả, but cho sự đối lập. Khi although mở đầu câu, đặt dấu phẩy trước mệnh đề chính."
+      ]
+    ],
+    "final": [
+      [
+        "transform",
+        "Nối hai câu bằng although. The room was small. It was comfortable.",
+        "Although the room was small, it was comfortable.",
+        "Hai đặc điểm tương phản. Có thể đảo vị trí hai mệnh đề."
+      ],
+      [
+        "completion",
+        "You can pay in cash ___ by card.",
+        "or",
+        "Hai cụm song song nêu hai lựa chọn.",
+        "so",
+        "or",
+        "because",
+        "although"
+      ]
+    ],
+    "wordIds": ["store", "purchase", "attend", "stay", "traffic", "room", "cash"]
+  },
+  {
+    "id": "comparisons",
+    "title": "Comparatives and Superlatives",
+    "subtitle": "So sánh hơn và so sánh nhất",
+    "level": "A2",
+    "group": "Ngữ pháp trung cấp",
+    "minutes": 10,
+    "prerequisite": "Adjectives",
+    "goal": "So sánh hai lựa chọn hoặc tìm một đối tượng nổi bật trong nhóm.",
+    "theory": "Với tính từ ngắn thường thêm er hoặc est. Nhiều tính từ dài đi với more hoặc most. Good đổi thành better và best.",
+    "formula": "Adj-er / more + Adj + than · the + Adj-est",
+    "use": "Dùng than để đưa ra đối tượng so sánh. Dùng the trước dạng nhất khi xác định một thành viên nổi trội trong nhóm.",
+    "cue": "Than thường đi với so sánh hơn. Of all hoặc in the city có thể xác định phạm vi của so sánh nhất.",
+    "comparison": "As fast as diễn tả bằng nhau. Faster than diễn tả hơn. Không ghép more và đuôi er cùng lúc.",
+    "summary": "Chọn cấp so sánh trước rồi xét hình thức của tính từ.",
+    "example": ["This room is larger than mine.", "Phòng này rộng hơn phòng tôi."],
+    "parts": [
+      ["This route", "S", "Đối tượng đang được so sánh.", "route", "tuyến này"],
+      ["is", "V", "Be nối chủ ngữ với đặc điểm.", null, "thì"],
+      [
+        "shorter than the old one.",
+        "C",
+        "Short thêm er. Than giới thiệu tuyến đối chiếu.",
+        null,
+        "ngắn hơn tuyến cũ"
+      ]
+    ],
+    "translation": "Tuyến này ngắn hơn tuyến cũ.",
+    "more": ["It is the most convenient option.", "Đây là lựa chọn tiện lợi nhất."],
+    "mistake": [
+      "The train is more faster than the bus.",
+      "The train is faster than the bus.",
+      "Faster đã có đuôi so sánh hơn nên bỏ more."
+    ],
+    "questions": [
+      [
+        "choice",
+        "This chair is ___ comfortable than that one.",
+        "more",
+        "Comfortable dùng more để so sánh hơn.",
+        "more",
+        "most",
+        "much more than",
+        "as"
+      ],
+      ["form", "This is the ___ price of all. (low)", "lowest", "The và of all chỉ mức thấp nhất."],
+      [
+        "choice",
+        "Our new printer is ___ than the old one.",
+        "better",
+        "Better là dạng so sánh hơn của good.",
+        "best",
+        "good",
+        "better",
+        "wellest"
+      ],
+      [
+        "error",
+        "The train is more faster than the bus.",
+        "more",
+        "Faster đã có đuôi so sánh hơn nên bỏ more. Câu đúng là “The train is faster than the bus.”",
+        "the",
+        "train",
+        "is",
+        "more",
+        "faster",
+        "than",
+        "bus"
+      ],
+      [
+        "translation",
+        "Đây là lựa chọn tiện lợi nhất.",
+        "It is the most convenient option.",
+        "Dùng than để đưa ra đối tượng so sánh. Dùng the trước dạng nhất khi xác định một thành viên nổi trội trong nhóm."
+      ]
+    ],
+    "final": [
+      [
+        "completion",
+        "Of the three hotels, this one is the ___.",
+        "cheapest",
+        "Đang xếp một khách sạn trong nhóm ba nơi.",
+        "cheaper",
+        "cheapest",
+        "cheaply",
+        "more cheap"
+      ],
+      [
+        "fill",
+        "The bus is as fast ___ the tram.",
+        "as",
+        "So sánh bằng có hai từ as bao quanh tính từ."
+      ]
+    ],
+    "wordIds": ["seat", "price", "printer", "route", "route", "price", "traffic"]
+  },
+  {
+    "id": "gerunds",
+    "title": "Gerunds and Infinitives",
+    "subtitle": "Danh động từ và động từ nguyên mẫu",
+    "level": "B1",
+    "group": "Ngữ pháp trung cấp",
+    "minutes": 12,
+    "prerequisite": "Present Simple",
+    "goal": "Chọn V-ing hoặc to V sau các động từ quen thuộc.",
+    "theory": "Khi một động từ theo sau động từ khác, dạng của nó thường do từ đứng trước quyết định. Nên ghi nhớ theo cụm.",
+    "formula": "enjoy / avoid + V-ing · plan / decide + to V",
+    "use": "Dùng danh động từ sau giới từ. Dùng to V để nói mục đích hoặc sau want, agree, hope.",
+    "cue": "Nhìn động từ ngay trước chỗ trống và kiểm tra to có thuộc cụm giới từ như look forward to hay không.",
+    "comparison": "Stop working là ngừng làm việc. Stop to rest là dừng một hoạt động để nghỉ.",
+    "summary": "Ghi nhớ cả cụm động từ với dạng theo sau thay vì dịch từng từ.",
+    "example": ["I enjoy cooking at home.", "Tôi thích nấu ăn ở nhà."],
+    "parts": [
+      ["We", "S", "Nhóm người đưa ra quyết định.", null, "chúng tôi"],
+      ["decided", "V", "Decide được theo sau bởi động từ nguyên mẫu có to.", null, "đã quyết định"],
+      [
+        "to postpone the meeting.",
+        "C",
+        "Cụm nguyên mẫu nêu nội dung quyết định.",
+        "postpone",
+        "hoãn cuộc họp"
+      ]
+    ],
+    "translation": "Chúng tôi quyết định hoãn cuộc họp.",
+    "more": ["She left early to catch the bus.", "Cô ấy về sớm để kịp xe buýt."],
+    "mistake": [
+      "They enjoy to travel.",
+      "They enjoy traveling.",
+      "Enjoy đi với danh động từ traveling."
+    ],
+    "questions": [
+      [
+        "choice",
+        "We plan ___ a new store.",
+        "to open",
+        "Plan đi với to và động từ nguyên mẫu.",
+        "opening",
+        "to open",
+        "open",
+        "opened"
+      ],
+      ["verb", "Please avoid ___ near the gate. (park)", "parking", "Avoid đi với V-ing."],
+      [
+        "choice",
+        "They look forward to ___ you.",
+        "meeting",
+        "To trong look forward to là giới từ nên theo sau là V-ing.",
+        "meet",
+        "met",
+        "meeting",
+        "meets"
+      ],
+      [
+        "error",
+        "They enjoy to travel.",
+        "to travel",
+        "Enjoy đi với danh động từ traveling. Câu đúng là “They enjoy traveling.”",
+        "They",
+        "enjoy",
+        "to travel"
+      ],
+      [
+        "translation",
+        "Cô ấy về sớm để kịp xe buýt.",
+        "She left early to catch the bus.",
+        "Dùng danh động từ sau giới từ. Dùng to V để nói mục đích hoặc sau want, agree, hope."
+      ]
+    ],
+    "final": [
+      [
+        "completion",
+        "She agreed ___ the contract.",
+        "to sign",
+        "Agree đi với to V khi nhận làm việc gì.",
+        "signing",
+        "signs",
+        "signed",
+        "to sign"
+      ],
+      [
+        "verb",
+        "He finished ___ the report at noon. (write)",
+        "writing",
+        "Finish đi với V-ing. Write bỏ e rồi thêm ing."
+      ]
+    ],
+    "wordIds": ["store", "gate", "meeting", "journey", "departure", "contract", "report"]
+  },
+  {
+    "id": "passive",
+    "title": "Passive Voice",
+    "subtitle": "Câu bị động",
+    "level": "B1",
+    "group": "Ngữ pháp trung cấp",
+    "minutes": 12,
+    "prerequisite": "To Be · Past Simple",
+    "goal": "Đưa đối tượng chịu tác động lên đầu câu và giữ đúng thì.",
+    "theory": "Bị động tập trung vào đối tượng nhận hành động. Dùng be chia theo chủ ngữ mới và thời gian, sau đó dùng phân từ quá khứ.",
+    "formula": "S + be + V3 (+ by + tác nhân)",
+    "use": "Dùng by khi tác nhân quan trọng. Có thể bỏ khi người thực hiện đã rõ. Sau will dùng be nguyên mẫu.",
+    "cue": "Chủ ngữ là đồ vật được gửi, chế tạo, sửa chữa hoặc phê duyệt. Tìm thời gian để chia be.",
+    "comparison": "The manager signed the form tập trung vào người ký. The form was signed tập trung vào tờ đơn.",
+    "summary": "Xác định ai chịu tác động, chia be rồi thêm V3.",
+    "example": ["The rooms are cleaned every day.", "Các phòng được dọn hằng ngày."],
+    "parts": [
+      ["The proposal", "S", "Vật được phê duyệt trở thành chủ ngữ.", "proposal", "bản đề xuất"],
+      [
+        "was approved",
+        "V",
+        "Was theo chủ ngữ số ít và approved là phân từ quá khứ.",
+        "approve",
+        "đã được phê duyệt"
+      ],
+      ["yesterday.", "Adv", "Mốc thời gian buộc dùng quá khứ.", null, "hôm qua"]
+    ],
+    "translation": "Bản đề xuất đã được phê duyệt hôm qua.",
+    "more": ["The tickets will be sent tomorrow.", "Vé sẽ được gửi vào ngày mai."],
+    "mistake": [
+      "The letter was send yesterday.",
+      "The letter was sent yesterday.",
+      "Sau was cần phân từ sent của send."
+    ],
+    "questions": [
+      [
+        "choice",
+        "The bridge ___ in 1998.",
+        "was built",
+        "Cây cầu chịu tác động và năm 1998 đã qua.",
+        "built",
+        "was built",
+        "is building",
+        "has built"
+      ],
+      [
+        "verb",
+        "These boxes ___ every morning. (collect, bị động)",
+        "are collected",
+        "Boxes số nhiều, every morning gợi hiện tại đơn."
+      ],
+      [
+        "choice",
+        "All fees must ___ in advance.",
+        "be paid",
+        "Must theo sau bằng be nguyên mẫu và phân từ paid.",
+        "pay",
+        "be paid",
+        "paying",
+        "paid"
+      ],
+      [
+        "error",
+        "The letter was send yesterday.",
+        "send",
+        "Sau was cần phân từ sent của send. Câu đúng là “The letter was sent yesterday.”",
+        "The",
+        "letter",
+        "was",
+        "send",
+        "yesterday"
+      ],
+      [
+        "translation",
+        "Vé sẽ được gửi vào ngày mai.",
+        "The tickets will be sent tomorrow.",
+        "Dùng by khi tác nhân quan trọng. Có thể bỏ khi người thực hiện đã rõ. Sau will dùng be nguyên mẫu."
+      ]
+    ],
+    "final": [
+      [
+        "transform",
+        "Chuyển sang bị động. The team completed the project.",
+        "The project was completed by the team.",
+        "Đưa the project lên đầu, dùng was và completed."
+      ],
+      [
+        "completion",
+        "Our computers ___ by a technician last night.",
+        "were repaired",
+        "Computers số nhiều, last night là quá khứ và by chỉ tác nhân.",
+        "repairs",
+        "were repaired",
+        "will repair",
+        "repairing"
+      ]
+    ],
+    "wordIds": ["route", "box", "fee", "email", "ticket", "project", "repair"]
+  },
+  {
+    "id": "relative",
+    "title": "Relative Clauses",
+    "subtitle": "Mệnh đề quan hệ",
+    "level": "B1",
+    "group": "Ngữ pháp trung cấp",
+    "minutes": 12,
+    "prerequisite": "Pronouns · Basic Sentence Structure",
+    "goal": "Dùng mệnh đề phụ để nhận diện hoặc mô tả danh từ.",
+    "theory": "Mệnh đề quan hệ thường đứng sau danh từ được bổ nghĩa. Who chỉ người, which chỉ vật, whose biểu thị quan hệ sở hữu.",
+    "formula": "N + who / which / that + V",
+    "use": "Dùng that cho người hoặc vật trong mệnh đề xác định. Dùng dấu phẩy với phần thông tin bổ sung và tránh that sau dấu phẩy.",
+    "cue": "Tìm danh từ đứng trước khoảng trống. Xác định vị trí còn thiếu là chủ ngữ, tân ngữ hay từ chỉ sở hữu.",
+    "comparison": "The person who called cần who làm chủ ngữ. Trong the person I called, đại từ làm tân ngữ có thể được lược bỏ.",
+    "summary": "Chọn từ nối theo danh từ được mô tả và vai trò trong mệnh đề phụ.",
+    "example": ["I found the file that you requested.", "Tôi đã tìm được hồ sơ bạn yêu cầu."],
+    "parts": [
+      ["The engineer", "S", "Danh từ trung tâm của cụm chủ ngữ.", "engineer", "kỹ sư"],
+      [
+        "who fixed the printer",
+        "Clause",
+        "Who làm chủ ngữ của fixed, giúp xác định người kỹ sư.",
+        "printer",
+        "người đã sửa máy in"
+      ],
+      ["works", "V", "Động từ chính chia theo the engineer.", null, "làm việc"],
+      ["upstairs.", "Adv", "Chỉ nơi người đó làm việc.", null, "ở tầng trên"]
+    ],
+    "translation": "Kỹ sư đã sửa máy in làm việc ở tầng trên.",
+    "more": ["That is the client whose order was delayed.", "Đó là khách có đơn hàng bị giao trễ."],
+    "mistake": [
+      "The laptop who broke was old.",
+      "The laptop that broke was old.",
+      "Laptop là vật nên dùng that hoặc which."
+    ],
+    "questions": [
+      [
+        "choice",
+        "The woman ___ called is our director.",
+        "who",
+        "Cần đại từ chỉ người làm chủ ngữ của called.",
+        "who",
+        "whose",
+        "whom",
+        "which"
+      ],
+      [
+        "choice",
+        "The van, ___ is new, seats eight.",
+        "which",
+        "Mệnh đề bổ sung cho vật có dấu phẩy nên dùng which.",
+        "who",
+        "what",
+        "that",
+        "which"
+      ],
+      [
+        "fill",
+        "The guest ___ bag is missing is waiting. (who / whose)",
+        "whose",
+        "Chỗ trống đứng trước bag và nói về sở hữu."
+      ],
+      [
+        "error",
+        "The laptop who broke was old.",
+        "who",
+        "Laptop là vật nên dùng that hoặc which. Câu đúng là “The laptop that broke was old.”",
+        "The",
+        "laptop",
+        "who",
+        "broke",
+        "was",
+        "old"
+      ],
+      [
+        "translation",
+        "Đó là khách có đơn hàng bị giao trễ.",
+        "That is the client whose order was delayed.",
+        "Dùng that cho người hoặc vật trong mệnh đề xác định. Dùng dấu phẩy với phần thông tin bổ sung và tránh that sau dấu phẩy."
+      ]
+    ],
+    "final": [
+      [
+        "completion",
+        "The clerk ___ helped us was very polite.",
+        "who",
+        "Who chỉ người và làm chủ ngữ của helped.",
+        "whose",
+        "whom",
+        "who",
+        "which"
+      ],
+      [
+        "transform",
+        "Nối bằng which. We bought a printer. It uses less ink.",
+        "We bought a printer which uses less ink.",
+        "Which thay it để mô tả printer và giữ động từ số ít uses."
+      ]
+    ],
+    "wordIds": ["call", "seat", "guest", "computer", "order", "employee", "printer"]
+  },
+  {
+    "id": "participles",
+    "title": "Participles",
+    "subtitle": "Phân từ làm tính từ",
+    "level": "B1",
+    "group": "Ngữ pháp trung cấp",
+    "minutes": 12,
+    "prerequisite": "Adjectives · Passive Voice",
+    "goal": "Phân biệt tính từ đuôi ing và ed cùng các cụm phân từ rút gọn.",
+    "theory": "Với các động từ cảm xúc, dạng ing mô tả điều gây cảm xúc. Dạng ed mô tả người trải nghiệm cảm xúc. Phân từ cũng có thể rút gọn mệnh đề quan hệ.",
+    "formula": "an interesting talk / an interested listener",
+    "use": "Dùng V-ing cho quan hệ chủ động như people waiting outside. Dùng V3 cho quan hệ bị động như items ordered online.",
+    "cue": "Hỏi danh từ tạo ra cảm giác hay trải nghiệm nó, thực hiện hành động hay chịu tác động.",
+    "comparison": "The lecture was boring vì bài nói gây chán. The audience was bored vì khán giả cảm thấy chán.",
+    "summary": "Đọc quan hệ nghĩa giữa danh từ và phân từ trước khi chọn đuôi.",
+    "example": ["The news was surprising.", "Tin đó gây bất ngờ."],
+    "parts": [
+      ["The passengers", "S", "Những người thực hiện hành động chờ.", "passenger", "hành khách"],
+      [
+        "waiting outside",
+        "Clause",
+        "Mệnh đề phân từ rút gọn từ who are waiting outside.",
+        null,
+        "đang đợi bên ngoài"
+      ],
+      ["need", "V", "Động từ chính chia theo passengers.", null, "cần"],
+      ["tickets.", "O", "Tân ngữ của need.", "ticket", "vé"]
+    ],
+    "translation": "Những hành khách đang đợi bên ngoài cần vé.",
+    "more": ["We were relieved.", "Chúng tôi cảm thấy nhẹ nhõm."],
+    "mistake": [
+      "I felt confusing by the map.",
+      "I felt confused by the map.",
+      "Người nói trải nghiệm cảm giác bối rối nên dùng confused."
+    ],
+    "questions": [
+      [
+        "choice",
+        "The long trip left us feeling ___.",
+        "exhausted",
+        "Us chỉ người cảm thấy kiệt sức.",
+        "exhausting",
+        "exhaust",
+        "exhausted",
+        "exhausts"
+      ],
+      [
+        "form",
+        "It was an ___ presentation. (interest)",
+        "interesting",
+        "Bài trình bày gây hứng thú."
+      ],
+      [
+        "choice",
+        "Items ___ online may be returned here.",
+        "purchased",
+        "Hàng được mua nên dùng phân từ bị động.",
+        "purchasing",
+        "purchased",
+        "purchase",
+        "purchases"
+      ],
+      [
+        "error",
+        "I felt confusing by the map.",
+        "confusing",
+        "Người nói trải nghiệm cảm giác bối rối nên dùng confused. Câu đúng là “I felt confused by the map.”",
+        "I",
+        "felt",
+        "confusing",
+        "by",
+        "the",
+        "map"
+      ],
+      [
+        "translation",
+        "Chúng tôi cảm thấy nhẹ nhõm.",
+        "We were relieved.",
+        "Dùng V-ing cho quan hệ chủ động như people waiting outside. Dùng V3 cho quan hệ bị động như items ordered online."
+      ]
+    ],
+    "final": [
+      [
+        "completion",
+        "The people ___ in line need directions.",
+        "standing",
+        "People tự đứng xếp hàng nên dùng V-ing.",
+        "stood by",
+        "standing",
+        "stands",
+        "stand"
+      ],
+      [
+        "form",
+        "The instructions are ___ to new users. (confuse)",
+        "confusing",
+        "Chính hướng dẫn gây bối rối cho người mới."
+      ]
+    ],
+    "wordIds": [
+      "journey",
+      "presentation",
+      "purchase",
+      "route",
+      "passenger",
+      "passenger",
+      "technical"
+    ]
+  }
+]

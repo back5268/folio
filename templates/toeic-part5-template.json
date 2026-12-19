@@ -1,0 +1,19 @@
+{
+  "questions": [
+    {
+      "id": "custom-1",
+      "part": 5,
+      "topic": "Verb Tenses",
+      "lessonId": "present-simple",
+      "wordId": "manager",
+      "level": "A2",
+      "type": "completion",
+      "instruction": "Chọn phương án phù hợp",
+      "prompt": "The manager ___ the front door at six every morning.",
+      "options": ["unlock", "unlocks", "unlocking", "to unlock"],
+      "answer": "unlocks",
+      "translation": "Quản lý mở khóa cửa trước lúc sáu giờ mỗi sáng.",
+      "explanation": "Every morning gợi thói quen và the manager là số ít, vì thế dùng unlocks."
+    }
+  ]
+}

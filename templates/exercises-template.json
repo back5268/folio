@@ -1,0 +1,13 @@
+{
+  "lessonId": "present-simple",
+  "exercises": [
+    {
+      "id": "custom-lunch",
+      "type": "verb",
+      "prompt": "She usually ___ lunch at noon. (have)",
+      "answer": "has",
+      "explanation": "Have đổi thành has khi chủ ngữ là she ở hiện tại đơn.",
+      "alternatives": []
+    }
+  ]
+}

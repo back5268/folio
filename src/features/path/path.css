@@ -1,0 +1,243 @@
+.path-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  border-radius: 24px;
+  background: var(--paper);
+  padding: 5px;
+  box-shadow: var(--shadow);
+}
+.path-tabs button {
+  font-weight: 620;
+  padding: 9px clamp(10px, 1.6vw, 22px);
+  border-radius: 24px;
+  font-size: 0.88rem;
+  min-height: 40px;
+}
+.path-tabs button:hover {
+  background: var(--tint);
+}
+.path-tabs [aria-pressed='true'],
+.path-tabs [aria-pressed='true']:hover,
+.unit-num.now {
+  background: var(--brand);
+  color: var(--paper);
+}
+.path-layout {
+  display: grid;
+  grid-template-columns: minmax(265px, 0.9fr) minmax(0, 1.7fr);
+  align-items: start;
+  gap: 26px;
+}
+.path-cover {
+  overflow: hidden;
+}
+.path-cover img {
+  width: 100%;
+  aspect-ratio: 2;
+  object-fit: cover;
+}
+.path-cover .stack {
+  padding: 26px;
+  gap: 13px;
+}
+.path-cover h2,
+.sample-sentence {
+  font: 550 1.6rem/1.35 var(--display);
+  letter-spacing: -0.025em;
+}
+.path-cover .progress {
+  margin-top: 8px;
+}
+.syllabus {
+  padding: 0 clamp(18px, 2.5vw, 32px);
+}
+.syllabus summary,
+.path-exam {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  list-style: none;
+  padding-block: 23px;
+}
+.syllabus summary::-webkit-details-marker {
+  display: none;
+}
+.syllabus summary span {
+  flex: 1;
+  min-width: 0;
+}
+.syllabus summary strong {
+  display: block;
+  font-weight: 640;
+  font-size: 1.21rem;
+  letter-spacing: -0.025em;
+  margin-top: 2px;
+}
+.syllabus summary:hover strong {
+  color: var(--brand);
+}
+.syllabus summary > svg {
+  transition: transform 0.22s;
+}
+.syllabus [open] summary > svg {
+  transform: rotate(180deg);
+}
+.syllabus details {
+  border-bottom: 1px solid var(--border);
+}
+.unit-num {
+  border-radius: 100%;
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  background: var(--soft);
+  color: var(--muted);
+  font-weight: 580;
+  font-variant-numeric: tabular-nums;
+}
+.unit-description {
+  margin-left: 61px;
+  padding-bottom: 24px;
+  animation: open 0.22s var(--ease);
+  justify-items: start;
+  gap: 12px;
+}
+.sample-sentence {
+  background: var(--soft);
+  padding: 14px 19px;
+  color: var(--brand);
+  font-size: 1.3rem;
+  border-radius: 14px;
+  width: 100%;
+}
+.path-exam {
+  flex-wrap: wrap;
+}
+@media (max-width: 850px) {
+  .path-layout {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+
+  .path-cover img {
+    height: 155px;
+    object-position: center 40%;
+  }
+}
+@media (max-width: 580px) {
+  .path-page .page-heading {
+    gap: 14px;
+  }
+  .path-tabs {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .path-tabs button {
+    padding: 6px 8px;
+    font-size: 0.8rem;
+    flex: auto;
+  }
+  .path-cover .stack {
+    padding: 18px;
+    gap: 9px;
+  }
+  .path-cover img {
+    height: 120px;
+  }
+  .syllabus summary,
+  .path-exam {
+    gap: 12px;
+    padding-block: 17px;
+  }
+  .unit-num {
+    height: 36px;
+    width: 36px;
+    font-size: 0.85rem;
+  }
+  .unit-description {
+    margin-left: 0;
+  }
+  .syllabus summary small {
+    font-size: 0.76rem;
+  }
+  .syllabus summary strong {
+    font-size: 1.05rem;
+  }
+}
+.activity {
+  max-width: 810px;
+  margin: auto;
+}
+.activity > h1 {
+  font-size: clamp(1.55rem, 3vw, 2rem);
+  margin-bottom: 20px;
+  font-family: var(--display);
+}
+.activity > .quiz,
+.activity > .quiz-results {
+  max-width: 100%;
+}
+.rule-card > p {
+  font-size: 1.02rem;
+  line-height: 1.75;
+  color: var(--ink);
+}
+.rule-card strong[lang] {
+  font: 500 1.25rem/1.6 var(--display);
+}
+.stage-links {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+.stage-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 15px;
+  color: var(--brand);
+  font-weight: 560;
+  font-size: 0.85rem;
+  min-height: 42px;
+  padding: 8px 12px;
+  border: 1px solid var(--border);
+}
+.stage-links a:first-child,
+.stage-links a:hover {
+  background: var(--brand);
+  color: var(--paper);
+}
+.criteria {
+  font-size: 0.88rem;
+}
+.criteria summary {
+  color: var(--brand);
+}
+.criteria p {
+  margin-top: 6px;
+}
+.path-cover .learning-goals .fields {
+  grid-template-columns: 1fr 1fr;
+}
+.path-cover .learning-goals select {
+  padding-inline: 6px;
+  font-size: 0.8rem;
+}
+
+@media (min-width: 860px) and (min-height: 820px) {
+  .path-cover {
+    position: sticky;
+    top: 15px;
+  }
+}
+@media (max-width: 420px) {
+  .path-cover .learning-goals .fields {
+    gap: 8px;
+  }
+  .activity .answers button {
+    overflow-wrap: anywhere;
+  }
+}

@@ -1,0 +1,11 @@
+.word-details h2 {
+  font: 550 1.9rem var(--display);
+}
+.word-details h3 {
+  margin-top: 18px;
+  margin-bottom: 5px;
+  font-size: 0.96rem;
+}
+.word-details .tip strong {
+  font-weight: 570;
+}

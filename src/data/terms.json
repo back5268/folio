@@ -1,0 +1,2402 @@
+{
+  "office": [
+    {
+      "id": "contract",
+      "en": "contract",
+      "meaning": "hợp đồng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈkɑːntrækt/",
+        "uk": "/ˈkɒntrækt/"
+      },
+      "example": "Please read the contract carefully.",
+      "translation": "Vui lòng đọc kỹ hợp đồng.",
+      "collocation": "sign a contract",
+      "family": []
+    },
+    {
+      "id": "department",
+      "en": "department",
+      "meaning": "phòng ban",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/dɪˈpɑːrtmənt/",
+        "uk": "/dɪˈpɑːtmənt/"
+      },
+      "example": "Our department is moving upstairs.",
+      "translation": "Phòng chúng tôi sắp chuyển lên tầng trên.",
+      "collocation": "sales department",
+      "family": []
+    },
+    {
+      "id": "document",
+      "en": "document",
+      "meaning": "tài liệu",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈdɑːkjumənt/",
+        "uk": "/ˈdɒkjumənt/"
+      },
+      "example": "Please sign the document in blue ink.",
+      "translation": "Vui lòng ký tài liệu bằng mực xanh.",
+      "collocation": "official document",
+      "family": []
+    },
+    {
+      "id": "file",
+      "en": "file",
+      "meaning": "hồ sơ",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/faɪl/",
+        "uk": "/faɪl/"
+      },
+      "example": "I keep a file for each project.",
+      "translation": "Tôi giữ một hồ sơ cho mỗi dự án.",
+      "collocation": "open a file",
+      "family": []
+    },
+    {
+      "id": "approval",
+      "en": "approval",
+      "meaning": "sự phê duyệt",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/əˈpruːvəl/",
+        "uk": "/əˈpruːvəl/"
+      },
+      "example": "The plan needs final approval.",
+      "translation": "Kế hoạch cần được phê duyệt lần cuối.",
+      "collocation": "obtain approval",
+      "family": []
+    },
+    {
+      "id": "branch",
+      "en": "branch",
+      "meaning": "chi nhánh",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/bræntʃ/",
+        "uk": "/brɑːntʃ/"
+      },
+      "example": "Our new branch opens in June.",
+      "translation": "Chi nhánh mới của chúng tôi khai trương vào tháng Sáu.",
+      "collocation": "local branch",
+      "family": []
+    },
+    {
+      "id": "project",
+      "en": "project",
+      "meaning": "dự án",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈprɑːdʒekt/",
+        "uk": "/ˈprɒdʒekt/"
+      },
+      "example": "The project took six months.",
+      "translation": "Dự án kéo dài sáu tháng.",
+      "collocation": "complete a project",
+      "family": []
+    },
+    {
+      "id": "policy",
+      "en": "policy",
+      "meaning": "chính sách",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈpɑːləsi/",
+        "uk": "/ˈpɒləsi/"
+      },
+      "example": "The policy applies to all staff.",
+      "translation": "Chính sách này áp dụng cho toàn thể nhân viên.",
+      "collocation": "company policy",
+      "family": []
+    },
+    {
+      "id": "submit",
+      "en": "submit",
+      "meaning": "nộp",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/səbˈmɪt/",
+        "uk": "/səbˈmɪt/"
+      },
+      "example": "Please submit your form by noon.",
+      "translation": "Vui lòng nộp đơn trước hoặc đúng giữa trưa.",
+      "collocation": "submit a report",
+      "family": []
+    },
+    {
+      "id": "supply",
+      "en": "supply",
+      "meaning": "cung cấp",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/səˈplaɪ/",
+        "uk": "/səˈplaɪ/"
+      },
+      "example": "We supply paper to local schools.",
+      "translation": "Chúng tôi cung cấp giấy cho các trường trong vùng.",
+      "collocation": "supply materials",
+      "family": []
+    }
+  ],
+  "people": [
+    {
+      "id": "candidate",
+      "en": "candidate",
+      "meaning": "ứng viên",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈkændɪdət/",
+        "uk": "/ˈkændɪdət/"
+      },
+      "example": "Each candidate has ten minutes.",
+      "translation": "Mỗi ứng viên có mười phút.",
+      "collocation": "suitable candidate",
+      "family": []
+    },
+    {
+      "id": "position",
+      "en": "position",
+      "meaning": "vị trí công việc",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/pəˈzɪʃən/",
+        "uk": "/pəˈzɪʃən/"
+      },
+      "example": "Is the position still open?",
+      "translation": "Vị trí này còn tuyển không?",
+      "collocation": "apply for a position",
+      "family": []
+    },
+    {
+      "id": "salary",
+      "en": "salary",
+      "meaning": "lương cố định",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈsæləri/",
+        "uk": "/ˈsæləri/"
+      },
+      "example": "The starting salary is competitive.",
+      "translation": "Mức lương khởi điểm khá cạnh tranh.",
+      "collocation": "annual salary",
+      "family": []
+    },
+    {
+      "id": "training",
+      "en": "training",
+      "meaning": "việc đào tạo",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈtreɪnɪŋ/",
+        "uk": "/ˈtreɪnɪŋ/"
+      },
+      "example": "New drivers receive safety training.",
+      "translation": "Tài xế mới được đào tạo về an toàn.",
+      "collocation": "training course",
+      "family": []
+    },
+    {
+      "id": "experience",
+      "en": "experience",
+      "meaning": "kinh nghiệm",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ɪkˈspɪriəns/",
+        "uk": "/ɪkˈspɪəriəns/"
+      },
+      "example": "Do you have any sales experience?",
+      "translation": "Bạn có kinh nghiệm bán hàng không?",
+      "collocation": "work experience",
+      "family": []
+    },
+    {
+      "id": "supervisor",
+      "en": "supervisor",
+      "meaning": "người giám sát",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈsuːpərvaɪzər/",
+        "uk": "/ˈsuːpəvaɪzə/"
+      },
+      "example": "Ask your supervisor for help.",
+      "translation": "Hãy nhờ người giám sát hỗ trợ.",
+      "collocation": "shift supervisor",
+      "family": []
+    },
+    {
+      "id": "staff",
+      "en": "staff",
+      "meaning": "đội ngũ nhân viên",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/stæf/",
+        "uk": "/stɑːf/"
+      },
+      "example": "All staff members wear badges.",
+      "translation": "Tất cả nhân viên đều đeo thẻ.",
+      "collocation": "staff member",
+      "family": []
+    },
+    {
+      "id": "receptionist",
+      "en": "receptionist",
+      "meaning": "nhân viên lễ tân",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/rɪˈsepʃənɪst/",
+        "uk": "/rɪˈsepʃənɪst/"
+      },
+      "example": "The receptionist gave me a key.",
+      "translation": "Nhân viên lễ tân đưa tôi một chiếc chìa khóa.",
+      "collocation": "hotel receptionist",
+      "family": []
+    },
+    {
+      "id": "director",
+      "en": "director",
+      "meaning": "giám đốc",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/dəˈrektər/",
+        "uk": "/dəˈrektə/"
+      },
+      "example": "Our director will visit tomorrow.",
+      "translation": "Giám đốc của chúng tôi sẽ đến thăm vào ngày mai.",
+      "collocation": "managing director",
+      "family": []
+    },
+    {
+      "id": "qualified",
+      "en": "qualified",
+      "meaning": "đủ trình độ",
+      "part": "Tính từ",
+      "ipa": {
+        "us": "/ˈkwɑːlɪfaɪd/",
+        "uk": "/ˈkwɒlɪfaɪd/"
+      },
+      "example": "We need a qualified mechanic.",
+      "translation": "Chúng tôi cần một thợ máy có chuyên môn.",
+      "collocation": "fully qualified",
+      "family": []
+    }
+  ],
+  "travel": [
+    {
+      "id": "flight",
+      "en": "flight",
+      "meaning": "chuyến bay",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/flaɪt/",
+        "uk": "/flaɪt/"
+      },
+      "example": "My flight leaves at six.",
+      "translation": "Chuyến bay của tôi khởi hành lúc sáu giờ.",
+      "collocation": "direct flight",
+      "family": []
+    },
+    {
+      "id": "station",
+      "en": "station",
+      "meaning": "nhà ga",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈsteɪʃən/",
+        "uk": "/ˈsteɪʃən/"
+      },
+      "example": "The station is near the park.",
+      "translation": "Nhà ga ở gần công viên.",
+      "collocation": "train station",
+      "family": []
+    },
+    {
+      "id": "airport",
+      "en": "airport",
+      "meaning": "sân bay",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈerpɔːrt/",
+        "uk": "/ˈeəpɔːt/"
+      },
+      "example": "A shuttle runs to the airport.",
+      "translation": "Có xe đưa đón đến sân bay.",
+      "collocation": "airport shuttle",
+      "family": []
+    },
+    {
+      "id": "passport",
+      "en": "passport",
+      "meaning": "hộ chiếu",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈpæspɔːrt/",
+        "uk": "/ˈpɑːspɔːt/"
+      },
+      "example": "Please show your passport.",
+      "translation": "Vui lòng xuất trình hộ chiếu.",
+      "collocation": "valid passport",
+      "family": []
+    },
+    {
+      "id": "fare",
+      "en": "fare",
+      "meaning": "giá vé đi lại",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/fer/",
+        "uk": "/feə/"
+      },
+      "example": "The bus fare includes one transfer.",
+      "translation": "Giá vé xe buýt bao gồm một lần chuyển tuyến.",
+      "collocation": "pay the fare",
+      "family": []
+    },
+    {
+      "id": "route",
+      "en": "route",
+      "meaning": "tuyến đường",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ruːt/",
+        "uk": "/ruːt/"
+      },
+      "example": "This route avoids the city center.",
+      "translation": "Tuyến đường này tránh trung tâm thành phố.",
+      "collocation": "bus route",
+      "family": []
+    },
+    {
+      "id": "gate",
+      "en": "gate",
+      "meaning": "cổng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ɡeɪt/",
+        "uk": "/ɡeɪt/"
+      },
+      "example": "We waited at the gate.",
+      "translation": "Chúng tôi chờ ở cổng.",
+      "collocation": "boarding gate",
+      "family": []
+    },
+    {
+      "id": "seat",
+      "en": "seat",
+      "meaning": "chỗ ngồi",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/siːt/",
+        "uk": "/siːt/"
+      },
+      "example": "I prefer a window seat.",
+      "translation": "Tôi thích chỗ ngồi cạnh cửa sổ.",
+      "collocation": "reserve a seat",
+      "family": []
+    },
+    {
+      "id": "traffic",
+      "en": "traffic",
+      "meaning": "giao thông",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈtræfɪk/",
+        "uk": "/ˈtræfɪk/"
+      },
+      "example": "There is heavy traffic downtown.",
+      "translation": "Giao thông ở trung tâm rất đông đúc.",
+      "collocation": "traffic jam",
+      "family": []
+    },
+    {
+      "id": "cancel",
+      "en": "cancel",
+      "meaning": "hủy",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ˈkænsəl/",
+        "uk": "/ˈkænsəl/"
+      },
+      "example": "We had to cancel our trip.",
+      "translation": "Chúng tôi phải hủy chuyến đi.",
+      "collocation": "cancel a flight",
+      "family": []
+    }
+  ],
+  "shopping": [
+    {
+      "id": "price",
+      "en": "price",
+      "meaning": "giá bán",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/praɪs/",
+        "uk": "/praɪs/"
+      },
+      "example": "The price includes tax.",
+      "translation": "Giá đã bao gồm thuế.",
+      "collocation": "regular price",
+      "family": []
+    },
+    {
+      "id": "discount",
+      "en": "discount",
+      "meaning": "khoản giảm giá",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈdɪskaʊnt/",
+        "uk": "/ˈdɪskaʊnt/"
+      },
+      "example": "Students get a discount.",
+      "translation": "Sinh viên được giảm giá.",
+      "collocation": "offer a discount",
+      "family": []
+    },
+    {
+      "id": "receipt",
+      "en": "receipt",
+      "meaning": "biên lai",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/rɪˈsiːt/",
+        "uk": "/rɪˈsiːt/"
+      },
+      "example": "Keep your receipt for returns.",
+      "translation": "Hãy giữ biên lai để trả hàng khi cần.",
+      "collocation": "sales receipt",
+      "family": []
+    },
+    {
+      "id": "refund",
+      "en": "refund",
+      "meaning": "khoản tiền hoàn lại",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈriːfʌnd/",
+        "uk": "/ˈriːfʌnd/"
+      },
+      "example": "Can I get a full refund?",
+      "translation": "Tôi có thể được hoàn lại toàn bộ tiền không?",
+      "collocation": "issue a refund",
+      "family": []
+    },
+    {
+      "id": "cashier",
+      "en": "cashier",
+      "meaning": "thu ngân",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/kæˈʃɪr/",
+        "uk": "/kæˈʃɪə/"
+      },
+      "example": "The cashier counted the change.",
+      "translation": "Thu ngân đếm tiền thừa.",
+      "collocation": "store cashier",
+      "family": []
+    },
+    {
+      "id": "purchase",
+      "en": "purchase",
+      "meaning": "mua",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ˈpɝːtʃəs/",
+        "uk": "/ˈpɜːtʃəs/"
+      },
+      "example": "You can purchase tickets online.",
+      "translation": "Bạn có thể mua vé trực tuyến.",
+      "collocation": "purchase equipment",
+      "family": []
+    },
+    {
+      "id": "exchange",
+      "en": "exchange",
+      "meaning": "đổi",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ɪksˈtʃeɪndʒ/",
+        "uk": "/ɪksˈtʃeɪndʒ/"
+      },
+      "example": "May I exchange this shirt?",
+      "translation": "Tôi đổi chiếc áo này được không?",
+      "collocation": "exchange an item",
+      "family": []
+    },
+    {
+      "id": "size",
+      "en": "size",
+      "meaning": "kích cỡ",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/saɪz/",
+        "uk": "/saɪz/"
+      },
+      "example": "Do you have a larger size?",
+      "translation": "Bạn có cỡ lớn hơn không?",
+      "collocation": "shoe size",
+      "family": []
+    },
+    {
+      "id": "shelf",
+      "en": "shelf",
+      "meaning": "kệ",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ʃelf/",
+        "uk": "/ʃelf/"
+      },
+      "example": "The cups are on the top shelf.",
+      "translation": "Tách nằm trên kệ trên cùng.",
+      "collocation": "display shelf",
+      "family": []
+    },
+    {
+      "id": "stock",
+      "en": "stock",
+      "meaning": "hàng trong kho",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/stɑːk/",
+        "uk": "/stɒk/"
+      },
+      "example": "This model is out of stock.",
+      "translation": "Mẫu này đã hết hàng.",
+      "collocation": "in stock",
+      "family": []
+    },
+    {
+      "id": "item",
+      "en": "item",
+      "meaning": "món hàng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈaɪtəm/",
+        "uk": "/ˈaɪtəm/"
+      },
+      "example": "Each item has a price tag.",
+      "translation": "Mỗi món hàng đều có thẻ giá.",
+      "collocation": "sale item",
+      "family": []
+    },
+    {
+      "id": "brand",
+      "en": "brand",
+      "meaning": "thương hiệu",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/brænd/",
+        "uk": "/brænd/"
+      },
+      "example": "Which brand do you prefer?",
+      "translation": "Bạn thích thương hiệu nào hơn?",
+      "collocation": "local brand",
+      "family": []
+    },
+    {
+      "id": "quality",
+      "en": "quality",
+      "meaning": "chất lượng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈkwɑːləti/",
+        "uk": "/ˈkwɒləti/"
+      },
+      "example": "We check the quality of every bag.",
+      "translation": "Chúng tôi kiểm tra chất lượng từng chiếc túi.",
+      "collocation": "high quality",
+      "family": []
+    },
+    {
+      "id": "store",
+      "en": "store",
+      "meaning": "cửa hàng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/stɔːr/",
+        "uk": "/stɔː/"
+      },
+      "example": "The store closes at eight.",
+      "translation": "Cửa hàng đóng cửa lúc tám giờ.",
+      "collocation": "department store",
+      "family": []
+    },
+    {
+      "id": "sale",
+      "en": "sale",
+      "meaning": "đợt giảm giá",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/seɪl/",
+        "uk": "/seɪl/"
+      },
+      "example": "The summer sale starts tomorrow.",
+      "translation": "Đợt giảm giá mùa hè bắt đầu vào ngày mai.",
+      "collocation": "clearance sale",
+      "family": []
+    },
+    {
+      "id": "cart",
+      "en": "cart",
+      "meaning": "xe đẩy hàng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/kɑːrt/",
+        "uk": "/kɑːt/"
+      },
+      "example": "Leave your cart by the door.",
+      "translation": "Hãy để xe đẩy cạnh cửa.",
+      "collocation": "shopping cart",
+      "family": []
+    },
+    {
+      "id": "cash",
+      "en": "cash",
+      "meaning": "tiền mặt",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/kæʃ/",
+        "uk": "/kæʃ/"
+      },
+      "example": "Do you accept cash?",
+      "translation": "Cửa hàng có nhận tiền mặt không?",
+      "collocation": "pay in cash",
+      "family": []
+    },
+    {
+      "id": "warranty",
+      "en": "warranty",
+      "meaning": "bảo hành",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈwɔːrənti/",
+        "uk": "/ˈwɒrənti/"
+      },
+      "example": "The camera has a two-year warranty.",
+      "translation": "Máy ảnh được bảo hành hai năm.",
+      "collocation": "extend a warranty",
+      "family": []
+    },
+    {
+      "id": "affordable",
+      "en": "affordable",
+      "meaning": "vừa túi tiền",
+      "part": "Tính từ",
+      "ipa": {
+        "us": "/əˈfɔːrdəbəl/",
+        "uk": "/əˈfɔːdəbəl/"
+      },
+      "example": "We sell affordable furniture.",
+      "translation": "Chúng tôi bán đồ nội thất vừa túi tiền.",
+      "collocation": "affordable prices",
+      "family": []
+    },
+    {
+      "id": "product",
+      "en": "product",
+      "meaning": "sản phẩm",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈprɑːdʌkt/",
+        "uk": "/ˈprɒdʌkt/"
+      },
+      "example": "This product comes in three colors.",
+      "translation": "Sản phẩm này có ba màu.",
+      "collocation": "launch a product",
+      "family": []
+    }
+  ],
+  "hotel": [
+    {
+      "id": "reservation",
+      "en": "reservation",
+      "meaning": "việc đặt chỗ",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˌrezərˈveɪʃən/",
+        "uk": "/ˌrezəˈveɪʃən/"
+      },
+      "example": "I have a reservation for two.",
+      "translation": "Tôi đã đặt chỗ cho hai người.",
+      "collocation": "make a reservation",
+      "family": []
+    },
+    {
+      "id": "menu",
+      "en": "menu",
+      "meaning": "thực đơn",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈmenjuː/",
+        "uk": "/ˈmenjuː/"
+      },
+      "example": "Could we see the menu?",
+      "translation": "Cho chúng tôi xem thực đơn được không?",
+      "collocation": "lunch menu",
+      "family": []
+    },
+    {
+      "id": "table",
+      "en": "table",
+      "meaning": "bàn",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈteɪbəl/",
+        "uk": "/ˈteɪbəl/"
+      },
+      "example": "A table for four is ready.",
+      "translation": "Đã có bàn cho bốn người.",
+      "collocation": "book a table",
+      "family": []
+    },
+    {
+      "id": "guest",
+      "en": "guest",
+      "meaning": "khách",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ɡest/",
+        "uk": "/ɡest/"
+      },
+      "example": "Each guest receives a welcome drink.",
+      "translation": "Mỗi khách được tặng một thức uống chào mừng.",
+      "collocation": "hotel guest",
+      "family": []
+    },
+    {
+      "id": "room",
+      "en": "room",
+      "meaning": "phòng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ruːm/",
+        "uk": "/ruːm/"
+      },
+      "example": "The room overlooks the lake.",
+      "translation": "Phòng nhìn ra hồ.",
+      "collocation": "double room",
+      "family": []
+    },
+    {
+      "id": "breakfast",
+      "en": "breakfast",
+      "meaning": "bữa sáng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈbrekfəst/",
+        "uk": "/ˈbrekfəst/"
+      },
+      "example": "We serve breakfast until ten.",
+      "translation": "Chúng tôi phục vụ bữa sáng đến mười giờ.",
+      "collocation": "buffet breakfast",
+      "family": []
+    },
+    {
+      "id": "meal",
+      "en": "meal",
+      "meaning": "bữa ăn",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/miːl/",
+        "uk": "/miːl/"
+      },
+      "example": "We enjoyed our meal.",
+      "translation": "Chúng tôi rất thích bữa ăn.",
+      "collocation": "hot meal",
+      "family": []
+    },
+    {
+      "id": "dish",
+      "en": "dish",
+      "meaning": "món ăn",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/dɪʃ/",
+        "uk": "/dɪʃ/"
+      },
+      "example": "This dish contains peanuts.",
+      "translation": "Món này có đậu phộng.",
+      "collocation": "main dish",
+      "family": []
+    },
+    {
+      "id": "bill",
+      "en": "bill",
+      "meaning": "hóa đơn cần thanh toán",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/bɪl/",
+        "uk": "/bɪl/"
+      },
+      "example": "Could we have the bill, please?",
+      "translation": "Vui lòng cho chúng tôi xin hóa đơn.",
+      "collocation": "split the bill",
+      "family": []
+    },
+    {
+      "id": "chef",
+      "en": "chef",
+      "meaning": "đầu bếp",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ʃef/",
+        "uk": "/ʃef/"
+      },
+      "example": "The chef makes fresh pasta daily.",
+      "translation": "Đầu bếp làm mì Ý tươi mỗi ngày.",
+      "collocation": "head chef",
+      "family": []
+    },
+    {
+      "id": "serve",
+      "en": "serve",
+      "meaning": "phục vụ",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/sɝːv/",
+        "uk": "/sɜːv/"
+      },
+      "example": "We serve tea in the garden.",
+      "translation": "Chúng tôi phục vụ trà trong vườn.",
+      "collocation": "serve dinner",
+      "family": []
+    },
+    {
+      "id": "lobby",
+      "en": "lobby",
+      "meaning": "sảnh",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈlɑːbi/",
+        "uk": "/ˈlɒbi/"
+      },
+      "example": "Meet us in the lobby.",
+      "translation": "Hãy gặp chúng tôi ở sảnh.",
+      "collocation": "hotel lobby",
+      "family": []
+    },
+    {
+      "id": "towel",
+      "en": "towel",
+      "meaning": "khăn tắm",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈtaʊəl/",
+        "uk": "/ˈtaʊəl/"
+      },
+      "example": "Could I have another towel?",
+      "translation": "Cho tôi xin thêm khăn tắm được không?",
+      "collocation": "clean towel",
+      "family": []
+    },
+    {
+      "id": "service",
+      "en": "service",
+      "meaning": "dịch vụ",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈsɝːvɪs/",
+        "uk": "/ˈsɜːvɪs/"
+      },
+      "example": "The hotel offers room service.",
+      "translation": "Khách sạn có dịch vụ phục vụ tại phòng.",
+      "collocation": "excellent service",
+      "family": []
+    },
+    {
+      "id": "include",
+      "en": "include",
+      "meaning": "bao gồm",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ɪnˈkluːd/",
+        "uk": "/ɪnˈkluːd/"
+      },
+      "example": "Our rates include breakfast.",
+      "translation": "Giá phòng của chúng tôi bao gồm bữa sáng.",
+      "collocation": "include tax",
+      "family": []
+    },
+    {
+      "id": "special",
+      "en": "special",
+      "meaning": "đặc biệt",
+      "part": "Tính từ",
+      "ipa": {
+        "us": "/ˈspeʃəl/",
+        "uk": "/ˈspeʃəl/"
+      },
+      "example": "Do you have any special requests?",
+      "translation": "Bạn có yêu cầu đặc biệt nào không?",
+      "collocation": "special offer",
+      "family": []
+    },
+    {
+      "id": "fresh",
+      "en": "fresh",
+      "meaning": "tươi",
+      "part": "Tính từ",
+      "ipa": {
+        "us": "/freʃ/",
+        "uk": "/freʃ/"
+      },
+      "example": "The salad is made with fresh herbs.",
+      "translation": "Món rau trộn được làm từ rau thơm tươi.",
+      "collocation": "fresh fruit",
+      "family": []
+    },
+    {
+      "id": "dessert",
+      "en": "dessert",
+      "meaning": "món tráng miệng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/dɪˈzɝːt/",
+        "uk": "/dɪˈzɜːt/"
+      },
+      "example": "We ordered ice cream for dessert.",
+      "translation": "Chúng tôi gọi kem làm món tráng miệng.",
+      "collocation": "dessert menu",
+      "family": []
+    },
+    {
+      "id": "tip",
+      "en": "tip",
+      "meaning": "tiền boa",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/tɪp/",
+        "uk": "/tɪp/"
+      },
+      "example": "They left a tip for the waiter.",
+      "translation": "Họ để lại tiền boa cho người phục vụ.",
+      "collocation": "leave a tip",
+      "family": []
+    },
+    {
+      "id": "stay",
+      "en": "stay",
+      "meaning": "lưu trú",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/steɪ/",
+        "uk": "/steɪ/"
+      },
+      "example": "We plan to stay for two nights.",
+      "translation": "Chúng tôi dự định ở lại hai đêm.",
+      "collocation": "stay overnight",
+      "family": []
+    }
+  ],
+  "finance": [
+    {
+      "id": "account",
+      "en": "account",
+      "meaning": "tài khoản",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/əˈkaʊnt/",
+        "uk": "/əˈkaʊnt/"
+      },
+      "example": "I opened a bank account yesterday.",
+      "translation": "Hôm qua tôi mở tài khoản ngân hàng.",
+      "collocation": "savings account",
+      "family": []
+    },
+    {
+      "id": "balance",
+      "en": "balance",
+      "meaning": "số dư",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈbæləns/",
+        "uk": "/ˈbæləns/"
+      },
+      "example": "Check your balance online.",
+      "translation": "Hãy kiểm tra số dư trực tuyến.",
+      "collocation": "account balance",
+      "family": []
+    },
+    {
+      "id": "deposit",
+      "en": "deposit",
+      "meaning": "khoản tiền gửi",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/dɪˈpɑːzɪt/",
+        "uk": "/dɪˈpɒzɪt/"
+      },
+      "example": "I made a deposit this morning.",
+      "translation": "Sáng nay tôi đã gửi một khoản tiền.",
+      "collocation": "cash deposit",
+      "family": []
+    },
+    {
+      "id": "withdraw",
+      "en": "withdraw",
+      "meaning": "rút tiền",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/wɪðˈdrɔː/",
+        "uk": "/wɪðˈdrɔː/"
+      },
+      "example": "Where can I withdraw cash?",
+      "translation": "Tôi có thể rút tiền mặt ở đâu?",
+      "collocation": "withdraw money",
+      "family": []
+    },
+    {
+      "id": "loan",
+      "en": "loan",
+      "meaning": "khoản vay",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/loʊn/",
+        "uk": "/ləʊn/"
+      },
+      "example": "We need a loan to buy equipment.",
+      "translation": "Chúng tôi cần một khoản vay để mua thiết bị.",
+      "collocation": "repay a loan",
+      "family": []
+    },
+    {
+      "id": "interest",
+      "en": "interest",
+      "meaning": "tiền lãi",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈɪntrəst/",
+        "uk": "/ˈɪntrəst/"
+      },
+      "example": "The bank pays interest monthly.",
+      "translation": "Ngân hàng trả lãi hằng tháng.",
+      "collocation": "earn interest",
+      "family": []
+    },
+    {
+      "id": "rate",
+      "en": "rate",
+      "meaning": "mức tính",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/reɪt/",
+        "uk": "/reɪt/"
+      },
+      "example": "What is the hourly rate?",
+      "translation": "Mức tính theo giờ là bao nhiêu?",
+      "collocation": "interest rate",
+      "family": []
+    },
+    {
+      "id": "fee",
+      "en": "fee",
+      "meaning": "khoản phí",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/fiː/",
+        "uk": "/fiː/"
+      },
+      "example": "There is no booking fee.",
+      "translation": "Không có phí đặt chỗ.",
+      "collocation": "service fee",
+      "family": []
+    },
+    {
+      "id": "payment",
+      "en": "payment",
+      "meaning": "khoản thanh toán",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈpeɪmənt/",
+        "uk": "/ˈpeɪmənt/"
+      },
+      "example": "Your payment is due on Friday.",
+      "translation": "Khoản thanh toán của bạn đến hạn vào thứ Sáu.",
+      "collocation": "make a payment",
+      "family": []
+    },
+    {
+      "id": "invoice",
+      "en": "invoice",
+      "meaning": "hóa đơn bán hàng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈɪnvɔɪs/",
+        "uk": "/ˈɪnvɔɪs/"
+      },
+      "example": "We sent the invoice by email.",
+      "translation": "Chúng tôi gửi hóa đơn bán hàng qua email.",
+      "collocation": "issue an invoice",
+      "family": []
+    },
+    {
+      "id": "tax",
+      "en": "tax",
+      "meaning": "thuế",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/tæks/",
+        "uk": "/tæks/"
+      },
+      "example": "The total includes sales tax.",
+      "translation": "Tổng tiền đã bao gồm thuế bán hàng.",
+      "collocation": "income tax",
+      "family": []
+    },
+    {
+      "id": "profit",
+      "en": "profit",
+      "meaning": "lợi nhuận",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈprɑːfɪt/",
+        "uk": "/ˈprɒfɪt/"
+      },
+      "example": "The shop made a small profit.",
+      "translation": "Cửa hàng thu về một khoản lợi nhuận nhỏ.",
+      "collocation": "net profit",
+      "family": []
+    },
+    {
+      "id": "expense",
+      "en": "expense",
+      "meaning": "khoản chi",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ɪkˈspens/",
+        "uk": "/ɪkˈspens/"
+      },
+      "example": "Rent is our largest expense.",
+      "translation": "Tiền thuê là khoản chi lớn nhất của chúng tôi.",
+      "collocation": "business expense",
+      "family": []
+    },
+    {
+      "id": "revenue",
+      "en": "revenue",
+      "meaning": "doanh thu",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈrevənuː/",
+        "uk": "/ˈrevənjuː/"
+      },
+      "example": "Ticket sales generate revenue.",
+      "translation": "Việc bán vé tạo ra doanh thu.",
+      "collocation": "annual revenue",
+      "family": []
+    },
+    {
+      "id": "transfer",
+      "en": "transfer",
+      "meaning": "chuyển tiền",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/trænsˈfɝː/",
+        "uk": "/trænsˈfɜː/"
+      },
+      "example": "Can I transfer funds by phone?",
+      "translation": "Tôi có thể chuyển tiền qua điện thoại không?",
+      "collocation": "transfer money",
+      "family": []
+    },
+    {
+      "id": "credit",
+      "en": "credit",
+      "meaning": "tín dụng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈkredɪt/",
+        "uk": "/ˈkredɪt/"
+      },
+      "example": "The shop offers interest-free credit.",
+      "translation": "Cửa hàng cung cấp tín dụng không tính lãi.",
+      "collocation": "credit card",
+      "family": []
+    },
+    {
+      "id": "statement",
+      "en": "statement",
+      "meaning": "bảng sao kê",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈsteɪtmənt/",
+        "uk": "/ˈsteɪtmənt/"
+      },
+      "example": "I receive a statement every month.",
+      "translation": "Tôi nhận một bảng sao kê mỗi tháng.",
+      "collocation": "bank statement",
+      "family": []
+    },
+    {
+      "id": "save",
+      "en": "save",
+      "meaning": "tiết kiệm",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/seɪv/",
+        "uk": "/seɪv/"
+      },
+      "example": "We save money by cooking at home.",
+      "translation": "Chúng tôi tiết kiệm tiền bằng cách nấu ăn ở nhà.",
+      "collocation": "save money",
+      "family": []
+    },
+    {
+      "id": "debt",
+      "en": "debt",
+      "meaning": "nợ",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/det/",
+        "uk": "/det/"
+      },
+      "example": "She paid off the debt in June.",
+      "translation": "Cô ấy trả hết nợ vào tháng Sáu.",
+      "collocation": "pay off debt",
+      "family": []
+    },
+    {
+      "id": "currency",
+      "en": "currency",
+      "meaning": "tiền tệ",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈkɝːənsi/",
+        "uk": "/ˈkʌrənsi/"
+      },
+      "example": "What is the local currency?",
+      "translation": "Đơn vị tiền tệ địa phương là gì?",
+      "collocation": "foreign currency",
+      "family": []
+    }
+  ],
+  "technology": [
+    {
+      "id": "computer",
+      "en": "computer",
+      "meaning": "máy tính",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/kəmˈpjuːtər/",
+        "uk": "/kəmˈpjuːtə/"
+      },
+      "example": "My computer is running slowly.",
+      "translation": "Máy tính của tôi đang chạy chậm.",
+      "collocation": "desktop computer",
+      "family": []
+    },
+    {
+      "id": "screen",
+      "en": "screen",
+      "meaning": "màn hình",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/skriːn/",
+        "uk": "/skriːn/"
+      },
+      "example": "The screen is too bright.",
+      "translation": "Màn hình sáng quá.",
+      "collocation": "touch screen",
+      "family": []
+    },
+    {
+      "id": "keyboard",
+      "en": "keyboard",
+      "meaning": "bàn phím",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈkiːbɔːrd/",
+        "uk": "/ˈkiːbɔːd/"
+      },
+      "example": "I use a wireless keyboard.",
+      "translation": "Tôi dùng bàn phím không dây.",
+      "collocation": "keyboard shortcut",
+      "family": []
+    },
+    {
+      "id": "printer",
+      "en": "printer",
+      "meaning": "máy in",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈprɪntər/",
+        "uk": "/ˈprɪntə/"
+      },
+      "example": "The printer needs more paper.",
+      "translation": "Máy in cần thêm giấy.",
+      "collocation": "laser printer",
+      "family": []
+    },
+    {
+      "id": "software",
+      "en": "software",
+      "meaning": "phần mềm",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈsɔːftwer/",
+        "uk": "/ˈsɒftweə/"
+      },
+      "example": "We use software to track sales.",
+      "translation": "Chúng tôi dùng phần mềm để theo dõi doanh số.",
+      "collocation": "install software",
+      "family": []
+    },
+    {
+      "id": "network",
+      "en": "network",
+      "meaning": "mạng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈnetwɝːk/",
+        "uk": "/ˈnetwɜːk/"
+      },
+      "example": "Our office network is down.",
+      "translation": "Mạng văn phòng đang gặp sự cố.",
+      "collocation": "wireless network",
+      "family": []
+    },
+    {
+      "id": "password",
+      "en": "password",
+      "meaning": "mật khẩu",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈpæswɝːd/",
+        "uk": "/ˈpɑːswɜːd/"
+      },
+      "example": "I forgot my password.",
+      "translation": "Tôi quên mật khẩu.",
+      "collocation": "reset a password",
+      "family": []
+    },
+    {
+      "id": "access",
+      "en": "access",
+      "meaning": "quyền truy cập",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈækses/",
+        "uk": "/ˈækses/"
+      },
+      "example": "Only staff have access to this folder.",
+      "translation": "Chỉ nhân viên mới có quyền truy cập thư mục này.",
+      "collocation": "grant access",
+      "family": []
+    },
+    {
+      "id": "device",
+      "en": "device",
+      "meaning": "thiết bị",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/dɪˈvaɪs/",
+        "uk": "/dɪˈvaɪs/"
+      },
+      "example": "This device measures temperature.",
+      "translation": "Thiết bị này đo nhiệt độ.",
+      "collocation": "mobile device",
+      "family": []
+    },
+    {
+      "id": "battery",
+      "en": "battery",
+      "meaning": "pin",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈbætəri/",
+        "uk": "/ˈbætri/"
+      },
+      "example": "The battery lasts ten hours.",
+      "translation": "Pin dùng được mười giờ.",
+      "collocation": "charge a battery",
+      "family": []
+    },
+    {
+      "id": "cable",
+      "en": "cable",
+      "meaning": "dây cáp",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈkeɪbəl/",
+        "uk": "/ˈkeɪbəl/"
+      },
+      "example": "Plug the cable into the monitor.",
+      "translation": "Hãy cắm dây cáp vào màn hình.",
+      "collocation": "power cable",
+      "family": []
+    },
+    {
+      "id": "update",
+      "en": "update",
+      "meaning": "cập nhật",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ʌpˈdeɪt/",
+        "uk": "/ʌpˈdeɪt/"
+      },
+      "example": "Please update the app tonight.",
+      "translation": "Hãy cập nhật ứng dụng tối nay.",
+      "collocation": "update a system",
+      "family": []
+    },
+    {
+      "id": "download",
+      "en": "download",
+      "meaning": "tải xuống",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ˌdaʊnˈloʊd/",
+        "uk": "/ˌdaʊnˈləʊd/"
+      },
+      "example": "You can download the guide here.",
+      "translation": "Bạn có thể tải hướng dẫn tại đây.",
+      "collocation": "download a file",
+      "family": []
+    },
+    {
+      "id": "install",
+      "en": "install",
+      "meaning": "cài đặt",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ɪnˈstɔːl/",
+        "uk": "/ɪnˈstɔːl/"
+      },
+      "example": "It takes a minute to install the app.",
+      "translation": "Cần một phút để cài ứng dụng.",
+      "collocation": "install a program",
+      "family": []
+    },
+    {
+      "id": "connect",
+      "en": "connect",
+      "meaning": "kết nối",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/kəˈnekt/",
+        "uk": "/kəˈnekt/"
+      },
+      "example": "Can you connect to the network?",
+      "translation": "Bạn kết nối được với mạng không?",
+      "collocation": "connect a device",
+      "family": []
+    },
+    {
+      "id": "repair",
+      "en": "repair",
+      "meaning": "sửa chữa",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/rɪˈper/",
+        "uk": "/rɪˈpeə/"
+      },
+      "example": "They can repair my laptop today.",
+      "translation": "Hôm nay họ có thể sửa máy tính xách tay của tôi.",
+      "collocation": "repair equipment",
+      "family": []
+    },
+    {
+      "id": "data",
+      "en": "data",
+      "meaning": "dữ liệu",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈdeɪtə/",
+        "uk": "/ˈdeɪtə/"
+      },
+      "example": "We collect data from surveys.",
+      "translation": "Chúng tôi thu thập dữ liệu từ khảo sát.",
+      "collocation": "store data",
+      "family": []
+    },
+    {
+      "id": "website",
+      "en": "website",
+      "meaning": "trang web",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈwebsaɪt/",
+        "uk": "/ˈwebsaɪt/"
+      },
+      "example": "Visit our website for details.",
+      "translation": "Hãy truy cập trang web của chúng tôi để xem chi tiết.",
+      "collocation": "official website",
+      "family": []
+    },
+    {
+      "id": "system",
+      "en": "system",
+      "meaning": "hệ thống",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈsɪstəm/",
+        "uk": "/ˈsɪstəm/"
+      },
+      "example": "The new system saves time.",
+      "translation": "Hệ thống mới giúp tiết kiệm thời gian.",
+      "collocation": "operating system",
+      "family": []
+    },
+    {
+      "id": "technical",
+      "en": "technical",
+      "meaning": "thuộc kỹ thuật",
+      "part": "Tính từ",
+      "ipa": {
+        "us": "/ˈteknɪkəl/",
+        "uk": "/ˈteknɪkəl/"
+      },
+      "example": "We need technical support.",
+      "translation": "Chúng tôi cần hỗ trợ kỹ thuật.",
+      "collocation": "technical issue",
+      "family": []
+    }
+  ],
+  "logistics": [
+    {
+      "id": "package",
+      "en": "package",
+      "meaning": "bưu kiện",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈpækɪdʒ/",
+        "uk": "/ˈpækɪdʒ/"
+      },
+      "example": "A package arrived for you.",
+      "translation": "Có một bưu kiện được gửi đến cho bạn.",
+      "collocation": "track a package",
+      "family": []
+    },
+    {
+      "id": "delivery",
+      "en": "delivery",
+      "meaning": "việc giao hàng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/dɪˈlɪvəri/",
+        "uk": "/dɪˈlɪvəri/"
+      },
+      "example": "We offer free delivery.",
+      "translation": "Chúng tôi giao hàng miễn phí.",
+      "collocation": "delivery date",
+      "family": []
+    },
+    {
+      "id": "shipment",
+      "en": "shipment",
+      "meaning": "lô hàng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈʃɪpmənt/",
+        "uk": "/ˈʃɪpmənt/"
+      },
+      "example": "Our shipment arrived intact.",
+      "translation": "Lô hàng của chúng tôi đến nơi nguyên vẹn.",
+      "collocation": "receive a shipment",
+      "family": []
+    },
+    {
+      "id": "warehouse",
+      "en": "warehouse",
+      "meaning": "nhà kho",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈwerhaʊs/",
+        "uk": "/ˈweəhaʊs/"
+      },
+      "example": "The warehouse is near the port.",
+      "translation": "Nhà kho nằm gần cảng.",
+      "collocation": "warehouse staff",
+      "family": []
+    },
+    {
+      "id": "driver",
+      "en": "driver",
+      "meaning": "tài xế",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈdraɪvər/",
+        "uk": "/ˈdraɪvə/"
+      },
+      "example": "The driver called before delivery.",
+      "translation": "Tài xế gọi trước khi giao hàng.",
+      "collocation": "truck driver",
+      "family": []
+    },
+    {
+      "id": "truck",
+      "en": "truck",
+      "meaning": "xe tải",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/trʌk/",
+        "uk": "/trʌk/"
+      },
+      "example": "The truck is full.",
+      "translation": "Xe tải đã đầy hàng.",
+      "collocation": "delivery truck",
+      "family": []
+    },
+    {
+      "id": "order",
+      "en": "order",
+      "meaning": "đơn hàng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈɔːrdər/",
+        "uk": "/ˈɔːdə/"
+      },
+      "example": "Your order is ready for pickup.",
+      "translation": "Đơn hàng của bạn đã sẵn sàng để nhận.",
+      "collocation": "place an order",
+      "family": []
+    },
+    {
+      "id": "address",
+      "en": "address",
+      "meaning": "địa chỉ",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈædres/",
+        "uk": "/əˈdres/"
+      },
+      "example": "Please check the address on the box.",
+      "translation": "Vui lòng kiểm tra địa chỉ trên hộp.",
+      "collocation": "shipping address",
+      "family": []
+    },
+    {
+      "id": "label",
+      "en": "label",
+      "meaning": "nhãn",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈleɪbəl/",
+        "uk": "/ˈleɪbəl/"
+      },
+      "example": "Attach the label to the parcel.",
+      "translation": "Hãy dán nhãn lên kiện hàng.",
+      "collocation": "shipping label",
+      "family": []
+    },
+    {
+      "id": "weight",
+      "en": "weight",
+      "meaning": "trọng lượng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/weɪt/",
+        "uk": "/weɪt/"
+      },
+      "example": "The cost depends on the weight.",
+      "translation": "Chi phí phụ thuộc vào trọng lượng.",
+      "collocation": "total weight",
+      "family": []
+    },
+    {
+      "id": "box",
+      "en": "box",
+      "meaning": "hộp",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/bɑːks/",
+        "uk": "/bɒks/"
+      },
+      "example": "Pack the cups in a box.",
+      "translation": "Hãy đóng tách vào hộp.",
+      "collocation": "cardboard box",
+      "family": []
+    },
+    {
+      "id": "load",
+      "en": "load",
+      "meaning": "chất hàng lên",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/loʊd/",
+        "uk": "/ləʊd/"
+      },
+      "example": "We load the trucks at dawn.",
+      "translation": "Chúng tôi chất hàng lên xe tải lúc bình minh.",
+      "collocation": "load a truck",
+      "family": []
+    },
+    {
+      "id": "ship",
+      "en": "ship",
+      "meaning": "gửi hàng",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ʃɪp/",
+        "uk": "/ʃɪp/"
+      },
+      "example": "We ship orders every weekday.",
+      "translation": "Chúng tôi gửi hàng mỗi ngày từ thứ Hai đến thứ Sáu.",
+      "collocation": "ship goods",
+      "family": []
+    },
+    {
+      "id": "deliver",
+      "en": "deliver",
+      "meaning": "giao",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/dɪˈlɪvər/",
+        "uk": "/dɪˈlɪvə/"
+      },
+      "example": "Can you deliver the sofa on Saturday?",
+      "translation": "Bạn giao ghế sofa vào thứ Bảy được không?",
+      "collocation": "deliver a package",
+      "family": []
+    },
+    {
+      "id": "track",
+      "en": "track",
+      "meaning": "theo dõi",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/træk/",
+        "uk": "/træk/"
+      },
+      "example": "Use this code to track your order.",
+      "translation": "Dùng mã này để theo dõi đơn hàng.",
+      "collocation": "track a shipment",
+      "family": []
+    },
+    {
+      "id": "inventory",
+      "en": "inventory",
+      "meaning": "hàng tồn kho",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈɪnvəntɔːri/",
+        "uk": "/ˈɪnvəntri/"
+      },
+      "example": "We check inventory every Friday.",
+      "translation": "Chúng tôi kiểm tra hàng tồn kho mỗi thứ Sáu.",
+      "collocation": "manage inventory",
+      "family": []
+    },
+    {
+      "id": "supplier",
+      "en": "supplier",
+      "meaning": "nhà cung cấp",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/səˈplaɪər/",
+        "uk": "/səˈplaɪə/"
+      },
+      "example": "Our supplier offers lower prices.",
+      "translation": "Nhà cung cấp của chúng tôi đưa ra giá thấp hơn.",
+      "collocation": "local supplier",
+      "family": []
+    },
+    {
+      "id": "container",
+      "en": "container",
+      "meaning": "thùng chứa",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/kənˈteɪnər/",
+        "uk": "/kənˈteɪnə/"
+      },
+      "example": "Keep the lid on the container.",
+      "translation": "Hãy đậy nắp thùng chứa.",
+      "collocation": "shipping container",
+      "family": []
+    },
+    {
+      "id": "fragile",
+      "en": "fragile",
+      "meaning": "dễ vỡ",
+      "part": "Tính từ",
+      "ipa": {
+        "us": "/ˈfrædʒəl/",
+        "uk": "/ˈfrædʒaɪl/"
+      },
+      "example": "These glasses are fragile.",
+      "translation": "Những chiếc ly này dễ vỡ.",
+      "collocation": "fragile items",
+      "family": []
+    },
+    {
+      "id": "urgent",
+      "en": "urgent",
+      "meaning": "khẩn cấp",
+      "part": "Tính từ",
+      "ipa": {
+        "us": "/ˈɝːdʒənt/",
+        "uk": "/ˈɜːdʒənt/"
+      },
+      "example": "This order is urgent.",
+      "translation": "Đơn hàng này cần xử lý gấp.",
+      "collocation": "urgent delivery",
+      "family": []
+    }
+  ],
+  "communication": [
+    {
+      "id": "agenda",
+      "en": "agenda",
+      "meaning": "chương trình họp",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/əˈdʒendə/",
+        "uk": "/əˈdʒendə/"
+      },
+      "example": "What is on the agenda today?",
+      "translation": "Hôm nay chương trình họp có gì?",
+      "collocation": "set the agenda",
+      "family": []
+    },
+    {
+      "id": "conference",
+      "en": "conference",
+      "meaning": "hội nghị",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈkɑːnfərəns/",
+        "uk": "/ˈkɒnfərəns/"
+      },
+      "example": "The conference starts on Monday.",
+      "translation": "Hội nghị bắt đầu vào thứ Hai.",
+      "collocation": "attend a conference",
+      "family": []
+    },
+    {
+      "id": "presentation",
+      "en": "presentation",
+      "meaning": "bài thuyết trình",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˌprezənˈteɪʃən/",
+        "uk": "/ˌprezənˈteɪʃən/"
+      },
+      "example": "Her presentation lasted ten minutes.",
+      "translation": "Bài thuyết trình của cô ấy kéo dài mười phút.",
+      "collocation": "give a presentation",
+      "family": []
+    },
+    {
+      "id": "speaker",
+      "en": "speaker",
+      "meaning": "diễn giả",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈspiːkər/",
+        "uk": "/ˈspiːkə/"
+      },
+      "example": "The next speaker is a designer.",
+      "translation": "Diễn giả tiếp theo là một nhà thiết kế.",
+      "collocation": "guest speaker",
+      "family": []
+    },
+    {
+      "id": "message",
+      "en": "message",
+      "meaning": "tin nhắn",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈmesɪdʒ/",
+        "uk": "/ˈmesɪdʒ/"
+      },
+      "example": "Could I leave a message?",
+      "translation": "Tôi có thể để lại lời nhắn không?",
+      "collocation": "send a message",
+      "family": []
+    },
+    {
+      "id": "email",
+      "en": "email",
+      "meaning": "thư điện tử",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈiːmeɪl/",
+        "uk": "/ˈiːmeɪl/"
+      },
+      "example": "I received your email yesterday.",
+      "translation": "Tôi nhận được thư điện tử của bạn hôm qua.",
+      "collocation": "reply to an email",
+      "family": []
+    },
+    {
+      "id": "reply",
+      "en": "reply",
+      "meaning": "trả lời",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/rɪˈplaɪ/",
+        "uk": "/rɪˈplaɪ/"
+      },
+      "example": "Please reply by Friday.",
+      "translation": "Vui lòng trả lời chậm nhất vào thứ Sáu.",
+      "collocation": "reply promptly",
+      "family": []
+    },
+    {
+      "id": "call",
+      "en": "call",
+      "meaning": "cuộc gọi",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/kɔːl/",
+        "uk": "/kɔːl/"
+      },
+      "example": "I missed your call.",
+      "translation": "Tôi đã lỡ cuộc gọi của bạn.",
+      "collocation": "return a call",
+      "family": []
+    },
+    {
+      "id": "contact",
+      "en": "contact",
+      "meaning": "liên hệ",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ˈkɑːntækt/",
+        "uk": "/ˈkɒntækt/"
+      },
+      "example": "Please contact the front desk.",
+      "translation": "Vui lòng liên hệ quầy lễ tân.",
+      "collocation": "contact a client",
+      "family": []
+    },
+    {
+      "id": "attend",
+      "en": "attend",
+      "meaning": "tham dự",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/əˈtend/",
+        "uk": "/əˈtend/"
+      },
+      "example": "Can you attend the meeting?",
+      "translation": "Bạn có thể dự họp không?",
+      "collocation": "attend a session",
+      "family": []
+    },
+    {
+      "id": "invite",
+      "en": "invite",
+      "meaning": "mời",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ɪnˈvaɪt/",
+        "uk": "/ɪnˈvaɪt/"
+      },
+      "example": "We plan to invite our partners.",
+      "translation": "Chúng tôi định mời các đối tác.",
+      "collocation": "invite a speaker",
+      "family": []
+    },
+    {
+      "id": "discuss",
+      "en": "discuss",
+      "meaning": "thảo luận",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/dɪˈskʌs/",
+        "uk": "/dɪˈskʌs/"
+      },
+      "example": "Let us discuss the budget.",
+      "translation": "Chúng ta hãy thảo luận về ngân sách.",
+      "collocation": "discuss a proposal",
+      "family": []
+    },
+    {
+      "id": "explain",
+      "en": "explain",
+      "meaning": "giải thích",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ɪkˈspleɪn/",
+        "uk": "/ɪkˈspleɪn/"
+      },
+      "example": "Could you explain the new rule?",
+      "translation": "Bạn có thể giải thích quy định mới không?",
+      "collocation": "explain a process",
+      "family": []
+    },
+    {
+      "id": "suggest",
+      "en": "suggest",
+      "meaning": "đề xuất",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/səɡˈdʒest/",
+        "uk": "/səˈdʒest/"
+      },
+      "example": "I suggest an earlier start.",
+      "translation": "Tôi đề xuất bắt đầu sớm hơn.",
+      "collocation": "suggest a change",
+      "family": []
+    },
+    {
+      "id": "feedback",
+      "en": "feedback",
+      "meaning": "ý kiến phản hồi",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈfiːdbæk/",
+        "uk": "/ˈfiːdbæk/"
+      },
+      "example": "We welcome your feedback.",
+      "translation": "Chúng tôi hoan nghênh ý kiến phản hồi của bạn.",
+      "collocation": "give feedback",
+      "family": []
+    },
+    {
+      "id": "notice",
+      "en": "notice",
+      "meaning": "thông báo",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈnoʊtɪs/",
+        "uk": "/ˈnəʊtɪs/"
+      },
+      "example": "Read the notice by the elevator.",
+      "translation": "Hãy đọc thông báo cạnh thang máy.",
+      "collocation": "post a notice",
+      "family": []
+    },
+    {
+      "id": "postpone",
+      "en": "postpone",
+      "meaning": "hoãn lại",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/poʊstˈpoʊn/",
+        "uk": "/pəʊstˈpəʊn/"
+      },
+      "example": "We must postpone the event.",
+      "translation": "Chúng ta phải hoãn sự kiện.",
+      "collocation": "postpone a meeting",
+      "family": []
+    },
+    {
+      "id": "remind",
+      "en": "remind",
+      "meaning": "nhắc nhở",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/rɪˈmaɪnd/",
+        "uk": "/rɪˈmaɪnd/"
+      },
+      "example": "Please remind me to call Lan.",
+      "translation": "Hãy nhắc tôi gọi cho Lan.",
+      "collocation": "remind someone to call",
+      "family": []
+    },
+    {
+      "id": "attach",
+      "en": "attach",
+      "meaning": "đính kèm",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/əˈtætʃ/",
+        "uk": "/əˈtætʃ/"
+      },
+      "example": "Remember to attach the report.",
+      "translation": "Hãy nhớ đính kèm báo cáo.",
+      "collocation": "attach a file",
+      "family": []
+    },
+    {
+      "id": "appointment",
+      "en": "appointment",
+      "meaning": "cuộc hẹn",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/əˈpɔɪntmənt/",
+        "uk": "/əˈpɔɪntmənt/"
+      },
+      "example": "I have an appointment at three.",
+      "translation": "Tôi có cuộc hẹn lúc ba giờ.",
+      "collocation": "make an appointment",
+      "family": []
+    }
+  ],
+  "life": [
+    {
+      "id": "morning",
+      "en": "morning",
+      "meaning": "buổi sáng",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈmɔːrnɪŋ/",
+        "uk": "/ˈmɔːnɪŋ/"
+      },
+      "example": "I walk to work every morning.",
+      "translation": "Tôi đi bộ đi làm mỗi sáng.",
+      "collocation": "early morning",
+      "family": []
+    },
+    {
+      "id": "evening",
+      "en": "evening",
+      "meaning": "buổi tối",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈiːvnɪŋ/",
+        "uk": "/ˈiːvnɪŋ/"
+      },
+      "example": "We usually read in the evening.",
+      "translation": "Chúng tôi thường đọc sách vào buổi tối.",
+      "collocation": "this evening",
+      "family": []
+    },
+    {
+      "id": "weekend",
+      "en": "weekend",
+      "meaning": "cuối tuần",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈwiːkend/",
+        "uk": "/ˌwiːkˈend/"
+      },
+      "example": "My parents are visiting this weekend.",
+      "translation": "Bố mẹ tôi sẽ đến thăm cuối tuần này.",
+      "collocation": "long weekend",
+      "family": []
+    },
+    {
+      "id": "routine",
+      "en": "routine",
+      "meaning": "thói quen hằng ngày",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ruːˈtiːn/",
+        "uk": "/ruːˈtiːn/"
+      },
+      "example": "Exercise is part of my routine.",
+      "translation": "Tập thể dục là một phần trong sinh hoạt hằng ngày của tôi.",
+      "collocation": "daily routine",
+      "family": []
+    },
+    {
+      "id": "neighbor",
+      "en": "neighbor",
+      "meaning": "hàng xóm",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈneɪbər/",
+        "uk": "/ˈneɪbə/"
+      },
+      "example": "My neighbor has a dog.",
+      "translation": "Hàng xóm của tôi nuôi chó.",
+      "collocation": "next-door neighbor",
+      "family": []
+    },
+    {
+      "id": "apartment",
+      "en": "apartment",
+      "meaning": "căn hộ",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/əˈpɑːrtmənt/",
+        "uk": "/əˈpɑːtmənt/"
+      },
+      "example": "Our apartment has two bedrooms.",
+      "translation": "Căn hộ của chúng tôi có hai phòng ngủ.",
+      "collocation": "rent an apartment",
+      "family": []
+    },
+    {
+      "id": "kitchen",
+      "en": "kitchen",
+      "meaning": "nhà bếp",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈkɪtʃən/",
+        "uk": "/ˈkɪtʃən/"
+      },
+      "example": "The kitchen is downstairs.",
+      "translation": "Bếp ở tầng dưới.",
+      "collocation": "kitchen table",
+      "family": []
+    },
+    {
+      "id": "garden",
+      "en": "garden",
+      "meaning": "khu vườn",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈɡɑːrdən/",
+        "uk": "/ˈɡɑːdən/"
+      },
+      "example": "We grow tomatoes in the garden.",
+      "translation": "Chúng tôi trồng cà chua trong vườn.",
+      "collocation": "vegetable garden",
+      "family": []
+    },
+    {
+      "id": "market",
+      "en": "market",
+      "meaning": "chợ",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈmɑːrkɪt/",
+        "uk": "/ˈmɑːkɪt/"
+      },
+      "example": "I buy fruit at the market.",
+      "translation": "Tôi mua trái cây ở chợ.",
+      "collocation": "local market",
+      "family": []
+    },
+    {
+      "id": "groceries",
+      "en": "groceries",
+      "meaning": "thực phẩm và đồ dùng thiết yếu",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈɡroʊsəriz/",
+        "uk": "/ˈɡrəʊsəriz/"
+      },
+      "example": "We need to buy groceries.",
+      "translation": "Chúng ta cần mua thực phẩm và đồ dùng thiết yếu.",
+      "collocation": "carry groceries",
+      "family": []
+    },
+    {
+      "id": "laundry",
+      "en": "laundry",
+      "meaning": "quần áo cần giặt",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈlɔːndri/",
+        "uk": "/ˈlɔːndri/"
+      },
+      "example": "Put the laundry in the basket.",
+      "translation": "Hãy bỏ quần áo cần giặt vào giỏ.",
+      "collocation": "do the laundry",
+      "family": []
+    },
+    {
+      "id": "weather",
+      "en": "weather",
+      "meaning": "thời tiết",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ˈweðər/",
+        "uk": "/ˈweðə/"
+      },
+      "example": "The weather is lovely today.",
+      "translation": "Thời tiết hôm nay thật đẹp.",
+      "collocation": "weather forecast",
+      "family": []
+    },
+    {
+      "id": "umbrella",
+      "en": "umbrella",
+      "meaning": "ô che mưa",
+      "part": "Danh từ",
+      "ipa": {
+        "us": "/ʌmˈbrelə/",
+        "uk": "/ʌmˈbrelə/"
+      },
+      "example": "Take an umbrella with you.",
+      "translation": "Hãy mang theo ô.",
+      "collocation": "open an umbrella",
+      "family": []
+    },
+    {
+      "id": "exercise",
+      "en": "exercise",
+      "meaning": "tập thể dục",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ˈeksərsaɪz/",
+        "uk": "/ˈeksəsaɪz/"
+      },
+      "example": "I exercise before work.",
+      "translation": "Tôi tập thể dục trước khi đi làm.",
+      "collocation": "exercise regularly",
+      "family": []
+    },
+    {
+      "id": "clean",
+      "en": "clean",
+      "meaning": "lau dọn",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/kliːn/",
+        "uk": "/kliːn/"
+      },
+      "example": "We clean the kitchen after dinner.",
+      "translation": "Chúng tôi dọn bếp sau bữa tối.",
+      "collocation": "clean the house",
+      "family": []
+    },
+    {
+      "id": "cook",
+      "en": "cook",
+      "meaning": "nấu ăn",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/kʊk/",
+        "uk": "/kʊk/"
+      },
+      "example": "I often cook for my family.",
+      "translation": "Tôi thường nấu ăn cho gia đình.",
+      "collocation": "cook dinner",
+      "family": []
+    },
+    {
+      "id": "borrow",
+      "en": "borrow",
+      "meaning": "mượn",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/ˈbɑːroʊ/",
+        "uk": "/ˈbɒrəʊ/"
+      },
+      "example": "May I borrow your pen?",
+      "translation": "Tôi mượn bút của bạn được không?",
+      "collocation": "borrow a book",
+      "family": []
+    },
+    {
+      "id": "return",
+      "en": "return",
+      "meaning": "trả lại",
+      "part": "Động từ",
+      "ipa": {
+        "us": "/rɪˈtɝːn/",
+        "uk": "/rɪˈtɜːn/"
+      },
+      "example": "Please return the key tomorrow.",
+      "translation": "Vui lòng trả lại chìa khóa vào ngày mai.",
+      "collocation": "return an item",
+      "family": []
+    },
+    {
+      "id": "nearby",
+      "en": "nearby",
+      "meaning": "ở gần",
+      "part": "Tính từ",
+      "ipa": {
+        "us": "/ˌnɪrˈbaɪ/",
+        "uk": "/ˌnɪəˈbaɪ/"
+      },
+      "example": "We stopped at a nearby café.",
+      "translation": "Chúng tôi ghé một quán cà phê gần đó.",
+      "collocation": "nearby park",
+      "family": []
+    },
+    {
+      "id": "busy",
+      "en": "busy",
+      "meaning": "bận rộn",
+      "part": "Tính từ",
+      "ipa": {
+        "us": "/ˈbɪzi/",
+        "uk": "/ˈbɪzi/"
+      },
+      "example": "Are you busy this afternoon?",
+      "translation": "Chiều nay bạn có bận không?",
+      "collocation": "busy day",
+      "family": []
+    }
+  ]
+}

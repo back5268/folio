@@ -1,0 +1,81 @@
+{
+  "questions": [
+    {
+      "id": "custom-2",
+      "part": 6,
+      "topic": "Passive Voice",
+      "lessonId": "passive",
+      "wordId": "staff",
+      "level": "A2",
+      "type": "completion",
+      "instruction": "Chọn phương án phù hợp",
+      "prompt": "Notice · [1]",
+      "options": ["distributed", "distribute", "distributing", "distributes"],
+      "answer": "distributed",
+      "translation": "Chìa khóa văn phòng mới sẽ được phát vào thứ Hai.",
+      "explanation": "Will be cần phân từ distributed vì chìa khóa được phát.",
+      "passageId": "custom-keys",
+      "number": 1,
+      "passage": "Notice to staff\nNew office keys will be [1] on Monday. Please collect yours [2] the front desk between 8 and 10 a.m. [3] The receptionist will check it before handing you a key. Thank you for your [4]."
+    },
+    {
+      "id": "custom-3",
+      "part": 6,
+      "topic": "Prepositions",
+      "lessonId": "prepositions",
+      "wordId": "receptionist",
+      "level": "A2",
+      "type": "completion",
+      "instruction": "Chọn phương án phù hợp",
+      "prompt": "Notice · [2]",
+      "options": ["about", "over", "from", "during"],
+      "answer": "from",
+      "translation": "Hãy nhận chìa khóa từ quầy lễ tân trong khoảng 8 đến 10 giờ sáng.",
+      "explanation": "Collect something from a place nghĩa là nhận thứ gì từ một nơi.",
+      "passageId": "custom-keys",
+      "number": 2,
+      "passage": "Notice to staff\nNew office keys will be [1] on Monday. Please collect yours [2] the front desk between 8 and 10 a.m. [3] The receptionist will check it before handing you a key. Thank you for your [4]."
+    },
+    {
+      "id": "custom-4",
+      "part": 6,
+      "topic": "Sentence Completion",
+      "lessonId": "basic-sentence-structure",
+      "wordId": "staff",
+      "level": "A2",
+      "type": "completion",
+      "instruction": "Chọn phương án phù hợp",
+      "prompt": "Notice · [3]",
+      "options": [
+        "No identification is required.",
+        "Please bring your staff ID.",
+        "The keys have been lost.",
+        "The office is closed on Mondays."
+      ],
+      "answer": "Please bring your staff ID.",
+      "translation": "Vui lòng mang theo thẻ nhân viên.",
+      "explanation": "It chỉ thẻ để lễ tân kiểm tra trước khi phát chìa khóa.",
+      "passageId": "custom-keys",
+      "number": 3,
+      "passage": "Notice to staff\nNew office keys will be [1] on Monday. Please collect yours [2] the front desk between 8 and 10 a.m. [3] The receptionist will check it before handing you a key. Thank you for your [4]."
+    },
+    {
+      "id": "custom-5",
+      "part": 6,
+      "topic": "Word Forms",
+      "lessonId": "word-forms",
+      "wordId": "receptionist",
+      "level": "A2",
+      "type": "completion",
+      "instruction": "Chọn phương án phù hợp",
+      "prompt": "Notice · [4]",
+      "options": ["cooperate", "cooperative", "cooperatively", "cooperation"],
+      "answer": "cooperation",
+      "translation": "Cảm ơn sự hợp tác của bạn.",
+      "explanation": "Sau your cần danh từ cooperation.",
+      "passageId": "custom-keys",
+      "number": 4,
+      "passage": "Notice to staff\nNew office keys will be [1] on Monday. Please collect yours [2] the front desk between 8 and 10 a.m. [3] The receptionist will check it before handing you a key. Thank you for your [4]."
+    }
+  ]
+}

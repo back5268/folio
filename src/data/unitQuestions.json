@@ -1,0 +1,868 @@
+{
+  "a1-01": [
+    ["My name ___ An.", "Name là danh từ số ít, chọn is.", "is", "are", "am"],
+    ["___ you a teacher?", "Đặt are trước you khi hỏi.", "Are", "Is", "Am"],
+    ["I ___ from a small city.", "Chủ ngữ I đi với am.", "am", "is", "are"],
+    ["Mai and I ___ new students.", "Mai and I tương đương we.", "are", "is", "am"],
+    [
+      "___ your friend from Huế?",
+      "Your friend chỉ một người, dùng is trước chủ ngữ.",
+      "Is",
+      "Am",
+      "Are"
+    ]
+  ],
+  "a1-02": [
+    ["I have two ___.", "Sau two dùng danh từ số nhiều.", "sisters", "sister", "sister's"],
+    ["Our ___ is one year old.", "Is cho biết chỉ có một em bé.", "baby", "babies", "babys"],
+    [
+      "My parents have three ___.",
+      "Child có dạng số nhiều bất quy tắc children.",
+      "children",
+      "childs",
+      "child"
+    ],
+    [
+      "His two ___ live here.",
+      "Two yêu cầu danh từ số nhiều brothers.",
+      "brothers",
+      "brother",
+      "brother's"
+    ],
+    [
+      "The family has two ___.",
+      "Baby kết thúc bằng phụ âm và y. Đổi y thành ies.",
+      "babies",
+      "babys",
+      "baby"
+    ]
+  ],
+  "a1-03": [
+    ["This is ___ bag.", "My bổ nghĩa cho bag. Mine đứng riêng.", "my", "mine", "me"],
+    ["I have my pen. Is this one ___?", "Yours thay cho your pen.", "yours", "your", "you"],
+    [
+      "I left my phone at home. Can you lend me ___?",
+      "Yours thay cả cụm your phone.",
+      "yours",
+      "your",
+      "you"
+    ],
+    [
+      "We share this desk. It is ___.",
+      "Ours đứng một mình để chỉ quyền sở hữu.",
+      "ours",
+      "our",
+      "us"
+    ],
+    ["That bike belongs to Lan. It is ___.", "Hers thay cho her bike.", "hers", "her", "she"]
+  ],
+  "a1-04": [
+    [
+      "My brother ___ to school every day.",
+      "Brother là ngôi ba số ít nên thêm s.",
+      "walks",
+      "walk",
+      "walking"
+    ],
+    [
+      "___ you work in the morning?",
+      "Hỏi thói quen với you bằng do và động từ nguyên mẫu.",
+      "Do",
+      "Does",
+      "Are"
+    ],
+    ["Mai usually ___ before bed.", "Mai là một người, read thêm s.", "reads", "read", "reading"],
+    [
+      "What time ___ he wake up every day?",
+      "Hỏi với he dùng does và wake giữ nguyên.",
+      "does",
+      "do",
+      "is"
+    ],
+    [
+      "My mother does not ___ breakfast at home.",
+      "Sau does not dùng nguyên mẫu.",
+      "eat",
+      "eats",
+      "eating"
+    ]
+  ],
+  "a1-05": [
+    ["I would like ___ egg, please.", "Egg bắt đầu bằng âm nguyên âm.", "an", "a"],
+    ["Can I have ___ sandwich, please?", "Sandwich bắt đầu bằng âm phụ âm.", "a", "an"],
+    [
+      "I ordered a cake. ___ cake was fresh.",
+      "Người nghe đã biết chiếc bánh vừa được nhắc đến.",
+      "The",
+      "An",
+      "Many"
+    ],
+    ["She has ___ orange for lunch.", "Orange bắt đầu bằng âm nguyên âm.", "an", "a"],
+    ["I need ___ menu, please.", "Menu bắt đầu bằng âm /m/.", "a", "an"]
+  ],
+  "a1-06": [
+    [
+      "This is a ___ street.",
+      "Đặt tính từ quiet trước danh từ street.",
+      "quiet",
+      "quietly",
+      "quietness"
+    ],
+    ["The new library is ___.", "Big mô tả thư viện sau is.", "big", "bigger than", "a big"],
+    [
+      "That shop looks ___.",
+      "Look mang nghĩa trông có vẻ nên dùng tính từ.",
+      "busy",
+      "busily",
+      "business"
+    ],
+    ["We live near a ___ park.", "Cần tính từ trước park.", "small", "smaller than", "smallest of"],
+    [
+      "The street near our school is ___.",
+      "Dùng tính từ sau be để mô tả con phố.",
+      "quiet",
+      "quietness",
+      "quietly"
+    ]
+  ],
+  "a1-07": [
+    ["There ___ a bed in my room.", "A bed ở số ít.", "is", "are", "am"],
+    ["There ___ two chairs by the door.", "Two chairs là số nhiều.", "are", "is", "be"],
+    [
+      "___ there a lamp by the bed?",
+      "Hỏi về một chiếc đèn, đảo is lên trước there.",
+      "Is",
+      "Are",
+      "Am"
+    ],
+    ["There ___ three windows in the kitchen.", "Three windows cần are.", "are", "is", "am"],
+    [
+      "___ there any chairs in the garden?",
+      "Chairs ở số nhiều. Đưa are lên đầu câu hỏi.",
+      "Are",
+      "Is",
+      "Am"
+    ]
+  ],
+  "a1-08": [
+    ["He can ___ very well.", "Sau can dùng nguyên mẫu kể cả với he.", "swim", "swims", "swimming"],
+    [
+      "___ your brother play the guitar?",
+      "Hỏi về khả năng bằng Can + chủ ngữ + động từ.",
+      "Can",
+      "Is",
+      "Has"
+    ],
+    ["Mai cannot ___ this song.", "Cannot đi với nguyên mẫu sing.", "sing", "sings", "singing"],
+    ["Can she ___ a horse?", "Sau can và chủ ngữ không thêm to hay s.", "draw", "draws", "to draw"],
+    [
+      "My friends can ___ to this music.",
+      "Can đi với nguyên mẫu dance.",
+      "dance",
+      "dancing",
+      "to dance"
+    ]
+  ],
+  "a2-01": [
+    [
+      "Look! The bus ___ now.",
+      "Bus số ít cần is trước coming.",
+      "is coming",
+      "are coming",
+      "coming"
+    ],
+    [
+      "We ___ for the train right now.",
+      "We đi với are và động từ thêm ing.",
+      "are waiting",
+      "is waiting",
+      "waiting"
+    ],
+    [
+      "___ they driving to the station now?",
+      "Câu hỏi tiếp diễn với they bắt đầu bằng are.",
+      "Are",
+      "Do",
+      "Is"
+    ],
+    [
+      "I ___ my bike right now.",
+      "I đi với am. Ride bỏ e trước ing.",
+      "am riding",
+      "is riding",
+      "are riding"
+    ],
+    [
+      "The passengers ___ on the bus now.",
+      "Passengers là số nhiều. Dùng are getting.",
+      "are getting",
+      "is getting",
+      "getting"
+    ]
+  ],
+  "a2-02": [
+    [
+      "We ___ the beach yesterday.",
+      "Yesterday chỉ thời điểm đã qua. Visit thêm ed.",
+      "visited",
+      "visit",
+      "visiting"
+    ],
+    ["Did you ___ the journey?", "Did đã mang dấu hiệu quá khứ.", "enjoy", "enjoyed", "enjoying"],
+    ["I ___ my flight last Friday.", "Last Friday là mốc đã qua.", "missed", "miss", "am missing"],
+    [
+      "They did not ___ at the hotel last night.",
+      "Sau did not dùng nguyên mẫu.",
+      "stay",
+      "stayed",
+      "staying"
+    ],
+    [
+      "Our luggage ___ still at the airport yesterday.",
+      "Luggage không đếm được, dùng was ở quá khứ.",
+      "was",
+      "were",
+      "is"
+    ]
+  ],
+  "a2-03": [
+    [
+      "How ___ rice is left?",
+      "Rice là danh từ không đếm được trong cách dùng này.",
+      "much",
+      "many",
+      "few"
+    ],
+    [
+      "How ___ bottles do we need?",
+      "Bottles là danh từ đếm được số nhiều.",
+      "many",
+      "much",
+      "little"
+    ],
+    [
+      "I bought two ___ of fruit.",
+      "Đếm đơn vị cân nặng. Sau two thêm s vào kilo.",
+      "kilos",
+      "kilo",
+      "kilo's"
+    ],
+    ["How ___ bread should I buy?", "Dùng much với bread khi nói về lượng.", "much", "many", "few"],
+    [
+      "How ___ tomatoes are in the bag?",
+      "Tomatoes là dạng số nhiều của tomato.",
+      "many",
+      "much",
+      "little"
+    ]
+  ],
+  "a2-04": [
+    ["Our appointment is ___ noon.", "Dùng at với noon.", "at", "on", "in"],
+    [
+      "Can we meet ___ Monday morning?",
+      "Dùng on với buổi gắn với một ngày cụ thể.",
+      "on",
+      "in",
+      "at"
+    ],
+    ["The call starts ___ 8 p.m. sharp.", "Dùng at cho giờ cụ thể.", "at", "in", "on"],
+    ["I sent the invitation ___ Monday.", "Dùng on trước tên ngày.", "on", "at", "in"],
+    ["Meet me at the entrance ___ six o’clock.", "At đứng trước mốc giờ.", "at", "in", "on"]
+  ],
+  "a2-05": [
+    [
+      "This gift is ___ than that one.",
+      "Có than, thêm er vào cheap.",
+      "cheaper",
+      "cheapest",
+      "cheap"
+    ],
+    [
+      "This watch is ___ expensive than mine.",
+      "Dùng more trước tính từ dài để so sánh hơn.",
+      "more",
+      "most",
+      "much"
+    ],
+    [
+      "My bag is ___ than yours.",
+      "Đổi y thành i trước khi thêm er.",
+      "heavier",
+      "heaviest",
+      "heavy"
+    ],
+    [
+      "Of these three gifts, this one is the ___.",
+      "So sánh nhất trong nhóm ba món quà.",
+      "lightest",
+      "lighter",
+      "lightly"
+    ],
+    [
+      "This store has the ___ price of all.",
+      "Of all gợi ý so sánh nhất.",
+      "lowest",
+      "lower",
+      "lowly"
+    ]
+  ],
+  "a2-06": [
+    ["I ___ going to pack tonight.", "Going to cần am khi chủ ngữ là I.", "am", "is", "are"],
+    [
+      "We are going to ___ a car.",
+      "Động từ theo sau going to ở dạng nguyên mẫu.",
+      "rent",
+      "renting",
+      "rented"
+    ],
+    [
+      "___ you going to book a hotel?",
+      "Đưa are lên trước you để hỏi về dự định.",
+      "Are",
+      "Is",
+      "Do"
+    ],
+    ["She ___ going to leave at dawn.", "Dự định với she dùng is going to.", "is", "are", "am"],
+    [
+      "They are not going to ___ a suitcase.",
+      "Phủ định đặt not sau are. Động từ buy giữ nguyên.",
+      "buy",
+      "buying",
+      "bought"
+    ]
+  ],
+  "a2-07": [
+    [
+      "You should ___ before the trip.",
+      "Sau should dùng động từ nguyên mẫu.",
+      "rest",
+      "resting",
+      "to rest"
+    ],
+    ["He ___ see a dentist.", "Should giữ nguyên ở ngôi thứ ba.", "should", "shoulds", "is should"],
+    ["If you feel tired, you should ___ to bed early.", "Should đi với go.", "go", "goes", "going"],
+    [
+      "She should not ___ when she feels sick.",
+      "Sau should not dùng nguyên mẫu.",
+      "work",
+      "works",
+      "to work"
+    ],
+    [
+      "___ I call the doctor for advice?",
+      "Đặt should trước chủ ngữ để hỏi lời khuyên.",
+      "Should",
+      "Does",
+      "Is"
+    ]
+  ],
+  "a2-08": [
+    [
+      "We were late ___ the traffic was heavy.",
+      "Sau because là mệnh đề có chủ ngữ và động từ.",
+      "because",
+      "because of",
+      "despite"
+    ],
+    [
+      "It began to rain, ___ we went inside.",
+      "So giới thiệu kết quả của trời mưa.",
+      "so",
+      "during",
+      "because of"
+    ],
+    [
+      "I had to cancel ___ I was sick.",
+      "Vế sau là lý do, có đủ I và was.",
+      "because",
+      "due to",
+      "despite"
+    ],
+    [
+      "___ the train was late, we arrived on time.",
+      "Although mở đầu mệnh đề nhượng bộ.",
+      "Although",
+      "Despite",
+      "During"
+    ],
+    [
+      "My phone was off, ___ I missed your call.",
+      "So nối nguyên nhân với kết quả.",
+      "so",
+      "during",
+      "because of"
+    ]
+  ],
+  "b1-01": [
+    [
+      "I ___ abroad twice so far.",
+      "Twice so far tính trải nghiệm đến hiện tại.",
+      "have worked",
+      "work",
+      "am working"
+    ],
+    [
+      "She has ___ for three positions this week.",
+      "Sau has cần quá khứ phân từ.",
+      "applied",
+      "apply",
+      "applying"
+    ],
+    ["Have you ever ___ abroad?", "Have you ever đi với V3, ở đây là been.", "been", "went", "go"],
+    ["Our volunteer has worked here ___ 2021.", "Since chỉ điểm bắt đầu.", "since", "for", "ago"],
+    [
+      "He ___ useful experience since March.",
+      "He đi với has và gained chỉ kết quả tích lũy.",
+      "has gained",
+      "gain",
+      "have gained"
+    ]
+  ],
+  "b1-02": [
+    [
+      "I plan ___ my writing.",
+      "Plan thường đi với to và động từ.",
+      "to improve",
+      "improving",
+      "improved"
+    ],
+    [
+      "Try to avoid ___ your phone in class.",
+      "Avoid đi với dạng ing.",
+      "checking",
+      "check",
+      "to check"
+    ],
+    ["I decided ___ a course.", "Decide đi với to và nguyên mẫu.", "to take", "taking", "take"],
+    ["We enjoy ___ a new skill together.", "Enjoy cần dạng ing.", "learning", "to learn", "learn"],
+    [
+      "She finished ___ her goals down.",
+      "Sau finish dùng dạng ing.",
+      "writing",
+      "to write",
+      "write"
+    ]
+  ],
+  "b1-03": [
+    [
+      "The colleague ___ called you is on my team.",
+      "Who làm chủ ngữ chỉ người.",
+      "who",
+      "which",
+      "whose"
+    ],
+    [
+      "The assistant ___ desk is by the door is away.",
+      "Whose cho biết bàn thuộc về ai.",
+      "whose",
+      "who",
+      "which"
+    ],
+    [
+      "The customer ___ placed the order needs support.",
+      "Thiếu chủ ngữ chỉ người trước placed.",
+      "who",
+      "whom",
+      "which"
+    ],
+    [
+      "This is the team ___ project won an award.",
+      "Whose liên kết team và project theo quan hệ sở hữu.",
+      "whose",
+      "which",
+      "who"
+    ],
+    [
+      "Our supervisor, ___ joined in May, is very reliable.",
+      "Mệnh đề bổ sung sau dấu phẩy dùng who khi chỉ người.",
+      "who",
+      "that",
+      "whose"
+    ]
+  ],
+  "b1-04": [
+    [
+      "Every package ___ by a supervisor.",
+      "Package là vật được kiểm tra và ở số ít.",
+      "is checked",
+      "are checked",
+      "is checking"
+    ],
+    [
+      "The boxes ___ by van yesterday.",
+      "Chủ ngữ số nhiều chịu tác động ở quá khứ.",
+      "were delivered",
+      "delivered",
+      "are delivering"
+    ],
+    [
+      "Each order must ___ by our staff.",
+      "Bị động sau must là be và phân từ quá khứ.",
+      "be tracked",
+      "tracked",
+      "be tracking"
+    ],
+    [
+      "The label ___ by mistake last night.",
+      "Label nhận tác động ở quá khứ.",
+      "was printed",
+      "prints",
+      "is printing"
+    ],
+    [
+      "All packages will ___ by our driver.",
+      "Bị động với will dùng be và V3.",
+      "be delivered",
+      "be delivering",
+      "delivered"
+    ]
+  ],
+  "b2-01": [
+    [
+      "If costs ___, we would invest more.",
+      "Giả định hiện tại dùng quá khứ đơn sau if.",
+      "fell",
+      "falling",
+      "would fall"
+    ],
+    [
+      "If we had a larger budget, we ___ a researcher.",
+      "Mệnh đề kết quả giả định dùng would và nguyên mẫu.",
+      "would hire",
+      "would hired",
+      "will hiring"
+    ],
+    [
+      "We would avoid a loan if revenue ___.",
+      "Dùng quá khứ của rise trong mệnh đề if.",
+      "rose",
+      "would rise",
+      "rising"
+    ],
+    [
+      "If the company reduced expenses, its profit ___.",
+      "Kết quả giả định cần would rise.",
+      "would rise",
+      "would rose",
+      "rising"
+    ],
+    [
+      "If I ___ in charge, I would explore an alternative.",
+      "Were diễn đạt tình huống giả định trái thực tế.",
+      "were",
+      "would be",
+      "am being"
+    ]
+  ],
+  "b2-02": [
+    [
+      "The survey ___ in June covered ten regions.",
+      "Survey nhận tác động, rút gọn was conducted thành conducted.",
+      "conducted",
+      "conducting",
+      "was conducted"
+    ],
+    [
+      "Participants ___ the app reported fewer errors.",
+      "Participants thực hiện hành động, dùng using.",
+      "using",
+      "used",
+      "use"
+    ],
+    [
+      "The data ___ last year support this view.",
+      "Data được thu thập. Support đã là động từ chính.",
+      "collected",
+      "collecting",
+      "were collected"
+    ],
+    [
+      "The method ___ above saves time.",
+      "Method được mô tả, chọn phân từ bị động.",
+      "described",
+      "describing",
+      "is described"
+    ],
+    [
+      "Researchers ___ the evidence requested more time.",
+      "Các nhà nghiên cứu chủ động xem xét bằng chứng.",
+      "examining",
+      "examined by",
+      "examine"
+    ]
+  ],
+  "b2-03": [
+    [
+      "She said the board ___ the claim a week earlier.",
+      "Hành động xảy ra trước lời tường thuật, dùng had và V3.",
+      "had rejected",
+      "had reject",
+      "has rejecting"
+    ],
+    [
+      "He asked whether the new policy ___.",
+      "Câu hỏi gián tiếp dùng trật tự kể.",
+      "was ready",
+      "was it ready",
+      "is it ready"
+    ],
+    [
+      "The chair asked us ___ the vote.",
+      "Ask someone to do something để thuật lại yêu cầu.",
+      "to postpone",
+      "postponing",
+      "postpone"
+    ],
+    [
+      "She asked when ___ the proposal.",
+      "Giữ chủ ngữ trước trợ động từ trong câu hỏi gián tiếp.",
+      "we would approve",
+      "would we approve",
+      "did we approve"
+    ],
+    [
+      "They told ___ that the feedback was useful.",
+      "Tell cần tân ngữ chỉ người nghe.",
+      "us",
+      "we",
+      "our"
+    ]
+  ],
+  "c1-01": [
+    [
+      "Rarely ___ been challenged.",
+      "Đảo has lên trước chủ ngữ sau Rarely đầu câu.",
+      "has this assumption",
+      "this assumption has",
+      "has been this assumption"
+    ],
+    [
+      "Only then ___ the bias.",
+      "Đảo did và dùng nguyên mẫu notice.",
+      "did we notice",
+      "we noticed",
+      "did we noticed"
+    ],
+    [
+      "Never before ___ faced such scrutiny.",
+      "Never before ở đầu câu kéo trợ động từ had lên trước.",
+      "had the evidence",
+      "the evidence had",
+      "had been the evidence"
+    ],
+    [
+      "Under no circumstances ___ this precedent.",
+      "Đảo should trước chủ ngữ sau cụm phủ định.",
+      "should we ignore",
+      "we should ignore",
+      "should ignore we"
+    ],
+    [
+      "Not until the hearing ___ that the sample was biased.",
+      "Đảo ở mệnh đề chính và dùng nguyên mẫu sau did.",
+      "did they concede",
+      "they conceded",
+      "did they conceded"
+    ]
+  ],
+  "c1-02": [
+    [
+      "It ___ the rationale that concerned the committee.",
+      "Khung chẻ It was … that nhấn mạnh rationale.",
+      "was",
+      "did",
+      "had"
+    ],
+    [
+      "___ we lacked was consensus.",
+      "What mở mệnh đề danh từ làm chủ ngữ.",
+      "What",
+      "Which of",
+      "It"
+    ],
+    [
+      "It was a lack of time ___ proved the main constraint.",
+      "Dùng that để nối phần nhấn mạnh với mệnh đề.",
+      "that",
+      "what",
+      "where"
+    ],
+    [
+      "___ surprised us most was the discrepancy.",
+      "Mệnh đề what chỉ điều khiến chúng tôi ngạc nhiên.",
+      "What",
+      "It",
+      "That the"
+    ],
+    [
+      "It was the incentive ___ changed their minds.",
+      "That mở phần còn lại sau thành phần được nhấn mạnh.",
+      "that",
+      "what",
+      "where"
+    ]
+  ],
+  "c1-03": [
+    [
+      "The correlation ___ coincidental.",
+      "May và nguyên mẫu diễn đạt khả năng.",
+      "may be",
+      "may being",
+      "may to be"
+    ],
+    [
+      "The findings appear ___ a tentative conclusion.",
+      "Appear to làm giảm mức khẳng định.",
+      "to support",
+      "supporting",
+      "support"
+    ],
+    [
+      "One plausible explanation ___ a sampling error.",
+      "Could be giới thiệu một cách lý giải có thể có.",
+      "could be",
+      "could to be",
+      "could being"
+    ],
+    [
+      "The ambiguity might ___ the result.",
+      "Suy đoán về quá khứ dùng might have và V3.",
+      "have affected",
+      "has affected",
+      "affecting"
+    ],
+    [
+      "The evidence seems ___ a more cautious inference.",
+      "Seem đi với to và nguyên mẫu để giới hạn kết luận.",
+      "to justify",
+      "justify",
+      "justifying"
+    ]
+  ],
+  "toeic-01": [
+    [
+      "The request needs written ___.",
+      "Written bổ nghĩa cho danh từ approval.",
+      "approval",
+      "approve",
+      "approved",
+      "approves"
+    ],
+    [
+      "Please ___ the document by noon.",
+      "Câu mệnh lệnh dùng động từ nguyên mẫu.",
+      "submit",
+      "submission",
+      "submitting",
+      "submitted"
+    ],
+    [
+      "The file is now ___.",
+      "Sau is cần tính từ mô tả trạng thái của hồ sơ.",
+      "available",
+      "availability",
+      "availing of",
+      "avail"
+    ],
+    [
+      "The manager must ___ the request.",
+      "Must đi với nguyên mẫu.",
+      "approve",
+      "approval",
+      "approving",
+      "approved"
+    ],
+    [
+      "Each department needs a ___ proposal.",
+      "Dùng tính từ detailed để mô tả proposal.",
+      "detailed",
+      "details",
+      "in detail",
+      "detail of"
+    ]
+  ],
+  "toeic-02": [
+    [
+      "Each employee ___ an ID card.",
+      "Each employee là chủ ngữ số ít.",
+      "has",
+      "have",
+      "having",
+      "to have"
+    ],
+    [
+      "The manager and the director ___ attending.",
+      "Hai người cùng làm chủ ngữ.",
+      "are",
+      "is",
+      "was",
+      "be"
+    ],
+    [
+      "One of the engineers ___ here every Friday.",
+      "Động từ hòa hợp với One.",
+      "works",
+      "work",
+      "working",
+      "to work"
+    ],
+    [
+      "Both candidates ___ signed the form.",
+      "Both candidates yêu cầu động từ số nhiều.",
+      "have",
+      "has",
+      "having",
+      "to have"
+    ],
+    [
+      "The list of qualified applicants ___ on my desk.",
+      "Danh từ chính là list, không phải applicants.",
+      "is",
+      "are",
+      "be",
+      "have"
+    ]
+  ],
+  "toeic-03": [
+    [
+      "We changed the schedule ___ the hall was closed.",
+      "Because nối với mệnh đề chỉ nguyên nhân.",
+      "because",
+      "despite",
+      "during",
+      "because of"
+    ],
+    [
+      "The meeting ended early, ___ we took a break.",
+      "So nối kết quả.",
+      "so",
+      "despite",
+      "because of",
+      "during"
+    ],
+    [
+      "___ the conference was online, many staff attended.",
+      "Although nối mệnh đề tương phản.",
+      "Although",
+      "During",
+      "Despite",
+      "Because of"
+    ],
+    [
+      "Please contact us ___ you need a copy of the agenda.",
+      "If mở đầu điều kiện.",
+      "if",
+      "despite",
+      "because of",
+      "during"
+    ],
+    [
+      "I sent an email ___ the notice was unclear.",
+      "Because đứng trước mệnh đề đầy đủ.",
+      "because",
+      "because of",
+      "despite",
+      "during"
+    ]
+  ]
+}

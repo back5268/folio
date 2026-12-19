@@ -1,0 +1,18 @@
+{
+  "decks": [
+    {
+      "title": "Nhân sự",
+      "words": [
+        {
+          "en": "recruiter",
+          "meaning": "chuyên viên tuyển dụng",
+          "part": "danh từ",
+          "ipa": { "us": "/rɪˈkruːtər/", "uk": "/rɪˈkruːtə/" },
+          "example": "The recruiter called this morning.",
+          "translation": "Chuyên viên tuyển dụng đã gọi sáng nay.",
+          "tags": ["việc làm"]
+        }
+      ]
+    }
+  ]
+}

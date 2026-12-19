@@ -1,0 +1,28 @@
+.panel .grades {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.panel .grades button {
+  background: var(--soft);
+  border-radius: 14px;
+  color: var(--brand);
+  padding: 12px 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 0.88rem;
+}
+.panel .grades button:hover {
+  background: var(--tint);
+}
+.panel .grades small {
+  display: block;
+  font-size: 0.77rem;
+}
+@media (max-width: 620px) {
+  .panel .grades {
+    grid-template-columns: 1fr 1fr;
+  }
+}

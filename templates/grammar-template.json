@@ -1,0 +1,61 @@
+{
+  "lessons": [
+    {
+      "id": "personal-there-is",
+      "title": "There is and there are",
+      "subtitle": "Nói về sự hiện diện",
+      "level": "A1",
+      "group": "Cá nhân",
+      "minutes": 8,
+      "goal": "Mô tả đồ vật trong phòng.",
+      "prerequisite": "To Be",
+      "theory": "Dùng there is để giới thiệu một vật và there are với danh từ số nhiều.",
+      "formula": "There + is/are + N",
+      "use": "Chọn dạng be theo danh từ theo sau.",
+      "cue": "Nhìn số lượng đồ vật được giới thiệu.",
+      "comparison": "There is a desk giới thiệu một cái bàn. The desk is here nói vị trí của cái bàn đã biết.",
+      "example": ["There is a desk.", "Có một cái bàn."],
+      "examples": [
+        ["There is a desk.", "Có một cái bàn."],
+        ["There are two chairs.", "Có hai chiếc ghế."],
+        ["Is there a lamp?", "Có đèn không?"]
+      ],
+      "parts": [],
+      "translation": "",
+      "mistake": [
+        "There is two chairs.",
+        "There are two chairs.",
+        "Two chairs là số nhiều nên dùng are."
+      ],
+      "summary": "Nhìn danh từ sau be để chọn is hoặc are.",
+      "questions": [
+        {
+          "id": "there-chair",
+          "type": "choice",
+          "instruction": "Chọn đáp án đúng",
+          "prompt": "There ___ three chairs here.",
+          "answer": "are",
+          "alternatives": [],
+          "options": ["is", "are", "am"],
+          "explanation": "Three chairs là danh từ số nhiều.",
+          "topic": "There is and there are",
+          "level": "A1",
+          "lessonId": "personal-there-is"
+        }
+      ],
+      "final": [
+        {
+          "id": "there-printer",
+          "type": "fill",
+          "instruction": "Điền dạng đúng của be",
+          "prompt": "There ___ a printer in the office.",
+          "answer": "is",
+          "explanation": "A printer là một máy in, dùng is.",
+          "level": "A1",
+          "topic": "There is and there are",
+          "lessonId": "personal-there-is"
+        }
+      ]
+    }
+  ]
+}

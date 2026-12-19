@@ -1,0 +1,155 @@
+.review-hero,
+.review-link,
+.notebook-tools,
+.history-item,
+.segments {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+}
+.review-hero,
+.history-item,
+.notebook-tools {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.review-hero {
+  padding: 34px 38px;
+}
+.review-hero span {
+  font-size: 0.87rem;
+  color: var(--accent);
+  font-weight: 540;
+}
+.review-hero h2 {
+  font: 500 2.5rem/1.3 var(--display);
+  letter-spacing: -0.04em;
+  margin: 10px 0;
+}
+.review-hero p {
+  font-size: 0.94rem;
+}
+.review-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-top: 24px;
+}
+.review-link {
+  padding: 27px 30px;
+}
+.review-link p,
+.history-item p {
+  font-size: 0.88rem;
+  margin-top: 4px;
+}
+.review-link:hover {
+  transform: translateY(-3px);
+}
+.review-link:hover .go {
+  transform: translateX(3px);
+}
+.review-log {
+  padding: 12px 32px;
+}
+.review-log > h2 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 17px 0;
+}
+.review-log > p {
+  margin-bottom: 20px;
+}
+.history-item {
+  padding: 19px 0;
+}
+.history-item + .history-item,
+.mistake + .mistake {
+  border-top: 1px solid var(--border);
+}
+.mistake {
+  padding: 18px 0 8px;
+  overflow-wrap: anywhere;
+}
+.mistake h3 {
+  font-size: 1.12rem;
+  margin: 8px 0;
+}
+.mistake p {
+  margin: 7px 0;
+}
+.notebook-tools {
+  margin-bottom: 22px;
+}
+.segments {
+  padding: 5px;
+  border-radius: 22px;
+  background: var(--paper);
+  gap: 5px;
+}
+.segments button {
+  min-height: 39px;
+  font-size: 0.88rem;
+  font-weight: 540;
+  color: var(--muted);
+  padding: 7px 16px;
+  border-radius: 21px;
+}
+.segments button[aria-pressed='true'] {
+  color: var(--paper);
+  background: var(--brand);
+}
+@media (max-width: 840px) {
+  .review-grid {
+    gap: 14px;
+  }
+  .review-link {
+    padding: 22px 18px;
+    gap: 12px;
+  }
+}
+@media (max-width: 740px) {
+  .review-hero {
+    padding: 24px;
+  }
+  .review-hero h2 {
+    font-size: 2rem;
+  }
+  .review-grid {
+    grid-template-columns: 1fr;
+    margin-top: 18px;
+  }
+  .review-link {
+    padding: 19px 16px;
+  }
+  .review-link .tile-icon {
+    width: 42px;
+    height: 42px;
+  }
+  .review-link p,
+  .history-item p {
+    font-size: 0.82rem;
+  }
+  .history-item {
+    gap: 5px;
+  }
+  .review-log {
+    padding: 6px 20px;
+  }
+  .notebook-tools {
+    gap: 9px;
+    margin-bottom: 16px;
+  }
+  .segments button,
+  .notebook-tools .btn {
+    font-size: 0.82rem;
+    padding-inline: 12px;
+  }
+  .notebook-tools select {
+    font-size: 0.84rem;
+    padding: 7px;
+    max-width: 53%;
+  }
+}
